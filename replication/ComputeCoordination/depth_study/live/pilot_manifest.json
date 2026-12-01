@@ -1,0 +1,537 @@
+{
+  "version": 1,
+  "seed": 75063121,
+  "arm_columns": [
+    "offer",
+    "hold_ms",
+    "expiry_ms",
+    "fault"
+  ],
+  "arms": {
+    "native_early": [
+      "early",
+      0,
+      75,
+      "valid"
+    ],
+    "native_late": [
+      "late",
+      0,
+      75,
+      "valid"
+    ],
+    "held_early": [
+      "early",
+      40,
+      75,
+      "valid"
+    ],
+    "held_late": [
+      "late",
+      40,
+      75,
+      "valid"
+    ],
+    "held_sham": [
+      "sham",
+      40,
+      75,
+      "valid"
+    ],
+    "held_late_precheck": [
+      "late",
+      40,
+      75,
+      "client_expiry"
+    ],
+    "unlimited_early": [
+      "early",
+      40,
+      null,
+      "valid"
+    ],
+    "unlimited_late": [
+      "late",
+      40,
+      null,
+      "valid"
+    ],
+    "stale": [
+      "early",
+      40,
+      75,
+      "stale"
+    ],
+    "revoked": [
+      "early",
+      40,
+      75,
+      "revoked"
+    ],
+    "missing_notice": [
+      "early",
+      40,
+      75,
+      "missing_notice"
+    ],
+    "bad_digest": [
+      "early",
+      40,
+      75,
+      "bad_digest"
+    ],
+    "duplicate": [
+      "early",
+      40,
+      75,
+      "duplicate"
+    ]
+  },
+  "offsets_ms": {
+    "early": 5,
+    "fallback": 45,
+    "notice": 18,
+    "state_change": 30,
+    "blocker": 34,
+    "owner": 52,
+    "owner_deadline": 83
+  },
+  "blocks": [
+    {
+      "block": 0,
+      "workloads": {
+        "short": {
+          "target": {
+            "name": "target",
+            "key": "3d886db53e0c3ec4cf31417d415fdc47",
+            "salt": "4e5be3337c160334b72102486bcc551f",
+            "rounds": 6500,
+            "digest": "5b124bf7d5444f79c9c2ff2d6fb1ebc5b90eb327b9b4ce7f5f779e198140b8bf"
+          },
+          "owner": {
+            "name": "owner",
+            "key": "f879e5a3cb13549972c95a5d3f59325f",
+            "salt": "9d30c85ef105a10b0f236eac304edf84",
+            "rounds": 9000,
+            "digest": "d2fc1bf35e733cd7d11f25d05a28c86cef33f2adec7f120f9dc16fadeb050b87"
+          }
+        },
+        "standard": {
+          "target": {
+            "name": "target",
+            "key": "8ec06eb5c0695074301a191b61b4dc5f",
+            "salt": "4498b4e6a674ea3d64b3e59963cf9763",
+            "rounds": 13000,
+            "digest": "6ff11388c73220c92c177d552b209e12b66ac45f8e35cd1bb74075dacd3366e9"
+          },
+          "owner": {
+            "name": "owner",
+            "key": "2edd8e343dc84c91fbda3245b588d4f6",
+            "salt": "f847f6159af6c967e6b4684ef384fb53",
+            "rounds": 9000,
+            "digest": "2400568d9795a7040b9c3b69931bc1ecd351306aa652cb9a57fe99fae132b5bf"
+          }
+        },
+        "busy": {
+          "target": {
+            "name": "target",
+            "key": "1186a57fc359848e8452380f1eefa5a8",
+            "salt": "73ec61b204c66a689492d27277cf5698",
+            "rounds": 13000,
+            "digest": "a1ca29752a6524e05d435df8b3b0a3805e790988305c451637b52528509202cd"
+          },
+          "owner": {
+            "name": "owner",
+            "key": "93a1c3d2ccf2de551cacbe7e4990c7d7",
+            "salt": "e0ae9a9aacf0354a49b8249d2e6832b2",
+            "rounds": 9000,
+            "digest": "7084b900306a13115cb3daff33991107dc1803d5cc4f28d5255eb44e9f6bb378"
+          },
+          "blocker": {
+            "name": "blocker",
+            "key": "0aabf1616f6a7c60f768f390bdfe9e6c",
+            "salt": "1aeed009ad2752f8bfe6dcddfa50687a",
+            "rounds": 20000,
+            "digest": "d6526e46291ea41316cf662eceed46ef7c107758500348aae2dde067749b427e"
+          }
+        }
+      },
+      "order": [
+        [
+          "busy",
+          "held_early"
+        ],
+        [
+          "short",
+          "held_sham"
+        ],
+        [
+          "standard",
+          "duplicate"
+        ],
+        [
+          "busy",
+          "unlimited_late"
+        ],
+        [
+          "short",
+          "unlimited_early"
+        ],
+        [
+          "short",
+          "bad_digest"
+        ],
+        [
+          "short",
+          "missing_notice"
+        ],
+        [
+          "busy",
+          "held_late"
+        ],
+        [
+          "standard",
+          "revoked"
+        ],
+        [
+          "short",
+          "revoked"
+        ],
+        [
+          "busy",
+          "bad_digest"
+        ],
+        [
+          "short",
+          "native_early"
+        ],
+        [
+          "busy",
+          "held_late_precheck"
+        ],
+        [
+          "standard",
+          "held_late"
+        ],
+        [
+          "standard",
+          "bad_digest"
+        ],
+        [
+          "standard",
+          "native_early"
+        ],
+        [
+          "short",
+          "unlimited_late"
+        ],
+        [
+          "busy",
+          "revoked"
+        ],
+        [
+          "short",
+          "native_late"
+        ],
+        [
+          "busy",
+          "stale"
+        ],
+        [
+          "standard",
+          "held_sham"
+        ],
+        [
+          "short",
+          "held_early"
+        ],
+        [
+          "standard",
+          "native_late"
+        ],
+        [
+          "standard",
+          "held_late_precheck"
+        ],
+        [
+          "busy",
+          "missing_notice"
+        ],
+        [
+          "standard",
+          "unlimited_early"
+        ],
+        [
+          "short",
+          "held_late_precheck"
+        ],
+        [
+          "standard",
+          "held_early"
+        ],
+        [
+          "short",
+          "duplicate"
+        ],
+        [
+          "standard",
+          "unlimited_late"
+        ],
+        [
+          "standard",
+          "stale"
+        ],
+        [
+          "busy",
+          "native_late"
+        ],
+        [
+          "busy",
+          "unlimited_early"
+        ],
+        [
+          "short",
+          "held_late"
+        ],
+        [
+          "standard",
+          "missing_notice"
+        ],
+        [
+          "short",
+          "stale"
+        ],
+        [
+          "busy",
+          "native_early"
+        ],
+        [
+          "busy",
+          "held_sham"
+        ],
+        [
+          "busy",
+          "duplicate"
+        ]
+      ]
+    },
+    {
+      "block": 1,
+      "workloads": {
+        "short": {
+          "target": {
+            "name": "target",
+            "key": "0ee1c3b137bcd37d1fec027fc3f27f9e",
+            "salt": "dcdf9e9f82fa5bb60db11ff1ee20db46",
+            "rounds": 6500,
+            "digest": "777fe1a1a7b29df9741af0e161dbe0128fbfff6a3369da65e93170a3c04145a3"
+          },
+          "owner": {
+            "name": "owner",
+            "key": "096447116aaebe5f195be0b7be21b77a",
+            "salt": "7af10b8abba1688b8cab0ddde454fe49",
+            "rounds": 9000,
+            "digest": "c06f9b0eb6ef288c4f21b38b40e4a0825e02f7ba81ec0b47c55bc4ca2fbf8c42"
+          }
+        },
+        "standard": {
+          "target": {
+            "name": "target",
+            "key": "b4a7c21876a446ee5c83f5aa26283500",
+            "salt": "eabc4c5b15c87acf9abfc234cd0faa1d",
+            "rounds": 13000,
+            "digest": "d3c53711cf4c0611d1704fc8c7da57d6977f49b78651465d3b25e8b3cf87db60"
+          },
+          "owner": {
+            "name": "owner",
+            "key": "6105b8e1e154bc4a4d4e6306db734537",
+            "salt": "75ccbaa67d320f597518f0e8d19f3332",
+            "rounds": 9000,
+            "digest": "c38ee791cf82f1f70c83c9a3997db6d923d39f5a69fc01a076cf704494d69b24"
+          }
+        },
+        "busy": {
+          "target": {
+            "name": "target",
+            "key": "43e5d1716c36aac0025e42a47b565eaa",
+            "salt": "1d359b21da76a83878c5d02c9d447a06",
+            "rounds": 13000,
+            "digest": "9e6f90967a8aa6f3b2e1498573c69f300c3115e376cd88367efdcd4264e31fb1"
+          },
+          "owner": {
+            "name": "owner",
+            "key": "a0f8f1f619d8512eb0c60e8f74c2e627",
+            "salt": "4191dc5a159f6e99682ec581d857c0f7",
+            "rounds": 9000,
+            "digest": "e51b9c2b9a9a7af8e3244ca9a2a2c4a4d386464624fcff11f5077d9b48d0776d"
+          },
+          "blocker": {
+            "name": "blocker",
+            "key": "68d9f0f24f9bdc48d1bc64dd33e169a0",
+            "salt": "946b8a5ef84c7cc09a3b2e7bd63d0e69",
+            "rounds": 20000,
+            "digest": "a801805d3b14749c40d61066709ba38304f92dcb095aa69f88ca4aa1501cbd9b"
+          }
+        }
+      },
+      "order": [
+        [
+          "busy",
+          "revoked"
+        ],
+        [
+          "short",
+          "held_late_precheck"
+        ],
+        [
+          "busy",
+          "native_late"
+        ],
+        [
+          "short",
+          "native_early"
+        ],
+        [
+          "standard",
+          "unlimited_late"
+        ],
+        [
+          "standard",
+          "held_sham"
+        ],
+        [
+          "standard",
+          "held_early"
+        ],
+        [
+          "short",
+          "unlimited_early"
+        ],
+        [
+          "short",
+          "revoked"
+        ],
+        [
+          "short",
+          "held_early"
+        ],
+        [
+          "standard",
+          "duplicate"
+        ],
+        [
+          "short",
+          "held_sham"
+        ],
+        [
+          "short",
+          "held_late"
+        ],
+        [
+          "busy",
+          "stale"
+        ],
+        [
+          "busy",
+          "held_late"
+        ],
+        [
+          "standard",
+          "held_late_precheck"
+        ],
+        [
+          "busy",
+          "held_late_precheck"
+        ],
+        [
+          "busy",
+          "bad_digest"
+        ],
+        [
+          "short",
+          "missing_notice"
+        ],
+        [
+          "busy",
+          "held_early"
+        ],
+        [
+          "short",
+          "bad_digest"
+        ],
+        [
+          "busy",
+          "native_early"
+        ],
+        [
+          "busy",
+          "missing_notice"
+        ],
+        [
+          "standard",
+          "revoked"
+        ],
+        [
+          "standard",
+          "native_early"
+        ],
+        [
+          "short",
+          "native_late"
+        ],
+        [
+          "short",
+          "duplicate"
+        ],
+        [
+          "standard",
+          "held_late"
+        ],
+        [
+          "busy",
+          "unlimited_late"
+        ],
+        [
+          "standard",
+          "unlimited_early"
+        ],
+        [
+          "short",
+          "unlimited_late"
+        ],
+        [
+          "busy",
+          "unlimited_early"
+        ],
+        [
+          "standard",
+          "bad_digest"
+        ],
+        [
+          "standard",
+          "native_late"
+        ],
+        [
+          "busy",
+          "duplicate"
+        ],
+        [
+          "standard",
+          "stale"
+        ],
+        [
+          "busy",
+          "held_sham"
+        ],
+        [
+          "short",
+          "stale"
+        ],
+        [
+          "standard",
+          "missing_notice"
+        ]
+      ]
+    }
+  ]
+}

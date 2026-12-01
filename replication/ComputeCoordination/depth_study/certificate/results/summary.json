@@ -1,0 +1,1478 @@
+{
+  "owner": {
+    "capture_agreement": {
+      "independent": 72,
+      "marginal": 70,
+      "raw": 62,
+      "shortcut": 69,
+      "support": 70,
+      "wait": 72
+    },
+    "n": 72,
+    "primary": {
+      "archived_tokens": 43824,
+      "comparisons": {
+        "independent_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.08051543209876541,
+              0.14966226851851855
+            ],
+            "mean": 0.11389814814814814
+          },
+          "utility": {
+            "ci95": [
+              0.058750000000000004,
+              0.12402777777777785
+            ],
+            "mean": 0.09138888888888891
+          }
+        },
+        "marginal_vs_independent": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              -0.042216049382716045,
+              0.0
+            ],
+            "mean": -0.015981481481481482
+          },
+          "utility": {
+            "ci95": [
+              -0.013055555555555555,
+              0.02611111111111111
+            ],
+            "mean": 0.006527777777777777
+          }
+        },
+        "marginal_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.07180555555555553,
+              0.12402777777777775
+            ],
+            "mean": 0.09791666666666667
+          },
+          "utility": {
+            "ci95": [
+              0.07180555555555555,
+              0.12402777777777785
+            ],
+            "mean": 0.0979166666666667
+          }
+        },
+        "marginal_vs_shortcut": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.0,
+              0.01958333333333333
+            ],
+            "mean": 0.006527777777777777
+          },
+          "utility": {
+            "ci95": [
+              0.0,
+              0.01958333333333336
+            ],
+            "mean": 0.006527777777777787
+          }
+        },
+        "marginal_vs_support": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "utility": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "shortcut_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.06527777777777775,
+              0.11749999999999997
+            ],
+            "mean": 0.09138888888888888
+          },
+          "utility": {
+            "ci95": [
+              0.06527777777777778,
+              0.11750000000000001
+            ],
+            "mean": 0.09138888888888891
+          }
+        },
+        "support_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.07180555555555553,
+              0.12402777777777775
+            ],
+            "mean": 0.09791666666666667
+          },
+          "utility": {
+            "ci95": [
+              0.07180555555555555,
+              0.12402777777777785
+            ],
+            "mean": 0.0979166666666667
+          }
+        },
+        "wait_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.09722222222222222,
+              -0.013888888888888888
+            ],
+            "mean": -0.05555555555555555
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              -0.17784722222222218,
+              -0.02986874999999998
+            ],
+            "mean": -0.10157253086419754
+          },
+          "utility": {
+            "ci95": [
+              -0.5171861111111112,
+              0.07005555555555558
+            ],
+            "mean": -0.20352777777777772
+          }
+        }
+      },
+      "policy_metrics": {
+        "independent": {
+          "commit": 0.5277777777777778,
+          "different_actions_vs_raw": 18,
+          "independent_regret": 0.0,
+          "utility": 1.5559722222222223
+        },
+        "marginal": {
+          "commit": 0.5277777777777778,
+          "different_actions_vs_raw": 15,
+          "hypothetical_calls_avoided": 57,
+          "hypothetical_tokens_avoided": 34686,
+          "independent_regret": 0.015981481481481482,
+          "utility": 1.5625
+        },
+        "raw": {
+          "commit": 0.5277777777777778,
+          "different_actions_vs_raw": 0,
+          "independent_regret": 0.11389814814814814,
+          "utility": 1.4645833333333333
+        },
+        "shortcut": {
+          "commit": 0.5277777777777778,
+          "different_actions_vs_raw": 14,
+          "hypothetical_calls_avoided": 36,
+          "hypothetical_tokens_avoided": 21912,
+          "independent_regret": 0.02250925925925926,
+          "utility": 1.5559722222222223
+        },
+        "support": {
+          "commit": 0.5277777777777778,
+          "different_actions_vs_raw": 15,
+          "hypothetical_calls_avoided": 51,
+          "hypothetical_tokens_avoided": 31042,
+          "independent_regret": 0.015981481481481482,
+          "utility": 1.5625
+        },
+        "wait": {
+          "commit": 0.4722222222222222,
+          "different_actions_vs_raw": 27,
+          "independent_regret": 0.21547067901234568,
+          "utility": 1.2610555555555556
+        }
+      }
+    },
+    "repeat": {
+      "archived_tokens": 43824,
+      "comparisons": {
+        "independent_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.08486111111111108,
+              0.13849999999999998
+            ],
+            "mean": 0.10926851851851851
+          },
+          "utility": {
+            "ci95": [
+              0.07180555555555554,
+              0.11097222222222228
+            ],
+            "mean": 0.09138888888888891
+          }
+        },
+        "marginal_vs_independent": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              -0.034055555555555554,
+              0.0
+            ],
+            "mean": -0.011351851851851853
+          },
+          "utility": {
+            "ci95": [
+              0.0,
+              0.01958333333333333
+            ],
+            "mean": 0.006527777777777777
+          }
+        },
+        "marginal_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.07833333333333331,
+              0.11749999999999997
+            ],
+            "mean": 0.09791666666666667
+          },
+          "utility": {
+            "ci95": [
+              0.07833333333333335,
+              0.11750000000000001
+            ],
+            "mean": 0.09791666666666668
+          }
+        },
+        "marginal_vs_shortcut": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "utility": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "marginal_vs_support": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "utility": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          }
+        },
+        "shortcut_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.07833333333333331,
+              0.11749999999999997
+            ],
+            "mean": 0.09791666666666667
+          },
+          "utility": {
+            "ci95": [
+              0.07833333333333335,
+              0.11750000000000001
+            ],
+            "mean": 0.09791666666666668
+          }
+        },
+        "support_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.07833333333333331,
+              0.11749999999999997
+            ],
+            "mean": 0.09791666666666667
+          },
+          "utility": {
+            "ci95": [
+              0.07833333333333335,
+              0.11750000000000001
+            ],
+            "mean": 0.09791666666666668
+          }
+        },
+        "wait_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.09722222222222222,
+              -0.013888888888888888
+            ],
+            "mean": -0.05555555555555555
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              -0.1791842978395061,
+              -0.037466705246913604
+            ],
+            "mean": -0.10620216049382718
+          },
+          "utility": {
+            "ci95": [
+              -0.5187986111111114,
+              0.070076388888889
+            ],
+            "mean": -0.20352777777777775
+          }
+        }
+      },
+      "policy_metrics": {
+        "independent": {
+          "commit": 0.5277777777777778,
+          "different_actions_vs_raw": 16,
+          "independent_regret": 0.0,
+          "utility": 1.5559722222222223
+        },
+        "marginal": {
+          "commit": 0.5277777777777778,
+          "different_actions_vs_raw": 15,
+          "hypothetical_calls_avoided": 57,
+          "hypothetical_tokens_avoided": 34686,
+          "independent_regret": 0.011351851851851853,
+          "utility": 1.5625
+        },
+        "raw": {
+          "commit": 0.5277777777777778,
+          "different_actions_vs_raw": 0,
+          "independent_regret": 0.10926851851851851,
+          "utility": 1.4645833333333333
+        },
+        "shortcut": {
+          "commit": 0.5277777777777778,
+          "different_actions_vs_raw": 15,
+          "hypothetical_calls_avoided": 36,
+          "hypothetical_tokens_avoided": 21912,
+          "independent_regret": 0.011351851851851853,
+          "utility": 1.5625
+        },
+        "support": {
+          "commit": 0.5277777777777778,
+          "different_actions_vs_raw": 15,
+          "hypothetical_calls_avoided": 51,
+          "hypothetical_tokens_avoided": 31042,
+          "independent_regret": 0.011351851851851853,
+          "utility": 1.5625
+        },
+        "wait": {
+          "commit": 0.4722222222222222,
+          "different_actions_vs_raw": 27,
+          "independent_regret": 0.21547067901234568,
+          "utility": 1.2610555555555556
+        }
+      }
+    },
+    "routing": {
+      "marginal": {
+        "early": 2,
+        "undecided": 15,
+        "wait": 55
+      },
+      "shortcut": {
+        "undecided": 36,
+        "wait": 36
+      },
+      "support": {
+        "undecided": 21,
+        "wait": 51
+      }
+    }
+  },
+  "pooled": {
+    "capture_agreement": {
+      "independent": 144,
+      "marginal": 142,
+      "raw": 121,
+      "shortcut": 134,
+      "support": 138,
+      "wait": 144
+    },
+    "n": 144,
+    "primary": {
+      "archived_tokens": 87720,
+      "comparisons": {
+        "independent_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.034722222222222224,
+              0.0
+            ],
+            "mean": -0.013888888888888888
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.08550079089506178,
+              0.14602549189814806
+            ],
+            "mean": 0.1151003086419753
+          },
+          "utility": {
+            "ci95": [
+              -0.03563229166666667,
+              0.12863888888888883
+            ],
+            "mean": 0.06061111111111113
+          }
+        },
+        "marginal_vs_independent": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.020833333333333332
+            ],
+            "mean": 0.006944444444444444
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              -0.0305772762345679,
+              -0.003803240740740743
+            ],
+            "mean": -0.016063271604938274
+          },
+          "utility": {
+            "ci95": [
+              -0.023888888888888897,
+              0.11930555555555561
+            ],
+            "mean": 0.03108333333333333
+          }
+        },
+        "marginal_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.020833333333333332,
+              0.0
+            ],
+            "mean": -0.006944444444444444
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.06983294753086419,
+              0.12894736689814815
+            ],
+            "mean": 0.09903703703703703
+          },
+          "utility": {
+            "ci95": [
+              0.062208333333333324,
+              0.12173611111111111
+            ],
+            "mean": 0.09169444444444445
+          }
+        },
+        "marginal_vs_shortcut": {
+          "commit": {
+            "ci95": [
+              -0.020833333333333332,
+              0.0
+            ],
+            "mean": -0.006944444444444444
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.014551311728395062,
+              0.05900887345679013
+            ],
+            "mean": 0.03542592592592592
+          },
+          "utility": {
+            "ci95": [
+              0.005125000000000011,
+              0.05198611111111118
+            ],
+            "mean": 0.02808333333333334
+          }
+        },
+        "marginal_vs_support": {
+          "commit": {
+            "ci95": [
+              -0.020833333333333332,
+              0.0
+            ],
+            "mean": -0.006944444444444444
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.0,
+              0.029102623456790124
+            ],
+            "mean": 0.01424537037037037
+          },
+          "utility": {
+            "ci95": [
+              -0.009176041666666657,
+              0.02388888888888889
+            ],
+            "mean": 0.0069027777777777785
+          }
+        },
+        "shortcut_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.045138888888888874,
+              0.08263888888888891
+            ],
+            "mean": 0.0636111111111111
+          },
+          "utility": {
+            "ci95": [
+              0.04513888888888889,
+              0.08263888888888886
+            ],
+            "mean": 0.06361111111111112
+          }
+        },
+        "support_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.060347222222222205,
+              0.11140277777777789
+            ],
+            "mean": 0.08479166666666667
+          },
+          "utility": {
+            "ci95": [
+              0.060347222222222205,
+              0.11140277777777782
+            ],
+            "mean": 0.08479166666666668
+          }
+        },
+        "wait_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.125,
+              -0.05555555555555555
+            ],
+            "mean": -0.09027777777777778
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              -0.3145550636574076,
+              -0.1282665412808643
+            ],
+            "mean": -0.22031867283950618
+          },
+          "utility": {
+            "ci95": [
+              -0.755226388888889,
+              -0.1922510416666668
+            ],
+            "mean": -0.4613055555555555
+          }
+        }
+      },
+      "policy_metrics": {
+        "independent": {
+          "commit": 0.5972222222222222,
+          "different_actions_vs_raw": 30,
+          "independent_regret": 0.0,
+          "utility": 2.000375
+        },
+        "marginal": {
+          "commit": 0.6041666666666666,
+          "different_actions_vs_raw": 24,
+          "hypothetical_calls_avoided": 114,
+          "hypothetical_tokens_avoided": 69429,
+          "independent_regret": 0.016063271604938274,
+          "utility": 2.031458333333333
+        },
+        "raw": {
+          "commit": 0.6111111111111112,
+          "different_actions_vs_raw": 0,
+          "independent_regret": 0.1151003086419753,
+          "utility": 1.9397638888888888
+        },
+        "shortcut": {
+          "commit": 0.6111111111111112,
+          "different_actions_vs_raw": 17,
+          "hypothetical_calls_avoided": 65,
+          "hypothetical_tokens_avoided": 39611,
+          "independent_regret": 0.0514891975308642,
+          "utility": 2.003375
+        },
+        "support": {
+          "commit": 0.6111111111111112,
+          "different_actions_vs_raw": 21,
+          "hypothetical_calls_avoided": 98,
+          "hypothetical_tokens_avoided": 59699,
+          "independent_regret": 0.030308641975308644,
+          "utility": 2.0245555555555557
+        },
+        "wait": {
+          "commit": 0.5208333333333334,
+          "different_actions_vs_raw": 52,
+          "independent_regret": 0.33541898148148147,
+          "utility": 1.4784583333333334
+        }
+      }
+    },
+    "repeat": {
+      "archived_tokens": 87720,
+      "comparisons": {
+        "independent_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.041666666666666664,
+              0.0
+            ],
+            "mean": -0.020833333333333332
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.09456612654320994,
+              0.1585315972222221
+            ],
+            "mean": 0.12590046296296295
+          },
+          "utility": {
+            "ci95": [
+              -0.03226597222222226,
+              0.13891666666666655
+            ],
+            "mean": 0.0675138888888889
+          }
+        },
+        "marginal_vs_independent": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.020833333333333332
+            ],
+            "mean": 0.006944444444444444
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              -0.02807947530864198,
+              -0.001662037037037037
+            ],
+            "mean": -0.013748456790123457
+          },
+          "utility": {
+            "ci95": [
+              -0.023888888888888897,
+              0.11929166666666667
+            ],
+            "mean": 0.03108333333333333
+          }
+        },
+        "marginal_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.027777777777777776,
+              0.0
+            ],
+            "mean": -0.013888888888888888
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.08286574074074077,
+              0.14359104938271597
+            ],
+            "mean": 0.1121520061728395
+          },
+          "utility": {
+            "ci95": [
+              0.06369444444444444,
+              0.1344305555555555
+            ],
+            "mean": 0.09859722222222222
+          }
+        },
+        "marginal_vs_shortcut": {
+          "commit": {
+            "ci95": [
+              -0.027777777777777776,
+              0.0
+            ],
+            "mean": -0.013888888888888888
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.015415895061728394,
+              0.05364351851851853
+            ],
+            "mean": 0.03333256172839506
+          },
+          "utility": {
+            "ci95": [
+              -0.00822222222222222,
+              0.04777777777777778
+            ],
+            "mean": 0.019777777777777776
+          }
+        },
+        "marginal_vs_support": {
+          "commit": {
+            "ci95": [
+              -0.027777777777777776,
+              0.0
+            ],
+            "mean": -0.013888888888888888
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.0035246913580246914,
+              0.017623456790123455
+            ],
+            "mean": 0.010574074074074074
+          },
+          "utility": {
+            "ci95": [
+              -0.020166666666666666,
+              0.012875000000000004
+            ],
+            "mean": -0.00411111111111111
+          }
+        },
+        "shortcut_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.05493055555555554,
+              0.10326388888888896
+            ],
+            "mean": 0.07881944444444444
+          },
+          "utility": {
+            "ci95": [
+              0.05493055555555558,
+              0.10326388888888888
+            ],
+            "mean": 0.07881944444444446
+          }
+        },
+        "support_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.07229166666666668,
+              0.13301697530864195
+            ],
+            "mean": 0.10157793209876542
+          },
+          "utility": {
+            "ci95": [
+              0.0728333333333333,
+              0.13527777777777772
+            ],
+            "mean": 0.10270833333333333
+          }
+        },
+        "wait_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.13194444444444445,
+              -0.0625
+            ],
+            "mean": -0.09722222222222222
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              -0.306292515432099,
+              -0.11863134645061735
+            ],
+            "mean": -0.20951851851851855
+          },
+          "utility": {
+            "ci95": [
+              -0.7537253472222224,
+              -0.18637500000000015
+            ],
+            "mean": -0.4544027777777777
+          }
+        }
+      },
+      "policy_metrics": {
+        "independent": {
+          "commit": 0.5972222222222222,
+          "different_actions_vs_raw": 31,
+          "independent_regret": 0.0,
+          "utility": 2.000375
+        },
+        "marginal": {
+          "commit": 0.6041666666666666,
+          "different_actions_vs_raw": 27,
+          "hypothetical_calls_avoided": 114,
+          "hypothetical_tokens_avoided": 69429,
+          "independent_regret": 0.013748456790123457,
+          "utility": 2.031458333333333
+        },
+        "raw": {
+          "commit": 0.6180555555555556,
+          "different_actions_vs_raw": 0,
+          "independent_regret": 0.12590046296296295,
+          "utility": 1.9328611111111111
+        },
+        "shortcut": {
+          "commit": 0.6180555555555556,
+          "different_actions_vs_raw": 20,
+          "hypothetical_calls_avoided": 65,
+          "hypothetical_tokens_avoided": 39611,
+          "independent_regret": 0.047081018518518515,
+          "utility": 2.0116805555555555
+        },
+        "support": {
+          "commit": 0.6180555555555556,
+          "different_actions_vs_raw": 24,
+          "hypothetical_calls_avoided": 98,
+          "hypothetical_tokens_avoided": 59699,
+          "independent_regret": 0.02432253086419753,
+          "utility": 2.0355694444444445
+        },
+        "wait": {
+          "commit": 0.5208333333333334,
+          "different_actions_vs_raw": 55,
+          "independent_regret": 0.33541898148148147,
+          "utility": 1.4784583333333334
+        }
+      }
+    },
+    "routing": {
+      "marginal": {
+        "early": 6,
+        "undecided": 30,
+        "wait": 108
+      },
+      "shortcut": {
+        "undecided": 79,
+        "wait": 65
+      },
+      "support": {
+        "undecided": 46,
+        "wait": 98
+      }
+    }
+  },
+  "receiver": {
+    "capture_agreement": {
+      "independent": 72,
+      "marginal": 72,
+      "raw": 59,
+      "shortcut": 65,
+      "support": 68,
+      "wait": 72
+    },
+    "n": 72,
+    "primary": {
+      "archived_tokens": 43896,
+      "comparisons": {
+        "independent_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.06944444444444445,
+              0.0
+            ],
+            "mean": -0.027777777777777776
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.06878809799382717,
+              0.16881873070987655
+            ],
+            "mean": 0.11630246913580247
+          },
+          "utility": {
+            "ci95": [
+              -0.1531576388888889,
+              0.15713888888888886
+            ],
+            "mean": 0.029833333333333344
+          }
+        },
+        "marginal_vs_independent": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.041666666666666664
+            ],
+            "mean": 0.013888888888888888
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              -0.03319980709876543,
+              0.0
+            ],
+            "mean": -0.016145061728395062
+          },
+          "utility": {
+            "ci95": [
+              -0.047777777777777794,
+              0.22663888888888892
+            ],
+            "mean": 0.055638888888888884
+          }
+        },
+        "marginal_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.041666666666666664,
+              0.0
+            ],
+            "mean": -0.013888888888888888
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.0499320987654321,
+              0.15498456790123455
+            ],
+            "mean": 0.1001574074074074
+          },
+          "utility": {
+            "ci95": [
+              0.035833333333333335,
+              0.1433333333333333
+            ],
+            "mean": 0.08547222222222223
+          }
+        },
+        "marginal_vs_shortcut": {
+          "commit": {
+            "ci95": [
+              -0.041666666666666664,
+              0.0
+            ],
+            "mean": -0.013888888888888888
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.022053240740740738,
+              0.11026620370370371
+            ],
+            "mean": 0.06432407407407408
+          },
+          "utility": {
+            "ci95": [
+              0.0037222222222222223,
+              0.09741666666666667
+            ],
+            "mean": 0.04963888888888889
+          }
+        },
+        "marginal_vs_support": {
+          "commit": {
+            "ci95": [
+              -0.041666666666666664,
+              0.0
+            ],
+            "mean": -0.013888888888888888
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.0,
+              0.05698148148148149
+            ],
+            "mean": 0.02849074074074074
+          },
+          "utility": {
+            "ci95": [
+              -0.020166666666666663,
+              0.04777777777777778
+            ],
+            "mean": 0.013805555555555557
+          }
+        },
+        "shortcut_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.011944444444444445,
+              0.05972222222222222
+            ],
+            "mean": 0.035833333333333335
+          },
+          "utility": {
+            "ci95": [
+              0.011944444444444436,
+              0.059722222222222246
+            ],
+            "mean": 0.035833333333333335
+          }
+        },
+        "support_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.035833333333333335,
+              0.11944444444444446
+            ],
+            "mean": 0.07166666666666667
+          },
+          "utility": {
+            "ci95": [
+              0.03583333333333332,
+              0.11944444444444444
+            ],
+            "mean": 0.07166666666666667
+          }
+        },
+        "wait_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.18055555555555555,
+              -0.06944444444444445
+            ],
+            "mean": -0.125
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              -0.5142544945987654,
+              -0.17218661265432111
+            ],
+            "mean": -0.3390648148148148
+          },
+          "utility": {
+            "ci95": [
+              -1.2196576388888887,
+              -0.2539812499999999
+            ],
+            "mean": -0.7190833333333333
+          }
+        }
+      },
+      "policy_metrics": {
+        "independent": {
+          "commit": 0.6666666666666666,
+          "different_actions_vs_raw": 12,
+          "independent_regret": 0.0,
+          "utility": 2.444777777777778
+        },
+        "marginal": {
+          "commit": 0.6805555555555556,
+          "different_actions_vs_raw": 9,
+          "hypothetical_calls_avoided": 57,
+          "hypothetical_tokens_avoided": 34743,
+          "independent_regret": 0.016145061728395062,
+          "utility": 2.5004166666666667
+        },
+        "raw": {
+          "commit": 0.6944444444444444,
+          "different_actions_vs_raw": 0,
+          "independent_regret": 0.11630246913580247,
+          "utility": 2.4149444444444446
+        },
+        "shortcut": {
+          "commit": 0.6944444444444444,
+          "different_actions_vs_raw": 3,
+          "hypothetical_calls_avoided": 29,
+          "hypothetical_tokens_avoided": 17699,
+          "independent_regret": 0.08046913580246913,
+          "utility": 2.4507777777777777
+        },
+        "support": {
+          "commit": 0.6944444444444444,
+          "different_actions_vs_raw": 6,
+          "hypothetical_calls_avoided": 47,
+          "hypothetical_tokens_avoided": 28657,
+          "independent_regret": 0.0446358024691358,
+          "utility": 2.4866111111111113
+        },
+        "wait": {
+          "commit": 0.5694444444444444,
+          "different_actions_vs_raw": 25,
+          "independent_regret": 0.4553672839506173,
+          "utility": 1.695861111111111
+        }
+      }
+    },
+    "repeat": {
+      "archived_tokens": 43896,
+      "comparisons": {
+        "independent_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.08333333333333333,
+              0.0
+            ],
+            "mean": -0.041666666666666664
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.08719016203703706,
+              0.20398526234567899
+            ],
+            "mean": 0.1425324074074074
+          },
+          "utility": {
+            "ci95": [
+              -0.14938888888888893,
+              0.18288888888888882
+            ],
+            "mean": 0.043638888888888894
+          }
+        },
+        "marginal_vs_independent": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.041666666666666664
+            ],
+            "mean": 0.013888888888888888
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              -0.03319980709876543,
+              0.0
+            ],
+            "mean": -0.016145061728395062
+          },
+          "utility": {
+            "ci95": [
+              -0.047777777777777794,
+              0.22663888888888892
+            ],
+            "mean": 0.055638888888888884
+          }
+        },
+        "marginal_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.05555555555555555,
+              0.0
+            ],
+            "mean": -0.027777777777777776
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.07108024691358025,
+              0.19052469135802463
+            ],
+            "mean": 0.12638734567901233
+          },
+          "utility": {
+            "ci95": [
+              0.029472222222222247,
+              0.1709444444444444
+            ],
+            "mean": 0.09927777777777777
+          }
+        },
+        "marginal_vs_shortcut": {
+          "commit": {
+            "ci95": [
+              -0.05555555555555555,
+              0.0
+            ],
+            "mean": -0.027777777777777776
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.030831790123456788,
+              0.10739351851851854
+            ],
+            "mean": 0.06666512345679013
+          },
+          "utility": {
+            "ci95": [
+              -0.01644444444444444,
+              0.09741666666666665
+            ],
+            "mean": 0.03955555555555555
+          }
+        },
+        "marginal_vs_support": {
+          "commit": {
+            "ci95": [
+              -0.05555555555555555,
+              0.0
+            ],
+            "mean": -0.027777777777777776
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.007049382716049383,
+              0.03524691358024691
+            ],
+            "mean": 0.02114814814814815
+          },
+          "utility": {
+            "ci95": [
+              -0.04033333333333333,
+              0.02575000000000001
+            ],
+            "mean": -0.00822222222222222
+          }
+        },
+        "shortcut_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.02388888888888889,
+              0.10750000000000001
+            ],
+            "mean": 0.05972222222222222
+          },
+          "utility": {
+            "ci95": [
+              0.023888888888888873,
+              0.10749999999999998
+            ],
+            "mean": 0.05972222222222222
+          }
+        },
+        "support_vs_raw": {
+          "commit": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              0.04777777777777778,
+              0.1649614197530864
+            ],
+            "mean": 0.10523919753086419
+          },
+          "utility": {
+            "ci95": [
+              0.04777777777777778,
+              0.16722222222222222
+            ],
+            "mean": 0.1075
+          }
+        },
+        "wait_vs_raw": {
+          "commit": {
+            "ci95": [
+              -0.19444444444444445,
+              -0.08333333333333333
+            ],
+            "mean": -0.1388888888888889
+          },
+          "independent_expected_utility": {
+            "ci95": [
+              -0.48764544753086414,
+              -0.14154197530864207
+            ],
+            "mean": -0.3128348765432099
+          },
+          "utility": {
+            "ci95": [
+              -1.2182430555555555,
+              -0.24371041666666662
+            ],
+            "mean": -0.7052777777777777
+          }
+        }
+      },
+      "policy_metrics": {
+        "independent": {
+          "commit": 0.6666666666666666,
+          "different_actions_vs_raw": 15,
+          "independent_regret": 0.0,
+          "utility": 2.444777777777778
+        },
+        "marginal": {
+          "commit": 0.6805555555555556,
+          "different_actions_vs_raw": 12,
+          "hypothetical_calls_avoided": 57,
+          "hypothetical_tokens_avoided": 34743,
+          "independent_regret": 0.016145061728395062,
+          "utility": 2.5004166666666667
+        },
+        "raw": {
+          "commit": 0.7083333333333334,
+          "different_actions_vs_raw": 0,
+          "independent_regret": 0.1425324074074074,
+          "utility": 2.4011388888888887
+        },
+        "shortcut": {
+          "commit": 0.7083333333333334,
+          "different_actions_vs_raw": 5,
+          "hypothetical_calls_avoided": 29,
+          "hypothetical_tokens_avoided": 17699,
+          "independent_regret": 0.08281018518518518,
+          "utility": 2.460861111111111
+        },
+        "support": {
+          "commit": 0.7083333333333334,
+          "different_actions_vs_raw": 9,
+          "hypothetical_calls_avoided": 47,
+          "hypothetical_tokens_avoided": 28657,
+          "independent_regret": 0.03729320987654321,
+          "utility": 2.508638888888889
+        },
+        "wait": {
+          "commit": 0.5694444444444444,
+          "different_actions_vs_raw": 28,
+          "independent_regret": 0.4553672839506173,
+          "utility": 1.695861111111111
+        }
+      }
+    },
+    "routing": {
+      "marginal": {
+        "early": 4,
+        "undecided": 15,
+        "wait": 53
+      },
+      "shortcut": {
+        "undecided": 43,
+        "wait": 29
+      },
+      "support": {
+        "undecided": 25,
+        "wait": 47
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "selected_baseline": "hazard",
+  "worlds": {
+    "stable": {
+      "brier_reduction_vs_independent": {
+        "ci95": [
+          0.002175681570535789,
+          0.005366556261635183
+        ],
+        "estimate": 0.003785257010782065
+      },
+      "logloss_reduction_vs_independent": {
+        "ci95": [
+          0.7608851717715166,
+          0.8777570929368089
+        ],
+        "estimate": 0.819511379012379
+      },
+      "utility_gain_vs_independent": {
+        "ci95": [
+          -0.007270807291666672,
+          0.017720429687500004
+        ],
+        "estimate": 0.005838541666666666
+      },
+      "utility_gain_vs_selected": {
+        "ci95": [
+          0.0030311718750000004,
+          0.02718815104166667
+        ],
+        "estimate": 0.014955729166666668
+      }
+    },
+    "swapped": {
+      "brier_reduction_vs_independent": {
+        "ci95": [
+          -0.004920225847030656,
+          -0.0022444998056808016
+        ],
+        "estimate": -0.0036253074318242672
+      },
+      "logloss_reduction_vs_independent": {
+        "ci95": [
+          -0.9244028213899509,
+          -0.8782054714448191
+        ],
+        "estimate": -0.9014311049607144
+      },
+      "utility_gain_vs_independent": {
+        "ci95": [
+          -0.06538877604166665,
+          -0.021311601562500004
+        ],
+        "estimate": -0.04276822916666667
+      },
+      "utility_gain_vs_selected": {
+        "ci95": [
+          -0.03723033854166665,
+          -0.007267122395833331
+        ],
+        "estimate": -0.021905729166666665
+      }
+    },
+    "swapped_minus_stable": {
+      "brier_reduction_vs_independent": {
+        "ci95": [
+          -0.009132415756745489,
+          -0.005602959332355457
+        ],
+        "estimate": -0.007410564442606332
+      },
+      "logloss_reduction_vs_independent": {
+        "ci95": [
+          -1.7866230299269155,
+          -1.6556086110203967
+        ],
+        "estimate": -1.7209424839730934
+      },
+      "utility_gain_vs_independent": {
+        "ci95": [
+          -0.06862239583333332,
+          -0.029372395833333332
+        ],
+        "estimate": -0.04860677083333333
+      },
+      "utility_gain_vs_selected": {
+        "ci95": [
+          -0.05444486979166666,
+          -0.020015625000000002
+        ],
+        "estimate": -0.03686145833333333
+      }
+    }
+  }
+}

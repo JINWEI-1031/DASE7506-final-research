@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-12-01T06:44:36.615626+00:00",
+  "sources": {
+    "research_followup/native/PLAN.md": "3c98871355f5e1665c234b498506d86c7968cf27fa893e9874ba834a634fc40b",
+    "research_followup/native/capture.py": "4729928cbb93983f0c26c22c9d4ba14cf508928268a14257cfb5cd9c138ca34c",
+    "research_followup/native/analyze.py": "bc6fa344f0777fc85e1777ecb41c5b998dd86c20d9c48df71cfe23af3bd202d2",
+    "depth_study/live/run.py": "cdd3a57886e2333fafc5e30a212c5029e1c1d27e1f7b480cb293fe718f1dcf1a",
+    "depth_study/live/freeze.py": "4f706a227be129f305b1addb3bc85cf20e7fe25f0b68b8da6351a0135df067fc"
+  },
+  "seed": 75064103,
+  "blocks": 48,
+  "cpu": 7,
+  "allowed": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+  "system": "Windows-10-10.0.19045-SP0"
+}

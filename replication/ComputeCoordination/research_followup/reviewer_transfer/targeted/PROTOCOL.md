@@ -1,0 +1,14 @@
+# Targeted H55/H56 follow-up
+
+H55 and H56 were selected after observing where the original transfer bank's exact joint rule and best-single-rescue-cell shortcut disagreed. This is a targeted follow-up on these two synthetic templates. Freeze the response protocol and request bytes before acquiring new responses. Each template retains its four original snapshots, with a second copy changing only its fixed packet price. The high price is the smallest common integer for the template strictly above its original price that makes early communication strictly worse than waiting in all four snapshots, while preserving strictly positive net surplus from a commit. Use the original transfer prompt, strict single-action scoring, providers, requested model labels, temperature, thinking flags, and 96-token limit. The model-visible request contains the prompt and snapshot. Template IDs, assigned bins, counterfactual labels and scores are recorded offline.
+
+The two providers each receive the same 16 snapshots, making at most 32 single requests. Shuffle the fixed request list with seed 7506032256. Use one acquisition with zero retries. Write the attempt claim before the network call and retain each terminal record. Stop further requests to a provider after a transport, HTTP or provider-response failure. A completed refusal or an invalid model decision remains an outcome. A crash leaving a call without a terminal result consumes that attempt. Score partially available results with explicit assigned and scorable counts.
+
+The four original-price disagreement corners separate the exact joint action from the best-single-cell action. The other four original-price corners test agreement, and the eight high-price corners are matched negative controls. The offline scorer compares selected action, realized conditional expected net utility, wrong choices and matched utility differences against the exact joint rule, best-single-cell rule, always-early policy and a price-only policy that acts early in the original condition and waits at high price. The exact rule and price-only policy coincide on all 16 assigned snapshots. Report comparisons per provider and by bin, including whether each action sequence matches an entire policy on all assigned corners. The matched price shift tests price sensitivity on these cases. The outcome-selected templates support case-level comparisons and leave the model's internal decision mechanism unidentified.
+
+From the `ComputeCoordination` root, run the following to verify and reproduce scoring from the stored records with the standard library. `--freeze` creates the freeze before collection. `--collect` is the only mode that reads provider credentials and issues requests.
+
+```powershell
+python -B research_followup/reviewer_transfer/targeted/study.py --verify-only
+python -B research_followup/reviewer_transfer/targeted/study.py --score
+```

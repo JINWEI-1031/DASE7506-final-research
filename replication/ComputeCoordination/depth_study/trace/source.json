@@ -1,0 +1,17 @@
+{
+  "title": "Parallel Workloads Archive HPC2N Seth, archive-cleaned Standard Workload Format",
+  "filename": "HPC2N-2002-2.2-cln.swf",
+  "official_archive": "https://www.cs.huji.ac.il/labs/parallel/workload/l_hpc2n/index.html",
+  "official_gzip": "https://www.cs.huji.ac.il/labs/parallel/workload/l_hpc2n/HPC2N-2002-2.2-cln.swf.gz",
+  "field_schema": "https://www.cs.huji.ac.il/labs/parallel/workload/swf.html",
+  "mirror_urls": [
+    "https://raw.githubusercontent.com/DIR-LAB/deep-batch-scheduler/cd433e3d62a01705f255bd48cb55b393862800e7/data/HPC2N-2002-2.2-cln.swf",
+    "https://raw.githubusercontent.com/sobazino/TaskScheduling/bec94556266d9245f3f6a12bb1d490bdacee54db/Project/SobaZino/HPC2N-2002-2.2-cln.swf"
+  ],
+  "retrieved_utc_date": "2026-12-01",
+  "relative_timestamp_unit": "seconds",
+  "normalized_bytes": 19242100,
+  "normalized_sha256": "77b8993c73ae438385f6c0015708251f52dc316267b03ac19a406fbea2802afa",
+  "records_expected": 202871,
+  "attribution": "Åke Sandgren provided the workload and helped interpret it. Michael Jack arranged delivery to the Parallel Workloads Archive. Sarah Gingichashvili and Dror Feitelson converted the workload to SWF."
+}

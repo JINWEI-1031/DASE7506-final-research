@@ -1,0 +1,333 @@
+{
+  "scope": "Independent local re-scoring of extracted ZIP candidates and supplementary checks",
+  "main_run": {
+    "finished_utc": "2026-12-01T07:20:59.595345+00:00",
+    "python": "3.11.4",
+    "numpy": "1.26.4",
+    "scipy": "1.10.1",
+    "seconds": 152.703,
+    "bundle_inventory": {
+      "status": "matched",
+      "files": 1268
+    },
+    "followup": {
+      "dispatch": {
+        "seconds": 6.377,
+        "status": "matched",
+        "artifacts": {
+          "results.json": "b6275945f38fab9a330aae5e7eb2cae9b204d0f8c92a20dd3323b2d0a176bf49",
+          "cluster_totals.csv": "c5bc4d831a3c86fab85ca03c3cd7cd0a0b09170b51c45e9957a2d909a4fcd96b"
+        }
+      },
+      "policy": {
+        "seconds": 12.668,
+        "status": "matched",
+        "artifacts": {
+          "results/cluster_scores.csv": "bfd87bd4e86894e5808b639465ceee4bd68faf7f9e0563f5aa24893b83c506e6",
+          "results/contrasts.csv": "c404b09f45f559a143b29c5e49c964053a036f83e82ce8a5cd14ce26cfb19b3a",
+          "results/summary.json": "8e0be606991998c70c51c1dfe511152360a2a5042ffd2fb816a7a83dc89577d0"
+        }
+      },
+      "model": {
+        "seconds": 1.386,
+        "status": "matched",
+        "artifacts": {
+          "results/summary.json": "d574f05b6868d8bc2a33d94e070b05af7e8a561cc81bfa432dc8b0e4f590575c",
+          "results/templates.csv": "d44f21876f850e45df80f9931ee3f71c3dd1e743b4db543eb6c88472ae59bceb"
+        }
+      },
+      "native": {
+        "seconds": 5.048,
+        "status": "matched",
+        "artifacts": {
+          "results/summary.json": "7774674c26bd9fdf40c28581b80f71bae976ec119affa6ecda77e953044dd230",
+          "results/trials.csv": "8c09284c777822494f2327497a9a713af112b2cff54f0b142b9dda12fd7f9ce2"
+        },
+        "capture_source_hashes_checked": 5
+      },
+      "blinded_archive": {
+        "seconds": 5.467,
+        "status": "matched",
+        "artifacts": {
+          "archive_results.json": "e50107b7a683d91b47de53fbc2b111c9662774eea5224acc0949b4d7cb9ef00b",
+          "archive_actions.jsonl": "173aa2df73d000838cdc3be4dc53f0ed099324f54e075c1014b43efb748f84e6"
+        }
+      },
+      "blinded_fresh": {
+        "status": "request_lock_verified",
+        "oracle": {
+          "contracts": {
+            "notice": 8,
+            "tariff": 4
+          },
+          "model_request_count": 96,
+          "minimum_oracle_margin": 0.1964000000000002
+        },
+        "provider_network_attempts_archived": 0,
+        "archived_models": {
+          "deepseek": 0,
+          "qwen": 0
+        }
+      },
+      "blinded_stress": {
+        "seconds": 0.382,
+        "status": "matched",
+        "artifacts": {
+          "stress_results.json": "db633fdbb84f9585dbe131325fc3ccc508cccd53a82c8240d07ba6d64a9dc046"
+        }
+      },
+      "wait_option": {
+        "seconds": 37.976,
+        "status": "matched",
+        "artifacts": {
+          "results/summary.json": "3929fcc8d6647db1a90be9264c5babfd2d3b0b22ed02be38838ec17f324dd511",
+          "results/pairs.csv.gz": "8ad688dc669d0d1be33342faa20afe830414b0e6a681a2d8be7314cd781f5d89"
+        }
+      },
+      "owner_priority": {
+        "status": "matched",
+        "artifacts": {
+          "results.json": "9dac7807df3872f67385acb02737eb2ff129b85cc34fc204e40b733ba92963e9"
+        }
+      },
+      "interference": {
+        "status": "matched",
+        "artifacts": {
+          "independent_results.json": "e9293a381f7a045cf6a6ea18d383dfd3413f5004afad7d8dc499e82592d33595"
+        }
+      },
+      "trace_transfer": {
+        "seconds": 19.339,
+        "status": "matched",
+        "artifacts": {
+          "results.json": "b2b34da22789b24ae5a7f3c8ef59bd96447918a85e990afb7f29b7c28e861e4e"
+        }
+      },
+      "azure_queue": {
+        "seconds": 3.034,
+        "status": "matched",
+        "artifacts": {
+          "results.json": "f2c883c819135220029b3e3bebbd611d7c9d2974851b2d4d8a209a685211e37b"
+        }
+      }
+    },
+    "historical": {
+      "depth": {
+        "status": "matched",
+        "seconds": 55.034,
+        "outputs_by_stage": {
+          "policy": 10,
+          "policy_replication": 2,
+          "certificate": 2,
+          "live": 5,
+          "economics": 4,
+          "model_information": 4,
+          "cost_transfer": 2,
+          "qwen": 3,
+          "trace": 1
+        },
+        "input_hash_count": 939
+      }
+    },
+    "comparison": "Canonical JSON, decompressed LF-normalized gzip contents and LF-normalized text",
+    "scope": "Offline re-scoring; no model requests or native recapture"
+  },
+  "earlier_study_run": {
+    "finished_utc": "2026-12-01T07:04:39.183376+00:00",
+    "bundle_inventory": {
+      "status": "matched",
+      "files": 1242
+    },
+    "status": "matched",
+    "seconds": 78.629,
+    "outputs_by_stage": {
+      "earlier_outputs": 20
+    },
+    "input_hash_count": null
+  },
+  "supplementary_checks": {
+    "native_capture": {
+      "capture_source_hashes_match": 5,
+      "decoded_trials": 288,
+      "validated_job_proofs": 576
+    },
+    "figures": {
+      "matplotlib": "3.7.2",
+      "sha256": {
+        "coordination_diagnostics.pdf": "155f9ff8a49b3f4c1526469de81211fead83ca0a54a60f1cecb68ff3afd9271b",
+        "coordination_diagnostics.png": "21ae08d01547984a0cabb0b670abc370a74b6cb3f98c4ff547e21afe639c501c"
+      }
+    },
+    "qwen_witness": {
+      "baseline_matches_original_trace_and_metrics": true
+    },
+    "mamubench": {
+      "recorded_scripted_episodes": 175,
+      "paired_readouts_reconciled": 35
+    },
+    "sdsc_mirrors": {
+      "records_equal_field_by_field_in_order": 59715,
+      "primary_sha256": "2bb635f4b5793f52bd49ccb8fd913d95f9c5be6346925162cadcaf0117e28cf2",
+      "alternate_sha256": "64bc6c621c97fe10e74cfc6a8c568ba544fddd99c4f810473027dca99efc2ed1"
+    },
+    "hpc2n_mirrors": {
+      "identical_lf_normalized_sources": 3,
+      "records": 202871,
+      "sha256": "77b8993c73ae438385f6c0015708251f52dc316267b03ac19a406fbea2802afa"
+    },
+    "azure_csv": {
+      "sha256": "54e9a6d2a4bd06ba1e060304b900abbc74cbea53de96506e60fe5bb4f2277fb6"
+    },
+    "hpc2n_raw_replay": {
+      "matches_archived_results_byte_for_byte": true,
+      "sha256": "17a091209f21943f8c3eb511bd4c221dba0507637261f49832cbae0e21a120cb"
+    },
+    "deepseek_repeat_audit": {
+      "exact_action_agreement": 121,
+      "paired_requests": 144,
+      "sha256": {
+        "repeat_contracts.jsonl": "c276aee566bb756f213473d0ce62e351e638fa18b6102a6ada4f5b5c3abd71a3",
+        "repeat_summary.json": "52eca3c4b36bf4b0bd764dabb99ce546527e4c5673e600f7e49426c01704cbd6"
+      }
+    },
+    "owner_priority": {
+      "status": "matched",
+      "cases": 32256,
+      "artifacts": {
+        "results.json": "9dac7807df3872f67385acb02737eb2ff129b85cc34fc204e40b733ba92963e9"
+      }
+    },
+    "interference_independent": {
+      "status": "matched",
+      "paired_sessions": 128,
+      "artifacts": {
+        "independent_results.json": "e9293a381f7a045cf6a6ea18d383dfd3413f5004afad7d8dc499e82592d33595"
+      }
+    },
+    "interference_independent_grid": {
+      "status": "matched",
+      "cells": 18,
+      "paired_sessions_per_cell": 128,
+      "artifacts": {
+        "independent_grid_results.json": "c87b74f8e76b434d681597c0a7deafe018b6784c4bac319ffbe823f28e230d1a"
+      }
+    }
+  },
+  "fresh_blinded_audit": {
+    "finished_utc": "2026-12-01T09:48:32.507002+00:00",
+    "scope": "Read-only verification of the live primary ledger, locked simulator oracle and independent scores",
+    "status": "offline_scores_matched",
+    "verification": {
+      "contracts": {
+        "notice": 8,
+        "tariff": 4
+      },
+      "model_request_count": 96,
+      "minimum_oracle_margin": 0.1964000000000002
+    },
+    "provider_attempts": 97,
+    "distinct_requests": 96,
+    "retries": 1,
+    "ledger_sha256": "868d76c10f7a3cc7acd2fe7ad6277a87840a4b47e1189350a93e2a030ae442ac",
+    "models": {
+      "deepseek": {
+        "requested_model": "deepseek-flash",
+        "returned_model_counts": {
+          "deepseek-flash": 48
+        },
+        "network_attempts_recorded": 49,
+        "terminal_records": {
+          "scorable": 48
+        },
+        "provider_tokens_reported": {
+          "prompt_tokens": 22824,
+          "completion_tokens": 240,
+          "total_tokens": 23064
+        },
+        "provider_cost_reported": [],
+        "strata": {
+          "notice": {
+            "assigned_contracts": 8,
+            "assigned_corners": 32,
+            "observed_corners": 32,
+            "correct_corners": 17,
+            "complete_contracts": 8,
+            "all_corners_correct": 0,
+            "mean_regret_observed": 0.418575,
+            "mean_signed_interaction_complete": 0.0625,
+            "complete_action_patterns": {
+              "EWEE": 1,
+              "WWWW": 6,
+              "WWEE": 1
+            }
+          },
+          "tariff": {
+            "assigned_contracts": 4,
+            "assigned_corners": 16,
+            "observed_corners": 16,
+            "correct_corners": 13,
+            "complete_contracts": 4,
+            "all_corners_correct": 1,
+            "mean_regret_observed": 0.2396375,
+            "mean_signed_interaction_complete": null,
+            "complete_action_patterns": {
+              "WWWW": 3,
+              "WEWW": 1
+            }
+          }
+        }
+      },
+      "qwen": {
+        "requested_model": "qwen3.8-flash",
+        "returned_model_counts": {
+          "qwen3.8-flash": 48
+        },
+        "network_attempts_recorded": 48,
+        "terminal_records": {
+          "scorable": 48
+        },
+        "provider_tokens_reported": {
+          "prompt_tokens": 22272,
+          "completion_tokens": 480,
+          "total_tokens": 22752
+        },
+        "provider_cost_reported": [],
+        "strata": {
+          "notice": {
+            "assigned_contracts": 8,
+            "assigned_corners": 32,
+            "observed_corners": 32,
+            "correct_corners": 15,
+            "complete_contracts": 8,
+            "all_corners_correct": 0,
+            "mean_regret_observed": 0.39625,
+            "mean_signed_interaction_complete": -0.0625,
+            "complete_action_patterns": {
+              "EEWE": 1,
+              "EEEE": 3,
+              "WWEW": 1,
+              "WWWE": 1,
+              "WEEE": 1,
+              "WEWW": 1
+            }
+          },
+          "tariff": {
+            "assigned_contracts": 4,
+            "assigned_corners": 16,
+            "observed_corners": 16,
+            "correct_corners": 11,
+            "complete_contracts": 4,
+            "all_corners_correct": 0,
+            "mean_regret_observed": 0.240803125,
+            "mean_signed_interaction_complete": null,
+            "complete_action_patterns": {
+              "WWEW": 1,
+              "EEWW": 1,
+              "WEWE": 2
+            }
+          }
+        }
+      }
+    }
+  }
+}

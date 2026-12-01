@@ -1,0 +1,7190 @@
+[
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": true,
+      "hindsight": true,
+      "independent": true,
+      "joint": false,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": false,
+      "point": false,
+      "pooled": false,
+      "true_distribution": false,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 11,
+        "gain": 10,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 5,
+        "value": 11
+      }
+    ],
+    "case": "75112028-0-12",
+    "certificate": "ambiguous",
+    "cluster": 75112028,
+    "control": "hazard",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 3.772688126454193,
+      "no_auth_dependence": 2.0609213428518625,
+      "no_revision_dependence": 3.871037557581171,
+      "pooled": 3.8625861786122906,
+      "true_distribution": 3.9401938823948424
+    },
+    "joint_minus_control": -9.116,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 8,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          3
+        ],
+        "immediate_quote_delay": [
+          9,
+          12
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 11,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "push"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "owner",
+      "work_ticks": 2
+    },
+    "probability": {
+      "direct": 0.16647982227701452,
+      "independent": 0.1111111111111111,
+      "joint": 0.0431261251083296,
+      "no_auth_dependence": 0.14687648166897316,
+      "no_revision_dependence": 0.038827364741283794,
+      "pooled": 0.03949252514084731,
+      "true_distribution": 0.03888888888888889
+    },
+    "profile": "tight",
+    "realized_timing": [
+      3,
+      9,
+      [
+        3,
+        11,
+        4
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 0,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 11,
+            "event": "auth",
+            "time": 3
+          },
+          {
+            "closes": 11,
+            "event": "authorization_received",
+            "time": 4
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 8
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 11,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 11,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 13,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 11,
+        "gain": 10,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "quote",
+            "path": "push",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 11,
+            "event": "auth",
+            "time": 3
+          },
+          {
+            "closes": 11,
+            "event": "authorization_received",
+            "time": 4
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 8
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "push",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 11,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 11,
+            "version": 0
+          }
+        ],
+        "total_packets": 5,
+        "value": 11
+      }
+    ],
+    "transport": "early-fast",
+    "utility_bounds": [
+      -0.47,
+      2.7253333333333334
+    ],
+    "world": "stable"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": false,
+      "hindsight": true,
+      "independent": false,
+      "joint": true,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": true,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "case": "75112048-0-06",
+    "certificate": "ambiguous",
+    "cluster": 75112048,
+    "control": "hazard",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 1.491576731636064,
+      "no_auth_dependence": 2.0609213428518625,
+      "no_revision_dependence": 1.8514780020716117,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 1.4434527749598391
+    },
+    "joint_minus_control": 11.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 3,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          4
+        ],
+        "immediate_quote_delay": [
+          4,
+          7
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 3
+    },
+    "probability": {
+      "direct": 0.11709586721117321,
+      "independent": 0.05555555555555555,
+      "joint": 0.22501758334388944,
+      "no_auth_dependence": 0.12733659517020146,
+      "no_revision_dependence": 0.15700494111301996,
+      "pooled": 0.12434352145445661,
+      "true_distribution": 0.2361111111111111
+    },
+    "profile": "tight",
+    "realized_timing": [
+      4,
+      4,
+      [
+        2,
+        9,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 0,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 7,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "transport": "close-race",
+    "utility_bounds": [
+      -0.86,
+      3.3353333333333333
+    ],
+    "world": "stable"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": true,
+      "hindsight": true,
+      "independent": true,
+      "joint": false,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": false,
+      "point": false,
+      "pooled": false,
+      "true_distribution": false,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 11,
+        "gain": 10,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 5,
+        "value": 11
+      }
+    ],
+    "case": "75112028-0-12",
+    "certificate": "ambiguous",
+    "cluster": 75112028,
+    "control": "independent",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 3.772688126454193,
+      "no_auth_dependence": 2.0609213428518625,
+      "no_revision_dependence": 3.871037557581171,
+      "pooled": 3.8625861786122906,
+      "true_distribution": 3.9401938823948424
+    },
+    "joint_minus_control": -9.116,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 8,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          3
+        ],
+        "immediate_quote_delay": [
+          9,
+          12
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 11,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "push"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "owner",
+      "work_ticks": 2
+    },
+    "probability": {
+      "direct": 0.16647982227701452,
+      "independent": 0.1111111111111111,
+      "joint": 0.0431261251083296,
+      "no_auth_dependence": 0.14687648166897316,
+      "no_revision_dependence": 0.038827364741283794,
+      "pooled": 0.03949252514084731,
+      "true_distribution": 0.03888888888888889
+    },
+    "profile": "tight",
+    "realized_timing": [
+      3,
+      9,
+      [
+        3,
+        11,
+        4
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 0,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 11,
+            "event": "auth",
+            "time": 3
+          },
+          {
+            "closes": 11,
+            "event": "authorization_received",
+            "time": 4
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 8
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 11,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 11,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 13,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 11,
+        "gain": 10,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "quote",
+            "path": "push",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 11,
+            "event": "auth",
+            "time": 3
+          },
+          {
+            "closes": 11,
+            "event": "authorization_received",
+            "time": 4
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 8
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "push",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 11,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 11,
+            "version": 0
+          }
+        ],
+        "total_packets": 5,
+        "value": 11
+      }
+    ],
+    "transport": "early-fast",
+    "utility_bounds": [
+      -0.47,
+      2.7253333333333334
+    ],
+    "world": "stable"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": false,
+      "hindsight": true,
+      "independent": false,
+      "joint": true,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": true,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "case": "75112048-0-06",
+    "certificate": "ambiguous",
+    "cluster": 75112048,
+    "control": "independent",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 1.491576731636064,
+      "no_auth_dependence": 2.0609213428518625,
+      "no_revision_dependence": 1.8514780020716117,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 1.4434527749598391
+    },
+    "joint_minus_control": 11.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 3,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          4
+        ],
+        "immediate_quote_delay": [
+          4,
+          7
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 3
+    },
+    "probability": {
+      "direct": 0.11709586721117321,
+      "independent": 0.05555555555555555,
+      "joint": 0.22501758334388944,
+      "no_auth_dependence": 0.12733659517020146,
+      "no_revision_dependence": 0.15700494111301996,
+      "pooled": 0.12434352145445661,
+      "true_distribution": 0.2361111111111111
+    },
+    "profile": "tight",
+    "realized_timing": [
+      4,
+      4,
+      [
+        2,
+        9,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 0,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 7,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "transport": "close-race",
+    "utility_bounds": [
+      -0.86,
+      3.3353333333333333
+    ],
+    "world": "stable"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": false,
+      "hindsight": false,
+      "independent": true,
+      "joint": true,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": true,
+      "point": false,
+      "pooled": true,
+      "true_distribution": false,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 272,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 8,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 4,
+        "value": 9
+      },
+      {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 8,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 5,
+        "value": 9
+      }
+    ],
+    "case": "75112050-1-21",
+    "certificate": "ambiguous",
+    "cluster": 75112050,
+    "control": "true_distribution",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 4.0377343148127,
+      "no_auth_dependence": 3.891297344413093,
+      "no_revision_dependence": 3.927660620265811,
+      "pooled": 2.6070000027839595,
+      "true_distribution": 3.9401938823948424
+    },
+    "joint_minus_control": -0.47,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 2,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            8,
+            3
+          ],
+          [
+            3,
+            10,
+            4
+          ],
+          [
+            2,
+            9,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          7
+        ],
+        "immediate_quote_delay": [
+          2,
+          9
+        ],
+        "revision_tick": [
+          null,
+          null,
+          2
+        ]
+      },
+      "gross_value": 9,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "push"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "owner",
+      "work_ticks": 2
+    },
+    "probability": {
+      "direct": 0.14747799323385316,
+      "independent": 0.16666666666666666,
+      "joint": 0.06637646511981998,
+      "no_auth_dependence": 0.06637646511982,
+      "no_revision_dependence": 0.062198917706471915,
+      "pooled": 0.22400366476351097,
+      "true_distribution": 0.058333333333333334
+    },
+    "profile": "tight",
+    "realized_timing": [
+      2,
+      9,
+      [
+        2,
+        9,
+        5
+      ],
+      null
+    ],
+    "rescue": 0,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 272,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 8,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 2
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 5
+          },
+          {
+            "event": "start",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 7,
+            "version": 0
+          }
+        ],
+        "total_packets": 4,
+        "value": 9
+      },
+      {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 8,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "quote",
+            "path": "push",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 2
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 5
+          },
+          {
+            "event": "start",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "push",
+            "time": 9,
+            "version": 0
+          }
+        ],
+        "total_packets": 5,
+        "value": 9
+      }
+    ],
+    "transport": "uncertain",
+    "utility_bounds": [
+      -0.47,
+      3.3230000000000004
+    ],
+    "world": "stable"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": false,
+      "hindsight": true,
+      "independent": true,
+      "joint": true,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": true,
+      "point": false,
+      "pooled": true,
+      "true_distribution": false,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 4,
+        "gain": 6,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 5,
+        "value": 7
+      }
+    ],
+    "case": "75112049-1-21",
+    "certificate": "ambiguous",
+    "cluster": 75112049,
+    "control": "true_distribution",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 3.7128777606733263,
+      "no_auth_dependence": 3.811025014963471,
+      "no_revision_dependence": 3.820918170083503,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 3.9401938823948424
+    },
+    "joint_minus_control": 5.1160000000000005,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 4,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            8,
+            3
+          ],
+          [
+            3,
+            10,
+            4
+          ],
+          [
+            2,
+            9,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          7
+        ],
+        "immediate_quote_delay": [
+          2,
+          9
+        ],
+        "revision_tick": [
+          null,
+          null,
+          2
+        ]
+      },
+      "gross_value": 7,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "push"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "owner",
+      "work_ticks": 1
+    },
+    "probability": {
+      "direct": 0.1754063422589526,
+      "independent": 0.2222222222222222,
+      "joint": 0.08634149409504967,
+      "no_auth_dependence": 0.12146898909922765,
+      "no_revision_dependence": 0.22260732011570983,
+      "pooled": 0.24109671182213716,
+      "true_distribution": 0.07777777777777778
+    },
+    "profile": "tight",
+    "realized_timing": [
+      7,
+      2,
+      [
+        2,
+        8,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 8,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "closes": 8,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 4
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 11,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 4,
+        "gain": 6,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "quote",
+            "path": "push",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 8,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "quote_received",
+            "path": "push",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "closes": 8,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "start",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 4
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 11,
+            "version": 0
+          }
+        ],
+        "total_packets": 5,
+        "value": 7
+      }
+    ],
+    "transport": "uncertain",
+    "utility_bounds": [
+      -0.47,
+      2.3229999999999995
+    ],
+    "world": "stable"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": true,
+      "hindsight": true,
+      "independent": false,
+      "joint": false,
+      "minimax": true,
+      "no_auth_dependence": false,
+      "no_revision_dependence": false,
+      "point": false,
+      "pooled": true,
+      "true_distribution": false,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 4,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "case": "75112023-1-09",
+    "certificate": "ambiguous",
+    "cluster": 75112023,
+    "control": "hazard",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 3.7128777606733263,
+      "no_auth_dependence": 3.811025014963471,
+      "no_revision_dependence": 3.820918170083503,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 2.890371757896165
+    },
+    "joint_minus_control": -11.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 2,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          7
+        ],
+        "immediate_quote_delay": [
+          2,
+          9
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 1
+    },
+    "probability": {
+      "direct": 0.07147126316269846,
+      "independent": 0.05555555555555555,
+      "joint": 0.024407184076029424,
+      "no_auth_dependence": 0.02212548837327333,
+      "no_revision_dependence": 0.021907676683621362,
+      "pooled": 0.12434352145445661,
+      "true_distribution": 0.05555555555555555
+    },
+    "profile": "tight",
+    "realized_timing": [
+      7,
+      2,
+      [
+        2,
+        9,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 2
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 4,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 2
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "start",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "transport": "uncertain",
+    "utility_bounds": [
+      -0.86,
+      3.3353333333333333
+    ],
+    "world": "independent"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": false,
+      "hindsight": true,
+      "independent": true,
+      "joint": true,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": true,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 5,
+        "value": 14
+      }
+    ],
+    "case": "75112015-1-21",
+    "certificate": "ambiguous",
+    "cluster": 75112015,
+    "control": "hazard",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 3.7527230151657185,
+      "no_auth_dependence": 3.811025014963471,
+      "no_revision_dependence": 3.795669589886427,
+      "pooled": 2.5427914012077237,
+      "true_distribution": 2.890371757896165
+    },
+    "joint_minus_control": 12.116,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 2,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          7
+        ],
+        "immediate_quote_delay": [
+          2,
+          9
+        ],
+        "revision_tick": [
+          null,
+          null,
+          4
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "push"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "owner",
+      "work_ticks": 2
+    },
+    "probability": {
+      "direct": 0.1116644566495207,
+      "independent": 0.1111111111111111,
+      "joint": 0.047860977864150514,
+      "no_auth_dependence": 0.04425097674654666,
+      "no_revision_dependence": 0.044375533212992105,
+      "pooled": 0.2029900804561774,
+      "true_distribution": 0.1111111111111111
+    },
+    "profile": "tight",
+    "realized_timing": [
+      7,
+      2,
+      [
+        2,
+        10,
+        5
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 10,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 2
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "closes": 10,
+            "event": "authorization_received",
+            "time": 5
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 11,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "quote",
+            "path": "push",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 10,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 2
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "push",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "closes": 10,
+            "event": "authorization_received",
+            "time": 5
+          },
+          {
+            "event": "start",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          }
+        ],
+        "total_packets": 5,
+        "value": 14
+      }
+    ],
+    "transport": "uncertain",
+    "utility_bounds": [
+      -0.47,
+      5.823
+    ],
+    "world": "independent"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": true,
+      "hindsight": true,
+      "independent": true,
+      "joint": false,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": false,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 8,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "case": "75112034-1-06",
+    "certificate": "ambiguous",
+    "cluster": 75112034,
+    "control": "independent",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 4.0697037665021405,
+      "no_auth_dependence": 2.8987412529832506,
+      "no_revision_dependence": 3.9280637871568502,
+      "pooled": 3.8690199588860907,
+      "true_distribution": 2.890371757896165
+    },
+    "joint_minus_control": -11.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 5,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          4
+        ],
+        "immediate_quote_delay": [
+          4,
+          7
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 1
+    },
+    "probability": {
+      "direct": 0.13348758106080272,
+      "independent": 0.1111111111111111,
+      "joint": 0.0414896322274271,
+      "no_auth_dependence": 0.07721801235268098,
+      "no_revision_dependence": 0.04158942041282681,
+      "pooled": 0.14522234295957975,
+      "true_distribution": 0.1111111111111111
+    },
+    "profile": "tight",
+    "realized_timing": [
+      4,
+      7,
+      [
+        2,
+        9,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 5
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 8,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 5
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "transport": "close-race",
+    "utility_bounds": [
+      -0.86,
+      3.3353333333333333
+    ],
+    "world": "independent"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": false,
+      "hindsight": true,
+      "independent": false,
+      "joint": true,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": true,
+      "point": false,
+      "pooled": true,
+      "true_distribution": false,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 5,
+        "gain": 9,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 10
+      }
+    ],
+    "case": "75112067-0-06",
+    "certificate": "ambiguous",
+    "cluster": 75112067,
+    "control": "independent",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 1.491576731636064,
+      "no_auth_dependence": 2.0609213428518625,
+      "no_revision_dependence": 1.8514780020716117,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 2.890371757896165
+    },
+    "joint_minus_control": 7.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 3,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            7,
+            3
+          ],
+          [
+            3,
+            9,
+            4
+          ],
+          [
+            2,
+            8,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          4
+        ],
+        "immediate_quote_delay": [
+          4,
+          7
+        ],
+        "revision_tick": [
+          null,
+          null,
+          4
+        ]
+      },
+      "gross_value": 10,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 1
+    },
+    "probability": {
+      "direct": 0.10118583927691022,
+      "independent": 0.05555555555555555,
+      "joint": 0.22501758334388944,
+      "no_auth_dependence": 0.12733659517020146,
+      "no_revision_dependence": 0.15700494111301996,
+      "pooled": 0.12434352145445661,
+      "true_distribution": 0.05555555555555555
+    },
+    "profile": "tight",
+    "realized_timing": [
+      4,
+      4,
+      [
+        2,
+        7,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 0,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 7,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 7,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 8,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 5,
+        "gain": 9,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 7,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 7,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 10
+      }
+    ],
+    "transport": "close-race",
+    "utility_bounds": [
+      -0.86,
+      2.0020000000000002
+    ],
+    "world": "independent"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": true,
+      "hindsight": true,
+      "independent": true,
+      "joint": false,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": false,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 8,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "case": "75112034-1-06",
+    "certificate": "ambiguous",
+    "cluster": 75112034,
+    "control": "true_distribution",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 4.0697037665021405,
+      "no_auth_dependence": 2.8987412529832506,
+      "no_revision_dependence": 3.9280637871568502,
+      "pooled": 3.8690199588860907,
+      "true_distribution": 2.890371757896165
+    },
+    "joint_minus_control": -11.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 5,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          4
+        ],
+        "immediate_quote_delay": [
+          4,
+          7
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 1
+    },
+    "probability": {
+      "direct": 0.13348758106080272,
+      "independent": 0.1111111111111111,
+      "joint": 0.0414896322274271,
+      "no_auth_dependence": 0.07721801235268098,
+      "no_revision_dependence": 0.04158942041282681,
+      "pooled": 0.14522234295957975,
+      "true_distribution": 0.1111111111111111
+    },
+    "profile": "tight",
+    "realized_timing": [
+      4,
+      7,
+      [
+        2,
+        9,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 5
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 8,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 5
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "transport": "close-race",
+    "utility_bounds": [
+      -0.86,
+      3.3353333333333333
+    ],
+    "world": "independent"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": false,
+      "hindsight": true,
+      "independent": false,
+      "joint": true,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": true,
+      "point": false,
+      "pooled": true,
+      "true_distribution": false,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 5,
+        "gain": 9,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 10
+      }
+    ],
+    "case": "75112067-0-06",
+    "certificate": "ambiguous",
+    "cluster": 75112067,
+    "control": "true_distribution",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 1.491576731636064,
+      "no_auth_dependence": 2.0609213428518625,
+      "no_revision_dependence": 1.8514780020716117,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 2.890371757896165
+    },
+    "joint_minus_control": 7.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 3,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            7,
+            3
+          ],
+          [
+            3,
+            9,
+            4
+          ],
+          [
+            2,
+            8,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          4
+        ],
+        "immediate_quote_delay": [
+          4,
+          7
+        ],
+        "revision_tick": [
+          null,
+          null,
+          4
+        ]
+      },
+      "gross_value": 10,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 1
+    },
+    "probability": {
+      "direct": 0.10118583927691022,
+      "independent": 0.05555555555555555,
+      "joint": 0.22501758334388944,
+      "no_auth_dependence": 0.12733659517020146,
+      "no_revision_dependence": 0.15700494111301996,
+      "pooled": 0.12434352145445661,
+      "true_distribution": 0.05555555555555555
+    },
+    "profile": "tight",
+    "realized_timing": [
+      4,
+      4,
+      [
+        2,
+        7,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 0,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 7,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 7,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 8,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 5,
+        "gain": 9,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 7,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 7,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 10
+      }
+    ],
+    "transport": "close-race",
+    "utility_bounds": [
+      -0.86,
+      2.0020000000000002
+    ],
+    "world": "independent"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": true,
+      "hindsight": true,
+      "independent": false,
+      "joint": false,
+      "minimax": true,
+      "no_auth_dependence": false,
+      "no_revision_dependence": false,
+      "point": false,
+      "pooled": true,
+      "true_distribution": false,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 4,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "case": "75112023-1-09",
+    "certificate": "ambiguous",
+    "cluster": 75112023,
+    "control": "hazard",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 3.7128777606733263,
+      "no_auth_dependence": 3.811025014963471,
+      "no_revision_dependence": 3.820918170083503,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 3.1135153092103742
+    },
+    "joint_minus_control": -11.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 2,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          7
+        ],
+        "immediate_quote_delay": [
+          2,
+          9
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 1
+    },
+    "probability": {
+      "direct": 0.07147126316269846,
+      "independent": 0.05555555555555555,
+      "joint": 0.024407184076029424,
+      "no_auth_dependence": 0.02212548837327333,
+      "no_revision_dependence": 0.021907676683621362,
+      "pooled": 0.12434352145445661,
+      "true_distribution": 0.044444444444444446
+    },
+    "profile": "tight",
+    "realized_timing": [
+      7,
+      2,
+      [
+        2,
+        9,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 2
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 4,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 2
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "start",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "transport": "uncertain",
+    "utility_bounds": [
+      -0.86,
+      3.3353333333333333
+    ],
+    "world": "weak"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": false,
+      "hindsight": true,
+      "independent": false,
+      "joint": true,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": true,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "case": "75112048-0-06",
+    "certificate": "ambiguous",
+    "cluster": 75112048,
+    "control": "hazard",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 1.491576731636064,
+      "no_auth_dependence": 2.0609213428518625,
+      "no_revision_dependence": 1.8514780020716117,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 2.197224577336219
+    },
+    "joint_minus_control": 11.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 3,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          4
+        ],
+        "immediate_quote_delay": [
+          4,
+          7
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 3
+    },
+    "probability": {
+      "direct": 0.11709586721117321,
+      "independent": 0.05555555555555555,
+      "joint": 0.22501758334388944,
+      "no_auth_dependence": 0.12733659517020146,
+      "no_revision_dependence": 0.15700494111301996,
+      "pooled": 0.12434352145445661,
+      "true_distribution": 0.11111111111111112
+    },
+    "profile": "tight",
+    "realized_timing": [
+      4,
+      4,
+      [
+        2,
+        9,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 0,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 7,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "transport": "close-race",
+    "utility_bounds": [
+      -0.86,
+      3.3353333333333333
+    ],
+    "world": "weak"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": true,
+      "hindsight": true,
+      "independent": true,
+      "joint": false,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": false,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 8,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "case": "75112034-1-06",
+    "certificate": "ambiguous",
+    "cluster": 75112034,
+    "control": "independent",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 4.0697037665021405,
+      "no_auth_dependence": 2.8987412529832506,
+      "no_revision_dependence": 3.9280637871568502,
+      "pooled": 3.8690199588860907,
+      "true_distribution": 3.1135153092103742
+    },
+    "joint_minus_control": -11.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 5,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          4
+        ],
+        "immediate_quote_delay": [
+          4,
+          7
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 1
+    },
+    "probability": {
+      "direct": 0.13348758106080272,
+      "independent": 0.1111111111111111,
+      "joint": 0.0414896322274271,
+      "no_auth_dependence": 0.07721801235268098,
+      "no_revision_dependence": 0.04158942041282681,
+      "pooled": 0.14522234295957975,
+      "true_distribution": 0.08888888888888889
+    },
+    "profile": "tight",
+    "realized_timing": [
+      4,
+      7,
+      [
+        2,
+        9,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 5
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 8,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 5
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "transport": "close-race",
+    "utility_bounds": [
+      -0.86,
+      3.3353333333333333
+    ],
+    "world": "weak"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": false,
+      "hindsight": true,
+      "independent": false,
+      "joint": true,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": true,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "case": "75112048-0-06",
+    "certificate": "ambiguous",
+    "cluster": 75112048,
+    "control": "independent",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 1.491576731636064,
+      "no_auth_dependence": 2.0609213428518625,
+      "no_revision_dependence": 1.8514780020716117,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 2.197224577336219
+    },
+    "joint_minus_control": 11.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 3,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          4
+        ],
+        "immediate_quote_delay": [
+          4,
+          7
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 3
+    },
+    "probability": {
+      "direct": 0.11709586721117321,
+      "independent": 0.05555555555555555,
+      "joint": 0.22501758334388944,
+      "no_auth_dependence": 0.12733659517020146,
+      "no_revision_dependence": 0.15700494111301996,
+      "pooled": 0.12434352145445661,
+      "true_distribution": 0.11111111111111112
+    },
+    "profile": "tight",
+    "realized_timing": [
+      4,
+      4,
+      [
+        2,
+        9,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 0,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 7,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "transport": "close-race",
+    "utility_bounds": [
+      -0.86,
+      3.3353333333333333
+    ],
+    "world": "weak"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": true,
+      "hindsight": true,
+      "independent": true,
+      "joint": false,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": false,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 8,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "case": "75112034-1-06",
+    "certificate": "ambiguous",
+    "cluster": 75112034,
+    "control": "true_distribution",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 4.0697037665021405,
+      "no_auth_dependence": 2.8987412529832506,
+      "no_revision_dependence": 3.9280637871568502,
+      "pooled": 3.8690199588860907,
+      "true_distribution": 3.1135153092103742
+    },
+    "joint_minus_control": -11.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 5,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          4
+        ],
+        "immediate_quote_delay": [
+          4,
+          7
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 1
+    },
+    "probability": {
+      "direct": 0.13348758106080272,
+      "independent": 0.1111111111111111,
+      "joint": 0.0414896322274271,
+      "no_auth_dependence": 0.07721801235268098,
+      "no_revision_dependence": 0.04158942041282681,
+      "pooled": 0.14522234295957975,
+      "true_distribution": 0.08888888888888889
+    },
+    "profile": "tight",
+    "realized_timing": [
+      4,
+      7,
+      [
+        2,
+        9,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 5
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 8,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 5
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "transport": "close-race",
+    "utility_bounds": [
+      -0.86,
+      3.3353333333333333
+    ],
+    "world": "weak"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": true,
+      "hindsight": false,
+      "independent": true,
+      "joint": false,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": false,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 272,
+        "exercise": 1,
+        "finished": 10,
+        "gain": 12,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 4,
+        "value": 13
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 6,
+        "gain": 12,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 13
+      }
+    ],
+    "case": "75112000-1-06",
+    "certificate": "ambiguous",
+    "cluster": 75112000,
+    "control": "true_distribution",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 3.989147748156497,
+      "no_auth_dependence": 3.811025014963471,
+      "no_revision_dependence": 4.027243948290894,
+      "pooled": 3.8625861786122906,
+      "true_distribution": 3.1135153092103742
+    },
+    "joint_minus_control": 0.86,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 4,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          4
+        ],
+        "immediate_quote_delay": [
+          4,
+          7
+        ],
+        "revision_tick": [
+          null,
+          null,
+          6
+        ]
+      },
+      "gross_value": 13,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 2
+    },
+    "probability": {
+      "direct": 0.135212621678196,
+      "independent": 0.1111111111111111,
+      "joint": 0.0414896322274271,
+      "no_auth_dependence": 0.07721801235268098,
+      "no_revision_dependence": 0.04158942041282681,
+      "pooled": 0.14522234295957975,
+      "true_distribution": 0.08888888888888889
+    },
+    "profile": "tight",
+    "realized_timing": [
+      4,
+      4,
+      [
+        3,
+        11,
+        4
+      ],
+      null
+    ],
+    "rescue": 0,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 272,
+        "exercise": 1,
+        "finished": 10,
+        "gain": 12,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 11,
+            "event": "auth",
+            "time": 3
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 4
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "closes": 11,
+            "event": "authorization_received",
+            "time": 4
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 4,
+        "value": 13
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 6,
+        "gain": 12,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 11,
+            "event": "auth",
+            "time": 3
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 4
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "closes": 11,
+            "event": "authorization_received",
+            "time": 4
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 6,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 13
+      }
+    ],
+    "transport": "close-race",
+    "utility_bounds": [
+      -0.86,
+      3.0020000000000002
+    ],
+    "world": "weak"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": true,
+      "hindsight": true,
+      "independent": false,
+      "joint": false,
+      "minimax": true,
+      "no_auth_dependence": false,
+      "no_revision_dependence": false,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 4,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "case": "75112023-1-09",
+    "certificate": "ambiguous",
+    "cluster": 75112023,
+    "control": "hazard",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 3.7128777606733263,
+      "no_auth_dependence": 3.811025014963471,
+      "no_revision_dependence": 3.820918170083503,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 1.4434527749598391
+    },
+    "joint_minus_control": -11.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 2,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          7
+        ],
+        "immediate_quote_delay": [
+          2,
+          9
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 1
+    },
+    "probability": {
+      "direct": 0.07147126316269846,
+      "independent": 0.05555555555555555,
+      "joint": 0.024407184076029424,
+      "no_auth_dependence": 0.02212548837327333,
+      "no_revision_dependence": 0.021907676683621362,
+      "pooled": 0.12434352145445661,
+      "true_distribution": 0.2361111111111111
+    },
+    "profile": "tight",
+    "realized_timing": [
+      7,
+      2,
+      [
+        2,
+        9,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 2
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 4,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 2
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "start",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "transport": "uncertain",
+    "utility_bounds": [
+      -0.86,
+      3.3353333333333333
+    ],
+    "world": "swapped"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": false,
+      "hindsight": true,
+      "independent": true,
+      "joint": true,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": true,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 5,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 5,
+        "value": 14
+      }
+    ],
+    "case": "75112012-1-18",
+    "certificate": "ambiguous",
+    "cluster": 75112012,
+    "control": "hazard",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 3.7128777606733263,
+      "no_auth_dependence": 3.811025014963471,
+      "no_revision_dependence": 3.820918170083503,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 1.4434527749598391
+    },
+    "joint_minus_control": 12.116,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 4,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            8,
+            3
+          ],
+          [
+            3,
+            10,
+            4
+          ],
+          [
+            2,
+            9,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          4
+        ],
+        "immediate_quote_delay": [
+          4,
+          6
+        ],
+        "revision_tick": [
+          null,
+          null,
+          4
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "push"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "owner",
+      "work_ticks": 1
+    },
+    "probability": {
+      "direct": 0.10736908562354607,
+      "independent": 0.1111111111111111,
+      "joint": 0.0414896322274271,
+      "no_auth_dependence": 0.07721801235268098,
+      "no_revision_dependence": 0.04158942041282681,
+      "pooled": 0.14522234295957975,
+      "true_distribution": 0.25555555555555554
+    },
+    "profile": "tight",
+    "realized_timing": [
+      4,
+      4,
+      [
+        2,
+        8,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 8,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "closes": 8,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 4
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 9,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 5,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "quote",
+            "path": "push",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 8,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "closes": 8,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 4
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "push",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          }
+        ],
+        "total_packets": 5,
+        "value": 14
+      }
+    ],
+    "transport": "close-race",
+    "utility_bounds": [
+      -0.47,
+      3.7253333333333334
+    ],
+    "world": "swapped"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": true,
+      "hindsight": true,
+      "independent": true,
+      "joint": false,
+      "minimax": true,
+      "no_auth_dependence": false,
+      "no_revision_dependence": false,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 6,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "case": "75112048-1-09",
+    "certificate": "ambiguous",
+    "cluster": 75112048,
+    "control": "independent",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 3.7128777606733263,
+      "no_auth_dependence": 3.811025014963471,
+      "no_revision_dependence": 3.820918170083503,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 1.4434527749598391
+    },
+    "joint_minus_control": -11.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 3,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          7
+        ],
+        "immediate_quote_delay": [
+          2,
+          9
+        ],
+        "revision_tick": [
+          null,
+          null,
+          6
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 3
+    },
+    "probability": {
+      "direct": 0.20382001553208817,
+      "independent": 0.16666666666666666,
+      "joint": 0.06637646511981998,
+      "no_auth_dependence": 0.06637646511982,
+      "no_revision_dependence": 0.062198917706471915,
+      "pooled": 0.22400366476351097,
+      "true_distribution": 0.3833333333333333
+    },
+    "profile": "tight",
+    "realized_timing": [
+      7,
+      2,
+      [
+        2,
+        9,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 6,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "start",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 6,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "transport": "uncertain",
+    "utility_bounds": [
+      -0.86,
+      5.433
+    ],
+    "world": "swapped"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": false,
+      "hindsight": true,
+      "independent": false,
+      "joint": true,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": true,
+      "point": false,
+      "pooled": true,
+      "true_distribution": false,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 5,
+        "gain": 9,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 10
+      }
+    ],
+    "case": "75112067-0-06",
+    "certificate": "ambiguous",
+    "cluster": 75112067,
+    "control": "independent",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 1.491576731636064,
+      "no_auth_dependence": 2.0609213428518625,
+      "no_revision_dependence": 1.8514780020716117,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 3.9401938823948424
+    },
+    "joint_minus_control": 7.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 3,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            7,
+            3
+          ],
+          [
+            3,
+            9,
+            4
+          ],
+          [
+            2,
+            8,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          4
+        ],
+        "immediate_quote_delay": [
+          4,
+          7
+        ],
+        "revision_tick": [
+          null,
+          null,
+          4
+        ]
+      },
+      "gross_value": 10,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 1
+    },
+    "probability": {
+      "direct": 0.10118583927691022,
+      "independent": 0.05555555555555555,
+      "joint": 0.22501758334388944,
+      "no_auth_dependence": 0.12733659517020146,
+      "no_revision_dependence": 0.15700494111301996,
+      "pooled": 0.12434352145445661,
+      "true_distribution": 0.019444444444444445
+    },
+    "profile": "tight",
+    "realized_timing": [
+      4,
+      4,
+      [
+        2,
+        7,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 0,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 7,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 7,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 8,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 5,
+        "gain": 9,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 7,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 3
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "closes": 7,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 7,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 10
+      }
+    ],
+    "transport": "close-race",
+    "utility_bounds": [
+      -0.86,
+      2.0020000000000002
+    ],
+    "world": "swapped"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": true,
+      "hindsight": true,
+      "independent": false,
+      "joint": false,
+      "minimax": true,
+      "no_auth_dependence": false,
+      "no_revision_dependence": false,
+      "point": false,
+      "pooled": true,
+      "true_distribution": true,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 4,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "case": "75112023-1-09",
+    "certificate": "ambiguous",
+    "cluster": 75112023,
+    "control": "true_distribution",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 3.7128777606733263,
+      "no_auth_dependence": 3.811025014963471,
+      "no_revision_dependence": 3.820918170083503,
+      "pooled": 2.0847072093705443,
+      "true_distribution": 1.4434527749598391
+    },
+    "joint_minus_control": -11.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 2,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            9,
+            3
+          ],
+          [
+            3,
+            11,
+            4
+          ],
+          [
+            2,
+            10,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          7
+        ],
+        "immediate_quote_delay": [
+          2,
+          9
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 14,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 1
+    },
+    "probability": {
+      "direct": 0.07147126316269846,
+      "independent": 0.05555555555555555,
+      "joint": 0.024407184076029424,
+      "no_auth_dependence": 0.02212548837327333,
+      "no_revision_dependence": 0.021907676683621362,
+      "pooled": 0.12434352145445661,
+      "true_distribution": 0.2361111111111111
+    },
+    "profile": "tight",
+    "realized_timing": [
+      7,
+      2,
+      [
+        2,
+        9,
+        3
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 1,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 2
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 9,
+            "version": 0
+          },
+          {
+            "event": "commit_rejected",
+            "time": 10,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 4,
+        "gain": 13,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 2
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 3
+          },
+          {
+            "event": "start",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 9,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 14
+      }
+    ],
+    "transport": "uncertain",
+    "utility_bounds": [
+      -0.86,
+      3.3353333333333333
+    ],
+    "world": "swapped"
+  },
+  {
+    "act": {
+      "direct": true,
+      "early": true,
+      "hazard": true,
+      "hindsight": true,
+      "independent": true,
+      "joint": true,
+      "minimax": true,
+      "no_auth_dependence": true,
+      "no_revision_dependence": true,
+      "point": false,
+      "pooled": true,
+      "true_distribution": false,
+      "wait": false
+    },
+    "arms": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 11,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [],
+        "total_packets": 6,
+        "value": 12
+      }
+    ],
+    "case": "75112018-0-09",
+    "certificate": "ambiguous",
+    "cluster": 75112018,
+    "control": "true_distribution",
+    "joint_logloss": {
+      "independent": 2.890371757896165,
+      "joint": 2.009900385653825,
+      "no_auth_dependence": 2.0609213428518625,
+      "no_revision_dependence": 2.3135832920589494,
+      "pooled": 2.5427914012077237,
+      "true_distribution": 3.9401938823948424
+    },
+    "joint_minus_control": 9.726,
+    "observation": {
+      "exercise_cost": 1,
+      "fallback_query_tick": 4,
+      "forecast": {
+        "authorization": [
+          [
+            2,
+            8,
+            3
+          ],
+          [
+            3,
+            10,
+            4
+          ],
+          [
+            2,
+            9,
+            5
+          ]
+        ],
+        "fallback_quote_delay": [
+          2,
+          7
+        ],
+        "immediate_quote_delay": [
+          2,
+          9
+        ],
+        "revision_tick": [
+          null,
+          null,
+          3
+        ]
+      },
+      "gross_value": 12,
+      "horizon": 12,
+      "legal_actions": [
+        "wait",
+        "ask"
+      ],
+      "receiver_has_current_quote": false,
+      "seat": "receiver",
+      "work_ticks": 2
+    },
+    "probability": {
+      "direct": 0.266043745877925,
+      "independent": 0.16666666666666666,
+      "joint": 0.3820097855106044,
+      "no_auth_dependence": 0.3820097855106044,
+      "no_revision_dependence": 0.27674788600334455,
+      "pooled": 0.22400366476351097,
+      "true_distribution": 0.058333333333333334
+    },
+    "profile": "tight",
+    "realized_timing": [
+      7,
+      2,
+      [
+        2,
+        9,
+        5
+      ],
+      null
+    ],
+    "rescue": 1,
+    "rescue_bitmap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "site": 0,
+    "trace": [
+      {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 4
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 5
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 11,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      },
+      {
+        "bytes": 432,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 11,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 2,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "query",
+            "path": "ask",
+            "time": 0
+          },
+          {
+            "event": "quote",
+            "path": "ask",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "auth",
+            "time": 2
+          },
+          {
+            "event": "quote_received",
+            "path": "ask",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 4
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 4,
+            "version": 0
+          },
+          {
+            "closes": 9,
+            "event": "authorization_received",
+            "time": 5
+          },
+          {
+            "event": "start",
+            "time": 5,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 11,
+            "version": 0
+          }
+        ],
+        "total_packets": 6,
+        "value": 12
+      }
+    ],
+    "transport": "uncertain",
+    "utility_bounds": [
+      -0.86,
+      4.433
+    ],
+    "world": "swapped"
+  }
+]

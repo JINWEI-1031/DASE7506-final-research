@@ -1,0 +1,102 @@
+{
+  "finished_utc": "2026-12-01T06:21:53.040982+00:00",
+  "python": "3.11.4",
+  "numpy": "1.26.4",
+  "scipy": "1.10.1",
+  "hash_convention": "SHA-256 of original gzip bytes or text bytes with CRLF normalized to LF",
+  "refit_policy": false,
+  "input_artifact_count": 939,
+  "stages": {
+    "policy": {
+      "elapsed_seconds": 22.923,
+      "artifact_count": 10,
+      "sha256": {
+        "comparisons.csv": "31f5a4a2582930b033b51b91f6f181b6dc87fc867bbe4734edbb774ed3669099",
+        "diagnostics.json": "b71b0132b96ff7c0bd1f760d1300029547ce681dcbc2d80717a97074e54487c2",
+        "examples.json": "55e2c67215e501d94488028ba950d3df201343b9398659cfbfa124500f865dab",
+        "frozen_fit.json": "4f048033f0250c32275358df374aa082cae0c22b67d046744ca5c59f51b280f0",
+        "manifest.json": "954d91e4b45a9addaba5ccef9a8aac06dc5c4880cc97c0b27083913aef6ff745",
+        "summary.json": "2de2a1d108caa536d72d043e231f3140016fc610712c18a28e7e4ec3c961e782",
+        "test_pairs.jsonl": "6a4ea09e555962ec08bc1b94bba28fe97f0af062c14530489f831dd6f0791d6a",
+        "train_probes.jsonl": "ba24fdcf41655b77859c7d2c410eaf61d71eaaede9f1ed950808e0fa1ce8da23",
+        "validation_probes.jsonl": "96d5eacc6b29539d0c48fde7a306971cfbb4621634ab066af9b49627ce5634ea",
+        "witness.json": "60ba1b3ca794fcfb28920887dcb6fc707dedc35c41f7b6ad826a7eb3f25ab2c7"
+      }
+    },
+    "policy_replication": {
+      "elapsed_seconds": 7.576,
+      "artifact_count": 2,
+      "sha256": {
+        "pairs.csv": "97f847469d8c222aa6ebf1c0faebd0928129ca2af77e489c3ba840802e316cff",
+        "summary.json": "e34411b14fc6807668010be723ffa9fb33139b00a512f250ede63050656ad19f"
+      }
+    },
+    "certificate": {
+      "elapsed_seconds": 7.046,
+      "artifact_count": 2,
+      "sha256": {
+        "pairs.csv": "8303987890f7aa568844e8ba6e1ea868e0184ec647c98815e03ba72f02a23b60",
+        "summary.json": "4dbbf3d6083e7f150d4756e566a8e9d47daf72b21eec1b914689a1eabf05b614"
+      }
+    },
+    "live": {
+      "elapsed_seconds": 6.965,
+      "artifact_count": 5,
+      "sha256": {
+        "arm_metrics.csv": "d14b5ed35647afaa8cf2964b5af5baf97f880a20ba6806c16411b54726f1a8d5",
+        "paired_intervals.csv": "f19d1f688f01d9d2bf3a2755bb3dfe8aa348df0b16c1c7b96e8acfcdbd65e566",
+        "readiness_sweep.csv": "e4bd4aa28e6b46706bd69228ea8313c10abfece2c04f21b5ef0d94058f18e5b9",
+        "trial_metrics.csv": "ad08bb6297bda3130a5fed26cdfdc3a79eaaf8fbaa08fe2beae84f809df2c65e",
+        "verification.json": "340fa93099063d605252e1bedd8def0df10c28528d7e8cf0ce907606d8760946"
+      }
+    },
+    "economics": {
+      "elapsed_seconds": 1.642,
+      "artifact_count": 4,
+      "sha256": {
+        "break_even.csv": "5ed5b37b5c2a864a47234b743d82c900dc3f6cfac0d320d2a64a51e2bb9f83fc",
+        "components.csv": "4625e73970f4726cd862590adfa6fa462af7897d0c5871de835e1ce7b29eface",
+        "summary.json": "0f05e491f972bcef0158845bac6c44880b992f76869a67d1a13a14b2e2e05303",
+        "tariff_grid.csv": "2b0a8a270555e8299586d32d1cec97f36cd8aa683137416b0fdb5b08f08fb573"
+      }
+    },
+    "model_information": {
+      "elapsed_seconds": 2.031,
+      "artifact_count": 4,
+      "sha256": {
+        "orientation.json": "e33cc63ae025088cd35f5b9a8c44f8320a67d66abaef98186dfba1631cab4e27",
+        "orientation_templates.jsonl": "7dc561ff3d01bfcb9c2b9f9bc2756db536c4f878f5081b8ca4f2ab373b458fef",
+        "summary.json": "712a6457ad8e0ffe778dc59783959e2770d840b36111a6b5313bade3eb8c07b8",
+        "templates.jsonl": "8cdb008f8b8c5bfafa64b71f0d52d687865ae1e4a06dfa4197f12002f56f0de1"
+      }
+    },
+    "cost_transfer": {
+      "elapsed_seconds": 1.277,
+      "artifact_count": 2,
+      "sha256": {
+        "summary.json": "fa98b0034162252d225fa92c742c3cd2fd5acf162d8048083d2a9b2b9d8c2b43",
+        "templates.jsonl": "dbee2a1741cc885535a3b9c3c8a7c54b0031e9bc8500de1aa3aa16726e804df9"
+      }
+    },
+    "qwen": {
+      "elapsed_seconds": 4.179,
+      "artifact_count": 3,
+      "sha256": {
+        "cost_transfer_paired.jsonl": "995666471fef247180ad64ec776f3c309a9fd9aa5182262f4ad13ad6da40cabf",
+        "information_paired.jsonl": "e1fdaaab48376a625b1f9f9bf81a12f6289b7bae22039a36e59000c597f8aae9",
+        "summary.json": "cdfd45b7371623ed7ec0a91c7cfbf1de93d20c18ac425d90b5cb35e7571751c1"
+      }
+    },
+    "trace": {
+      "elapsed_seconds": 0.19,
+      "artifact_count": 1,
+      "sha256": {
+        "offline_check.json": "bc535bd8d011efaa2cecebdbb96789a481e4f7c73bc244bf64a0d0bb2c291a66"
+      }
+    }
+  },
+  "elapsed_seconds": 53.83,
+  "platform": "Windows-10-10.0.19045-SP0",
+  "input_manifest_sha256": "2835944e0d36f4f053e6a2248d55938ee657cf522c80ba766919fcfafc5b73d8",
+  "audit": "Isolated minimal source and evidence copy. PYTHONPATH and three API key environment variables were cleared. The output path was initially absent."
+}

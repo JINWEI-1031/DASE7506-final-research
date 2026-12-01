@@ -1,0 +1,111 @@
+{
+  "checked_at_utc": "2026-12-01T09:44:54.224508+00:00",
+  "verification": {
+    "contracts": {
+      "notice": 8,
+      "tariff": 4
+    },
+    "model_request_count": 96,
+    "minimum_oracle_margin": 0.1964000000000002
+  },
+  "availability": {
+    "deepseek": {
+      "configured": true,
+      "environment_names_checked": [
+        "DEEPSEEK_API_KEY"
+      ],
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "model": "deepseek-flash"
+    },
+    "qwen": {
+      "configured": true,
+      "environment_names_checked": [
+        "DASHSCOPE_API_KEY",
+        "QWEN_API_KEY"
+      ],
+      "endpoint": "https://cn-beijing.maas.qianwenaiapi.com/compatible-mode/v1/chat/completions",
+      "model": "qwen3.8-flash"
+    }
+  },
+  "models": {
+    "deepseek": {
+      "credential_present": true,
+      "requested_model": "deepseek-flash",
+      "returned_model_counts": {
+        "deepseek-flash": 48
+      },
+      "network_attempts_recorded": 49,
+      "terminal_records": {
+        "scorable": 48
+      },
+      "provider_tokens_reported": {
+        "prompt_tokens": 22824,
+        "completion_tokens": 240,
+        "total_tokens": 23064
+      },
+      "provider_cost_reported": [],
+      "strata": {
+        "notice": {
+          "assigned_contracts": 8,
+          "assigned_corners": 32,
+          "observed_corners": 32,
+          "correct_corners": 17,
+          "complete_contracts": 8,
+          "all_corners_correct": 0,
+          "mean_regret_observed": 0.41857500000000003,
+          "mean_signed_interaction_complete": 0.0625
+        },
+        "tariff": {
+          "assigned_contracts": 4,
+          "assigned_corners": 16,
+          "observed_corners": 16,
+          "correct_corners": 13,
+          "complete_contracts": 4,
+          "all_corners_correct": 1,
+          "mean_regret_observed": 0.2396375,
+          "mean_signed_interaction_complete": null
+        }
+      }
+    },
+    "qwen": {
+      "credential_present": true,
+      "requested_model": "qwen3.8-flash",
+      "returned_model_counts": {
+        "qwen3.8-flash": 48
+      },
+      "network_attempts_recorded": 48,
+      "terminal_records": {
+        "scorable": 48
+      },
+      "provider_tokens_reported": {
+        "prompt_tokens": 22272,
+        "completion_tokens": 480,
+        "total_tokens": 22752
+      },
+      "provider_cost_reported": [],
+      "strata": {
+        "notice": {
+          "assigned_contracts": 8,
+          "assigned_corners": 32,
+          "observed_corners": 32,
+          "correct_corners": 15,
+          "complete_contracts": 8,
+          "all_corners_correct": 0,
+          "mean_regret_observed": 0.39625,
+          "mean_signed_interaction_complete": -0.0625
+        },
+        "tariff": {
+          "assigned_contracts": 4,
+          "assigned_corners": 16,
+          "observed_corners": 16,
+          "correct_corners": 11,
+          "complete_contracts": 4,
+          "all_corners_correct": 0,
+          "mean_regret_observed": 0.240803125,
+          "mean_signed_interaction_complete": null
+        }
+      }
+    }
+  },
+  "network_attempts_recorded": 97
+}

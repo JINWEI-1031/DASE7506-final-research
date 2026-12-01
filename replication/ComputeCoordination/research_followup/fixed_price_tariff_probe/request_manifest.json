@@ -1,0 +1,67 @@
+{
+  "archived_conditions": 16,
+  "attempts_per_context": 1,
+  "design_sha256": {
+    "PROTOCOL.md": "d504a088c1f770ad96b8de6549d73ca9039aab1593b10eaacebaf0cb25b4f0d0",
+    "study.py": "7b964945afb9416ac3b390bb2afe3ccc566a77402717e08e39478329140183f2"
+  },
+  "frozen_at_utc": "2026-12-01T13:40:55.382022+00:00",
+  "llama_cpp_version": "version: 1.1.0-dev (build 12864, commit 2924a0e26)\nbuilt with Clang 22.1.8 for Windows x86_64",
+  "max_tokens": 96,
+  "minimum_changed_margin": {
+    "denominator": 25,
+    "numerator": 6
+  },
+  "model": "local-qwen2.5-1.5b-instruct-q4_k_m",
+  "pairs_sha256": "25626ce3d8235855e1e922b22b613d9dd74025a4d7d36329f20fdc4a45159f26",
+  "price_ratios": {
+    "high": {
+      "denominator": 10,
+      "numerator": 13
+    },
+    "low": {
+      "denominator": 10,
+      "numerator": 7
+    }
+  },
+  "request_count": 16,
+  "request_ledger_sha256": "70fa72fb894df9228c0bb8288f6f47304d9b09ba891eafff23c96358fdecf8ff",
+  "request_order_seed": 7506120115,
+  "response_format": {
+    "type": "json_object"
+  },
+  "runtime_arguments": [
+    "--alias",
+    "local-qwen2.5-1.5b-instruct-q4_k_m",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "<loopback-port>",
+    "--n-gpu-layers",
+    "0",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--parallel",
+    "1",
+    "--ctx-size",
+    "2048",
+    "--no-context-shift",
+    "--no-warmup"
+  ],
+  "seed": 7506,
+  "server_executable_sha256": "b19e12d274271e9d9aa0a868dcb19167e9a9fffe1e7cdede76051ba82ecdbb13",
+  "source_sha256": {
+    "fixed_price/lock.json": "57b1648eff6dc35268b087cb9c42965f71ceb86ec3b606ca95b243c0f44f07dc",
+    "fixed_price_local/attempts.jsonl": "51d19c0b4ace714b77bfabcd86110e63a87c207074e855c68df83ab253a7a8f0",
+    "fixed_price_local/capture.json": "08b5bc1d24711ef20e56c6d59cea5e6b51efd326352d2c577a8b9d21373b54af",
+    "fixed_price_local/capture.py": "a3bcb0f1363c71b675694e4170fd75c2fd12f94237d1ef136255ebe44ee67bc1",
+    "fixed_price_local/raw_responses.jsonl": "df443a9b7573e5c45a97f3c9b9303e6391aeb5d1fb64b44006ba229b4f21777e",
+    "fixed_price_local/request_manifest.json": "93b8f63d7dcef685eebeb453622180448644e6b2429daf3d2c603deb6d29a4ae",
+    "fixed_price_local/requests.jsonl": "7222f834bae4fd3ce204b070eeb6ad409e53847c22e88cb850c5f27c95477dd2"
+  },
+  "temperature": 0,
+  "timeout_seconds": 90,
+  "weights_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+}

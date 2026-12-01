@@ -1,0 +1,40 @@
+{
+  "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+  "model_sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db",
+  "request_sha256": "3b2b6a64dc12547a7459c53de4a70c08b8b40b6402dbab1fd0ad798cce74e3ed",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "logical_cores": 8,
+  "threads": 2,
+  "startup_wall_seconds_including_hash_checks": 12.540104,
+  "this_run_wall_seconds": 1355.89027,
+  "maximum_server_peak_working_set_bytes": 7781249024,
+  "by_split": {
+    "dev": {
+      "requests": 9,
+      "request_errors": 0,
+      "finish_reasons": {
+        "stop": 9
+      },
+      "mean_request_seconds": 37.90109122222222,
+      "median_request_seconds": 34.394233,
+      "total_request_seconds": 341.109821,
+      "input_tokens": 1866,
+      "output_tokens": 386,
+      "output_tokens_per_wall_second": 1.1316003710136506
+    },
+    "holdout": {
+      "requests": 30,
+      "request_errors": 0,
+      "finish_reasons": {
+        "stop": 30
+      },
+      "mean_request_seconds": 33.3874324,
+      "median_request_seconds": 32.0047335,
+      "total_request_seconds": 1001.6229719999998,
+      "input_tokens": 6581,
+      "output_tokens": 1283,
+      "output_tokens_per_wall_second": 1.2809211009189996
+    }
+  }
+}

@@ -1,0 +1,484 @@
+{
+  "wide": {
+    "case": "75063400/ordinary/01",
+    "tick": 9,
+    "prefix": [
+      {
+        "tick": 0,
+        "event": "notice",
+        "user": "A",
+        "revision": 0,
+        "parse_ok": true,
+        "error": ""
+      },
+      {
+        "tick": 0,
+        "event": "notice",
+        "user": "B",
+        "revision": 0,
+        "parse_ok": true,
+        "error": ""
+      },
+      {
+        "tick": 2,
+        "event": "notice",
+        "user": "B",
+        "revision": 1,
+        "parse_ok": true,
+        "error": ""
+      },
+      {
+        "tick": 2,
+        "event": "public_revision",
+        "user": "B",
+        "revision": 1,
+        "bytes": 7
+      },
+      {
+        "tick": 2,
+        "event": "send",
+        "sender": "B",
+        "receiver": "A",
+        "kind": "direct_query",
+        "bytes": 118,
+        "payload": {
+          "user": "B",
+          "revision": 1,
+          "quote": {
+            "values": [
+              5,
+              12,
+              -1,
+              0
+            ],
+            "max_transfer": 0,
+            "keep": 3,
+            "expiry": 4
+          }
+        }
+      },
+      {
+        "tick": 3,
+        "event": "receive",
+        "sender": "B",
+        "receiver": "A",
+        "kind": "direct_query"
+      },
+      {
+        "tick": 3,
+        "event": "cache_sync",
+        "user": "B",
+        "revision": 1
+      },
+      {
+        "tick": 3,
+        "event": "send",
+        "sender": "A",
+        "receiver": "B",
+        "kind": "direct_reply",
+        "bytes": 119,
+        "payload": {
+          "user": "A",
+          "revision": 0,
+          "quote": {
+            "values": [
+              5,
+              2,
+              16,
+              16
+            ],
+            "max_transfer": 2,
+            "keep": 3,
+            "expiry": 10
+          }
+        }
+      },
+      {
+        "tick": 4,
+        "event": "receive",
+        "sender": "A",
+        "receiver": "B",
+        "kind": "direct_reply"
+      },
+      {
+        "tick": 9,
+        "event": "notice",
+        "user": "B",
+        "revision": 1,
+        "parse_ok": true,
+        "error": ""
+      },
+      {
+        "tick": 9,
+        "event": "public_revision",
+        "user": "B",
+        "revision": 1,
+        "bytes": 7
+      },
+      {
+        "tick": 9,
+        "event": "gate_skip",
+        "user": "B",
+        "reason": "repeat_or_no_margin"
+      },
+      {
+        "tick": 9,
+        "event": "early_decision",
+        "action": true,
+        "initiator": "B",
+        "public": {
+          "tick": 9,
+          "latency": 1,
+          "peer_revision_age": 9,
+          "distinct_updates": 1,
+          "active_owned": 1,
+          "deadline_gap": 4,
+          "exposed_value_cap": 18,
+          "remaining_cheap_capacity": 18
+        }
+      },
+      {
+        "tick": 9,
+        "event": "send",
+        "sender": "B",
+        "receiver": "A",
+        "kind": "early_request",
+        "bytes": 119,
+        "payload": {
+          "user": "B",
+          "revision": 1,
+          "quote": {
+            "values": [
+              5,
+              12,
+              -1,
+              0
+            ],
+            "max_transfer": 0,
+            "keep": 3,
+            "expiry": 4
+          }
+        }
+      }
+    ],
+    "scored_future": {
+      "gross_value": 21,
+      "handoff_cost": 0,
+      "net_value": 21,
+      "messages": 6,
+      "bytes": 707,
+      "rejected_transfers": 0,
+      "public_notices": 5,
+      "public_bytes": 35,
+      "all_messages": 11,
+      "initial_holder_loss": 0,
+      "worst_user_value": 5,
+      "locked_attempts": 0,
+      "locked_moves": 0,
+      "moves": 0,
+      "idle_slots": 2,
+      "value_A": 16,
+      "value_B": 5,
+      "baseline_A": 16,
+      "baseline_B": 5,
+      "holder_loss_A": 0,
+      "holder_loss_B": 0,
+      "assignment": "BAAA",
+      "all_bytes": 742,
+      "full_traffic_cost": 0.921,
+      "priced_value": 20.079,
+      "budget_blocks": 0,
+      "stale_rounds": 0,
+      "inquiry": 1,
+      "early_requests": 1,
+      "early_replies": 1,
+      "early_stale": 0,
+      "sent_bytes_A": 470,
+      "sent_messages_A": 4,
+      "sent_bytes_B": 237,
+      "sent_messages_B": 2,
+      "sent_bytes_ledger": 0,
+      "sent_messages_ledger": 0
+    },
+    "alternate": {
+      "gross_value": 39,
+      "handoff_cost": 0,
+      "net_value": 39,
+      "messages": 4,
+      "bytes": 474,
+      "rejected_transfers": 0,
+      "public_notices": 2,
+      "public_bytes": 14,
+      "all_messages": 6,
+      "initial_holder_loss": 0,
+      "worst_user_value": 5,
+      "locked_attempts": 0,
+      "locked_moves": 0,
+      "moves": 0,
+      "idle_slots": 0,
+      "value_A": 34,
+      "value_B": 5,
+      "baseline_A": 34,
+      "baseline_B": 5,
+      "holder_loss_A": 0,
+      "holder_loss_B": 0,
+      "assignment": "BAAA",
+      "all_bytes": 488,
+      "full_traffic_cost": 0.544,
+      "priced_value": 38.456,
+      "budget_blocks": 0,
+      "stale_rounds": 0,
+      "inquiry": 1,
+      "early_requests": 1,
+      "early_replies": 1,
+      "early_stale": 0,
+      "sent_bytes_A": 237,
+      "sent_messages_A": 2,
+      "sent_bytes_B": 237,
+      "sent_messages_B": 2,
+      "sent_bytes_ledger": 0,
+      "sent_messages_ledger": 0
+    }
+  },
+  "tight": {
+    "case": "75063400/ordinary/01",
+    "tick": 9,
+    "prefix": [
+      {
+        "tick": 0,
+        "event": "notice",
+        "user": "A",
+        "revision": 0,
+        "parse_ok": true,
+        "error": ""
+      },
+      {
+        "tick": 0,
+        "event": "notice",
+        "user": "B",
+        "revision": 0,
+        "parse_ok": true,
+        "error": ""
+      },
+      {
+        "tick": 2,
+        "event": "notice",
+        "user": "B",
+        "revision": 1,
+        "parse_ok": true,
+        "error": ""
+      },
+      {
+        "tick": 2,
+        "event": "public_revision",
+        "user": "B",
+        "revision": 1,
+        "bytes": 7
+      },
+      {
+        "tick": 2,
+        "event": "send",
+        "sender": "B",
+        "receiver": "A",
+        "kind": "direct_query",
+        "bytes": 118,
+        "payload": {
+          "user": "B",
+          "revision": 1,
+          "quote": {
+            "values": [
+              5,
+              12,
+              -1,
+              0
+            ],
+            "max_transfer": 0,
+            "keep": 3,
+            "expiry": 4
+          }
+        }
+      },
+      {
+        "tick": 3,
+        "event": "receive",
+        "sender": "B",
+        "receiver": "A",
+        "kind": "direct_query"
+      },
+      {
+        "tick": 3,
+        "event": "cache_sync",
+        "user": "B",
+        "revision": 1
+      },
+      {
+        "tick": 3,
+        "event": "send",
+        "sender": "A",
+        "receiver": "B",
+        "kind": "direct_reply",
+        "bytes": 119,
+        "payload": {
+          "user": "A",
+          "revision": 0,
+          "quote": {
+            "values": [
+              5,
+              2,
+              16,
+              16
+            ],
+            "max_transfer": 2,
+            "keep": 3,
+            "expiry": 10
+          }
+        }
+      },
+      {
+        "tick": 4,
+        "event": "receive",
+        "sender": "A",
+        "receiver": "B",
+        "kind": "direct_reply"
+      },
+      {
+        "tick": 9,
+        "event": "notice",
+        "user": "B",
+        "revision": 1,
+        "parse_ok": true,
+        "error": ""
+      },
+      {
+        "tick": 9,
+        "event": "public_revision",
+        "user": "B",
+        "revision": 1,
+        "bytes": 7
+      },
+      {
+        "tick": 9,
+        "event": "gate_skip",
+        "user": "B",
+        "reason": "repeat_or_no_margin"
+      },
+      {
+        "tick": 9,
+        "event": "early_decision",
+        "action": true,
+        "initiator": "B",
+        "public": {
+          "tick": 9,
+          "latency": 1,
+          "peer_revision_age": 9,
+          "distinct_updates": 1,
+          "active_owned": 1,
+          "deadline_gap": 4,
+          "exposed_value_cap": 18,
+          "remaining_cheap_capacity": 18
+        }
+      },
+      {
+        "tick": 9,
+        "event": "send",
+        "sender": "B",
+        "receiver": "A",
+        "kind": "early_request",
+        "bytes": 119,
+        "payload": {
+          "user": "B",
+          "revision": 1,
+          "quote": {
+            "values": [
+              5,
+              12,
+              -1,
+              0
+            ],
+            "max_transfer": 0,
+            "keep": 3,
+            "expiry": 4
+          }
+        }
+      }
+    ],
+    "scored_future": {
+      "gross_value": 21,
+      "handoff_cost": 0,
+      "net_value": 21,
+      "messages": 6,
+      "bytes": 707,
+      "rejected_transfers": 0,
+      "public_notices": 5,
+      "public_bytes": 35,
+      "all_messages": 11,
+      "initial_holder_loss": 0,
+      "worst_user_value": 5,
+      "locked_attempts": 0,
+      "locked_moves": 0,
+      "moves": 0,
+      "idle_slots": 2,
+      "value_A": 16,
+      "value_B": 5,
+      "baseline_A": 16,
+      "baseline_B": 5,
+      "holder_loss_A": 0,
+      "holder_loss_B": 0,
+      "assignment": "BAAA",
+      "all_bytes": 742,
+      "full_traffic_cost": 5.334,
+      "priced_value": 15.666,
+      "budget_blocks": 0,
+      "stale_rounds": 0,
+      "inquiry": 1,
+      "early_requests": 1,
+      "early_replies": 1,
+      "early_stale": 0,
+      "sent_bytes_A": 470,
+      "sent_messages_A": 4,
+      "sent_bytes_B": 237,
+      "sent_messages_B": 2,
+      "sent_bytes_ledger": 0,
+      "sent_messages_ledger": 0
+    },
+    "alternate": {
+      "gross_value": 39,
+      "handoff_cost": 0,
+      "net_value": 39,
+      "messages": 4,
+      "bytes": 474,
+      "rejected_transfers": 0,
+      "public_notices": 2,
+      "public_bytes": 14,
+      "all_messages": 6,
+      "initial_holder_loss": 0,
+      "worst_user_value": 5,
+      "locked_attempts": 0,
+      "locked_moves": 0,
+      "moves": 0,
+      "idle_slots": 0,
+      "value_A": 34,
+      "value_B": 5,
+      "baseline_A": 34,
+      "baseline_B": 5,
+      "holder_loss_A": 0,
+      "holder_loss_B": 0,
+      "assignment": "BAAA",
+      "all_bytes": 488,
+      "full_traffic_cost": 3.0759999999999996,
+      "priced_value": 35.924,
+      "budget_blocks": 0,
+      "stale_rounds": 0,
+      "inquiry": 1,
+      "early_requests": 1,
+      "early_replies": 1,
+      "early_stale": 0,
+      "sent_bytes_A": 237,
+      "sent_messages_A": 2,
+      "sent_bytes_B": 237,
+      "sent_messages_B": 2,
+      "sent_bytes_ledger": 0,
+      "sent_messages_ledger": 0
+    }
+  }
+}

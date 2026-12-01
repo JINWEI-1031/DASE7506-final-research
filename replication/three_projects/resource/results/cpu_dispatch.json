@@ -1,0 +1,277 @@
+{
+  "platform": "win32",
+  "tick_seconds": 0.09,
+  "workloads": [
+    {
+      "scenario": "dev:owner_release:00",
+      "commits": [
+        {
+          "tick": 6,
+          "slots": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "owners": "BBBB"
+        }
+      ],
+      "jobs": [
+        {
+          "slot": 1,
+          "tick": 7,
+          "owner": "B",
+          "scheduled_ns": 1389685759105100,
+          "tag": "dev:owner_release:00/s1/B",
+          "pid": 36376,
+          "cpu_core": 0,
+          "cpu_ns": 78125000,
+          "start_ns": 1389689651238900,
+          "end_ns": 1389690340499400,
+          "sha256": "f5892e7a5313e730bba3c7e07143e42f6b8abfd305061174580d44458b93e4b6",
+          "status": "completed"
+        },
+        {
+          "slot": 2,
+          "tick": 14,
+          "owner": "B",
+          "scheduled_ns": 1389686389105100,
+          "tag": "dev:owner_release:00/s2/B",
+          "pid": 19432,
+          "cpu_core": 0,
+          "cpu_ns": 93750000,
+          "start_ns": 1389695342523100,
+          "end_ns": 1389695905040200,
+          "sha256": "04fed75842a7fde1456702ec1d7817139beee2b62da5d55e253a6a8f269b63ad",
+          "status": "completed"
+        },
+        {
+          "slot": 3,
+          "tick": 21,
+          "owner": "B",
+          "scheduled_ns": 1389687019105100,
+          "tag": "dev:owner_release:00/s3/B",
+          "pid": 3656,
+          "cpu_core": 0,
+          "cpu_ns": 78125000,
+          "start_ns": 1389700453794900,
+          "end_ns": 1389700862154700,
+          "sha256": "088d6ccadcc54d58478e0336f06d7aafa06ae46c4ee9ebd26ea0a738937d0206",
+          "status": "completed"
+        },
+        {
+          "slot": 4,
+          "tick": 28,
+          "owner": "B",
+          "scheduled_ns": 1389687649105100,
+          "tag": "dev:owner_release:00/s4/B",
+          "pid": 38700,
+          "cpu_core": 0,
+          "cpu_ns": 93750000,
+          "start_ns": 1389704978398000,
+          "end_ns": 1389705466930800,
+          "sha256": "f0003d78422ca0668b9c701c0b40198c79098d70a95e7a8423d61b4768b950fa",
+          "status": "completed"
+        }
+      ],
+      "final_owners": "BBBB"
+    },
+    {
+      "scenario": "dev:owner_retains:00",
+      "commits": [],
+      "jobs": [
+        {
+          "slot": 1,
+          "tick": 6,
+          "owner": "A",
+          "scheduled_ns": 1389706379104300,
+          "tag": "dev:owner_retains:00/s1/A",
+          "pid": 35584,
+          "cpu_core": 0,
+          "cpu_ns": 62500000,
+          "start_ns": 1389709450524000,
+          "end_ns": 1389709860840800,
+          "sha256": "7af8210900806837ddced948207197dedef144e248870f9eea44f212d31381c9",
+          "status": "completed"
+        },
+        {
+          "slot": 2,
+          "tick": 14,
+          "owner": "A",
+          "scheduled_ns": 1389707099104300,
+          "tag": "dev:owner_retains:00/s2/A",
+          "pid": 3520,
+          "cpu_core": 0,
+          "cpu_ns": 93750000,
+          "start_ns": 1389713588304000,
+          "end_ns": 1389714225938900,
+          "sha256": "90cb00836d0ae6a5d538c0e6397a7259763d92a112a02c59bae39b555980d734",
+          "status": "completed"
+        },
+        {
+          "slot": 3,
+          "tick": 20,
+          "owner": "A",
+          "scheduled_ns": 1389707639104299,
+          "tag": "dev:owner_retains:00/s3/A",
+          "pid": 15824,
+          "cpu_core": 0,
+          "cpu_ns": 93750000,
+          "start_ns": 1389716236529500,
+          "end_ns": 1389716485903700,
+          "sha256": "ab69e8ba16eea4f4130904a6f1f085f5597ced0bcc6224b859de81bca0936b9d",
+          "status": "completed"
+        },
+        {
+          "slot": 4,
+          "tick": 28,
+          "owner": "A",
+          "scheduled_ns": 1389708359104300,
+          "tag": "dev:owner_retains:00/s4/A",
+          "pid": 28972,
+          "cpu_core": 0,
+          "cpu_ns": 78125000,
+          "start_ns": 1389718533561100,
+          "end_ns": 1389718803105100,
+          "sha256": "67af6bd76bf28f7601c12c5cc16f340b16902e9848e4a7d9c7ccd8213b154bb1",
+          "status": "completed"
+        }
+      ],
+      "final_owners": "AAAA"
+    },
+    {
+      "scenario": "scoped:retained_outside_scope",
+      "commits": [
+        {
+          "tick": 8,
+          "slots": [
+            3
+          ],
+          "owners": "AAAB"
+        }
+      ],
+      "jobs": [
+        {
+          "slot": 1,
+          "tick": 6,
+          "owner": "A",
+          "scheduled_ns": 1389719676415400,
+          "tag": "scoped:retained_outside_scope/s1/A",
+          "pid": 18832,
+          "cpu_core": 0,
+          "cpu_ns": 62500000,
+          "start_ns": 1389720817610400,
+          "end_ns": 1389720955428500,
+          "sha256": "61a86a56d823260c1922d168e411aa358b672561b3bf2b6d30dbef4a59e7f3a5",
+          "status": "completed"
+        },
+        {
+          "slot": 2,
+          "tick": 13,
+          "owner": "A",
+          "scheduled_ns": 1389720306415400,
+          "tag": "scoped:retained_outside_scope/s2/A",
+          "pid": 35172,
+          "cpu_core": 0,
+          "cpu_ns": 125000000,
+          "start_ns": 1389722705519500,
+          "end_ns": 1389723215692500,
+          "sha256": "ca523a1b858bcaa021aed546ccb23cfd50a9d74913fa5ad6f5eebb0f4b05a498",
+          "status": "completed"
+        },
+        {
+          "slot": 3,
+          "tick": 20,
+          "owner": "A",
+          "scheduled_ns": 1389720936415399,
+          "tag": "scoped:retained_outside_scope/s3/A",
+          "pid": 16720,
+          "cpu_core": 0,
+          "cpu_ns": 171875000,
+          "start_ns": 1389725595162400,
+          "end_ns": 1389727223427100,
+          "sha256": "76483f3805ed6df741a0a557e4b013c3a542a1f4f71e2b33899d75c2f797a68e",
+          "status": "completed"
+        },
+        {
+          "slot": 4,
+          "tick": 27,
+          "owner": "B",
+          "scheduled_ns": 1389721566415399,
+          "tag": "scoped:retained_outside_scope/s4/B",
+          "pid": 29528,
+          "cpu_core": 0,
+          "cpu_ns": 93750000,
+          "start_ns": 1389730015447600,
+          "end_ns": 1389730459504200,
+          "sha256": "42a56620d866506a9a7a8bd5c509942a21e19e9217a869e2c654c91a540fc014",
+          "status": "completed"
+        }
+      ],
+      "final_owners": "AAAB"
+    },
+    {
+      "scenario": "scoped:confirmation_missing",
+      "commits": [],
+      "jobs": [
+        {
+          "slot": 1,
+          "tick": 6,
+          "owner": "A",
+          "scheduled_ns": 1389731559885200,
+          "tag": "scoped:confirmation_missing/s1/A",
+          "pid": 32920,
+          "cpu_core": 0,
+          "cpu_ns": 93750000,
+          "start_ns": 1389733940170000,
+          "end_ns": 1389734214644500,
+          "sha256": "19d3bdd60bb7a8a96d20caaec0ffef67b868f0445de3fa3a8abdbe7eed9d6865",
+          "status": "completed"
+        },
+        {
+          "slot": 2,
+          "tick": 13,
+          "owner": "A",
+          "scheduled_ns": 1389732189885200,
+          "tag": "scoped:confirmation_missing/s2/A",
+          "pid": 16128,
+          "cpu_core": 0,
+          "cpu_ns": 156250000,
+          "start_ns": 1389735916844200,
+          "end_ns": 1389736255214900,
+          "sha256": "4b36172b4e57902329664b0bd82c7b19d45774f31b2b3c9f4c783bb4cc4b3dc7",
+          "status": "completed"
+        },
+        {
+          "slot": 3,
+          "tick": 20,
+          "owner": "A",
+          "scheduled_ns": 1389732819885199,
+          "tag": "scoped:confirmation_missing/s3/A",
+          "pid": 20496,
+          "cpu_core": 0,
+          "cpu_ns": 93750000,
+          "start_ns": 1389738058946500,
+          "end_ns": 1389738251647800,
+          "sha256": "30497bccd6e46d40b1b48adbb732f1a4e5204101566b61a1a496a6742f536572",
+          "status": "completed"
+        },
+        {
+          "slot": 4,
+          "tick": 27,
+          "owner": "A",
+          "scheduled_ns": 1389733449885199,
+          "tag": "scoped:confirmation_missing/s4/A",
+          "pid": 3696,
+          "cpu_core": 0,
+          "cpu_ns": 140625000,
+          "start_ns": 1389739819259400,
+          "end_ns": 1389740214485300,
+          "sha256": "6913a8a74737b1380b1d97b270b13ca65752332525556e692ec791ee8969ec9a",
+          "status": "completed"
+        }
+      ],
+      "final_owners": "AAAA"
+    }
+  ]
+}

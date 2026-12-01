@@ -1,0 +1,1570 @@
+{
+  "trace": {
+    "title": "Parallel Workloads Archive SDSC SP2, archive-cleaned Standard Workload Format",
+    "filename": "sdsc_sp2.swf",
+    "archive_filename": "SDSC-SP2-1998-4.2-cln.swf",
+    "archive_page": "https://www.cs.huji.ac.il/labs/parallel/workload/l_sdsc_sp2/index.html",
+    "archive_gzip": "https://www.cs.huji.ac.il/labs/parallel/workload/l_sdsc_sp2/SDSC-SP2-1998-4.2-cln.swf.gz",
+    "field_schema": "https://www.cs.huji.ac.il/labs/parallel/workload/swf.html",
+    "archive_paper": "https://doi.org/10.1016/j.jpdc.2014.06.013",
+    "mirror_urls": [
+      "https://raw.githubusercontent.com/wrench-project/task_clustering_batch_datasets/f349db7f7783333f668e79618da62f8714fd7f2c/workloads/sdsc_sp2.swf"
+    ],
+    "independent_mirror_verification": {
+      "url": "https://raw.githubusercontent.com/DIR-LAB/deep-batch-scheduler/cd433e3d62a01705f255bd48cb55b393862800e7/data/SDSC-SP2-1998-4.2-cln.swf",
+      "normalized_sha256": "64bc6c621c97fe10e74cfc6a8c568ba544fddd99c4f810473027dca99efc2ed1",
+      "match": "All 59715 rows match field for field in order. Headers differ in MaxRecords and cleaning comments. UnixStartTime and MaxProcs match."
+    },
+    "retrieved_utc_date": "2026-12-01",
+    "normalized_bytes": 5601165,
+    "normalized_sha256": "2bb635f4b5793f52bd49ccb8fd913d95f9c5be6346925162cadcaf0117e28cf2",
+    "archive_original_records": 73496,
+    "archive_removed_records": 13781,
+    "records_expected": 59715,
+    "max_processors_expected": 128,
+    "acknowledgment": "Victor Hazlewood provided the workload log and assisted with its background and interpretation. Dror Feitelson converted it to SWF.",
+    "copyright": "Copyright 2000 The Regents of the University of California. All rights reserved.",
+    "terms": "The NPACI JOBLOG agreement permits use, copying, modification and distribution for educational, research and nonprofit purposes, with the copyright notice preserved in copies and proper referencing in publications based on the data."
+  },
+  "plan_sha256": "71f8f8539cd27a480c81535bbcbe902ba4adc0c9c189290c74ad595b8e9739d6",
+  "original_study_sha256": "3e63ea07b6de37a311e92e2b6a1547a33efe40470840f6a3dc545c325e65111d",
+  "trace_diagnostics": {
+    "records": 59715,
+    "invalid_execution_fields": 5671,
+    "zero_duration": 10,
+    "unix_start_time": 893466664,
+    "max_processors_header": 128,
+    "jobs_with_observed_start": 54044,
+    "unique_start_timestamps": 48344,
+    "simultaneous_start_timestamps": 4182,
+    "unique_start_offsets_mod_300s": 300,
+    "unique_starts_on_utc_minute": 780,
+    "unique_starts_on_utc_five_minutes": 144,
+    "longest_start_gap_seconds_within_study": 95958
+  },
+  "hpc2n_fit": {
+    "utc_start": "2002-08-02",
+    "utc_stop_exclusive": "2005-01-01",
+    "probes": 254301,
+    "normalized_sha256": "77b8993c73ae438385f6c0015708251f52dc316267b03ac19a406fbea2802afa"
+  },
+  "splits": {
+    "fit": {
+      "utc_start": "1998-05-02",
+      "utc_stop_exclusive": "1999-07-12",
+      "probes": 125565,
+      "weeks": 63,
+      "rescue_window_probes": 19510,
+      "no_start_within_15_minutes": 80308,
+      "median_allocated_processors": 111,
+      "max_allocated_processors": 202
+    },
+    "selection": {
+      "utc_start": "1999-07-12",
+      "utc_stop_exclusive": "1999-12-05",
+      "probes": 42045,
+      "weeks": 21,
+      "rescue_window_probes": 4875,
+      "no_start_within_15_minutes": 30377,
+      "median_allocated_processors": 123,
+      "max_allocated_processors": 128
+    },
+    "holdout": {
+      "utc_start": "1999-12-05",
+      "utc_stop_exclusive": "2000-04-29",
+      "probes": 42045,
+      "weeks": 21,
+      "rescue_window_probes": 3657,
+      "no_start_within_15_minutes": 32736,
+      "median_allocated_processors": 123,
+      "max_allocated_processors": 128
+    }
+  },
+  "primary_price": 20,
+  "capacity_normalized": {
+    "holdout_full_history_cell_support": {
+      "hpc2n_model": {
+        "any_training_probes": 29349,
+        "at_least_40_training_probes": 5591
+      },
+      "sdsc_model": {
+        "any_training_probes": 39988,
+        "at_least_40_training_probes": 13190
+      }
+    },
+    "prices": {
+      "20": {
+        "selected_baseline": "recency",
+        "validation": {
+          "wait": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": null
+          },
+          "early": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 4875,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.11594719942918302,
+            "rescue_given_early": 0.11594719942918302,
+            "priced_payoff_per_probe": -0.08405280057081699,
+            "brier_loss": null
+          },
+          "global": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": 0.1040582101833132
+          },
+          "calendar": {
+            "probes": 42045,
+            "act_early_count": 10080,
+            "rescue_count": 1814,
+            "act_early_fraction": 0.23974313235818764,
+            "rescue_fraction": 0.04314425020811036,
+            "rescue_given_early": 0.17996031746031746,
+            "priced_payoff_per_probe": -0.004804376263527173,
+            "brier_loss": 0.10223243799155378
+          },
+          "load": {
+            "probes": 42045,
+            "act_early_count": 8360,
+            "rescue_count": 1568,
+            "act_early_fraction": 0.19883458199548104,
+            "rescue_fraction": 0.03729337614460697,
+            "rescue_given_early": 0.1875598086124402,
+            "priced_payoff_per_probe": -0.0024735402544892376,
+            "brier_loss": 0.10133152324342361
+          },
+          "recency": {
+            "probes": 42045,
+            "act_early_count": 8522,
+            "rescue_count": 2236,
+            "act_early_fraction": 0.2026875966226662,
+            "rescue_fraction": 0.05318111547151861,
+            "rescue_given_early": 0.262379723069702,
+            "priced_payoff_per_probe": 0.012643596146985374,
+            "brier_loss": 0.09578162089502452
+          },
+          "rate": {
+            "probes": 42045,
+            "act_early_count": 7152,
+            "rescue_count": 1945,
+            "act_early_fraction": 0.1701034605779522,
+            "rescue_fraction": 0.04625995956713046,
+            "rescue_given_early": 0.2719519015659955,
+            "priced_payoff_per_probe": 0.012239267451540017,
+            "brier_loss": 0.09564408383519951
+          },
+          "full_history": {
+            "probes": 42045,
+            "act_early_count": 8677,
+            "rescue_count": 2267,
+            "act_early_fraction": 0.2063741229634915,
+            "rescue_fraction": 0.05391842073968367,
+            "rescue_given_early": 0.26126541431370287,
+            "priced_payoff_per_probe": 0.012643596146985374,
+            "brier_loss": 0.09552151171134289
+          },
+          "hpc2n_full_history": {
+            "probes": 42045,
+            "act_early_count": 9532,
+            "rescue_count": 2273,
+            "act_early_fraction": 0.22670947794030205,
+            "rescue_fraction": 0.054061124985134976,
+            "rescue_given_early": 0.23845992446496014,
+            "priced_payoff_per_probe": 0.008719229397074563,
+            "brier_loss": 0.09731593435992958
+          }
+        },
+        "holdout": {
+          "wait": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": null
+          },
+          "early": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 3657,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.08697823760256868,
+            "rescue_given_early": 0.08697823760256868,
+            "priced_payoff_per_probe": -0.11302176239743132,
+            "brier_loss": null
+          },
+          "global": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": 0.08409150926121838
+          },
+          "calendar": {
+            "probes": 42045,
+            "act_early_count": 10065,
+            "rescue_count": 1355,
+            "act_early_fraction": 0.2393863717445594,
+            "rescue_fraction": 0.03222737543108574,
+            "rescue_given_early": 0.13462493790362642,
+            "priced_payoff_per_probe": -0.01564989891782614,
+            "brier_loss": 0.08363469107057729
+          },
+          "load": {
+            "probes": 42045,
+            "act_early_count": 8468,
+            "rescue_count": 1206,
+            "act_early_fraction": 0.20140325841360446,
+            "rescue_fraction": 0.028683553335711737,
+            "rescue_given_early": 0.14241851676901277,
+            "priced_payoff_per_probe": -0.011597098347009158,
+            "brier_loss": 0.08273427575390524
+          },
+          "recency": {
+            "probes": 42045,
+            "act_early_count": 6962,
+            "rescue_count": 1360,
+            "act_early_fraction": 0.16558449280532764,
+            "rescue_fraction": 0.03234629563562849,
+            "rescue_given_early": 0.19534616489514509,
+            "priced_payoff_per_probe": -0.0007706029254370317,
+            "brier_loss": 0.0781532325846694
+          },
+          "rate": {
+            "probes": 42045,
+            "act_early_count": 3818,
+            "rescue_count": 831,
+            "act_early_fraction": 0.09080746818884529,
+            "rescue_fraction": 0.01976453799500535,
+            "rescue_given_early": 0.21765322158198008,
+            "priced_payoff_per_probe": 0.0016030443572362944,
+            "brier_loss": 0.07648990247351792
+          },
+          "full_history": {
+            "probes": 42045,
+            "act_early_count": 6717,
+            "rescue_count": 1344,
+            "act_early_fraction": 0.1597574027827328,
+            "rescue_fraction": 0.03196575098109169,
+            "rescue_given_early": 0.20008932559178205,
+            "priced_payoff_per_probe": 1.4270424545130217e-05,
+            "brier_loss": 0.07756941986931246
+          },
+          "hpc2n_full_history": {
+            "probes": 42045,
+            "act_early_count": 7019,
+            "rescue_count": 1276,
+            "act_early_fraction": 0.166940183137115,
+            "rescue_fraction": 0.030348436199310262,
+            "rescue_given_early": 0.1817922781022938,
+            "priced_payoff_per_probe": -0.003039600428112736,
+            "brier_loss": 0.07921112171079639
+          }
+        },
+        "contrasts": {
+          "rate_minus_sdsc_full_history": {
+            "left": "rate",
+            "right": "full_history",
+            "difference_per_probe": 0.0015887739326911642,
+            "paired_week_bootstrap_95": [
+              0.0003165154950869237,
+              0.0029301938399334047
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 15,
+            "weeks_favoring_right": 6,
+            "discordance": {
+              "right_only_actions": 4356,
+              "right_only_rescues": 721,
+              "left_only_actions": 1457,
+              "left_only_rescues": 208
+            }
+          },
+          "rate_minus_hpc2n_full_history": {
+            "left": "rate",
+            "right": "hpc2n_full_history",
+            "difference_per_probe": 0.004642644785349031,
+            "paired_week_bootstrap_95": [
+              0.0032501889644746787,
+              0.00610355253212396
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 20,
+            "weeks_favoring_right": 1,
+            "discordance": {
+              "right_only_actions": 4457,
+              "right_only_rescues": 650,
+              "left_only_actions": 1256,
+              "left_only_rescues": 205
+            }
+          },
+          "sdsc_full_history_minus_selected": {
+            "left": "full_history",
+            "right": "recency",
+            "difference_per_probe": 0.000784873349982162,
+            "paired_week_bootstrap_95": [
+              -0.00016648828635985253,
+              0.0017715419501133788
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 12,
+            "weeks_favoring_right": 9,
+            "discordance": {
+              "left_only_actions": 1053,
+              "left_only_rescues": 186,
+              "right_only_actions": 1298,
+              "right_only_rescues": 202
+            }
+          }
+        }
+      },
+      "5": {
+        "selected_baseline": "rate",
+        "validation": {
+          "wait": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": null
+          },
+          "early": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 4875,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.11594719942918302,
+            "rescue_given_early": 0.11594719942918302,
+            "priced_payoff_per_probe": 0.06594719942918302,
+            "brier_loss": null
+          },
+          "global": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 4875,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.11594719942918302,
+            "rescue_given_early": 0.11594719942918302,
+            "priced_payoff_per_probe": 0.06594719942918302,
+            "brier_loss": 0.1040582101833132
+          },
+          "calendar": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 4875,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.11594719942918302,
+            "rescue_given_early": 0.11594719942918302,
+            "priced_payoff_per_probe": 0.06594719942918302,
+            "brier_loss": 0.10223243799155378
+          },
+          "load": {
+            "probes": 42045,
+            "act_early_count": 41233,
+            "rescue_count": 4848,
+            "act_early_fraction": 0.9806873587822571,
+            "rescue_fraction": 0.11530503032465216,
+            "rescue_given_early": 0.11757572817888584,
+            "priced_payoff_per_probe": 0.0662706623855393,
+            "brier_loss": 0.10133152324342361
+          },
+          "recency": {
+            "probes": 42045,
+            "act_early_count": 38710,
+            "rescue_count": 4756,
+            "act_early_fraction": 0.9206802235699846,
+            "rescue_fraction": 0.11311689856106552,
+            "rescue_given_early": 0.12286230948075433,
+            "priced_payoff_per_probe": 0.06708288738256629,
+            "brier_loss": 0.09578162089502452
+          },
+          "rate": {
+            "probes": 42045,
+            "act_early_count": 24251,
+            "rescue_count": 4062,
+            "act_early_fraction": 0.5767867760732548,
+            "rescue_fraction": 0.09661077417053157,
+            "rescue_given_early": 0.16749824749494865,
+            "priced_payoff_per_probe": 0.06777143536686883,
+            "brier_loss": 0.09564408383519951
+          },
+          "full_history": {
+            "probes": 42045,
+            "act_early_count": 34240,
+            "rescue_count": 4551,
+            "act_early_fraction": 0.8143655607087644,
+            "rescue_fraction": 0.1082411701748127,
+            "rescue_given_early": 0.13291471962616822,
+            "priced_payoff_per_probe": 0.06752289213937449,
+            "brier_loss": 0.09552151171134289
+          },
+          "hpc2n_full_history": {
+            "probes": 42045,
+            "act_early_count": 38426,
+            "rescue_count": 4729,
+            "act_early_fraction": 0.9139255559519562,
+            "rescue_fraction": 0.11247472945653467,
+            "rescue_given_early": 0.12306771456826107,
+            "priced_payoff_per_probe": 0.06677845165893685,
+            "brier_loss": 0.09731593435992958
+          }
+        },
+        "holdout": {
+          "wait": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": null
+          },
+          "early": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 3657,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.08697823760256868,
+            "rescue_given_early": 0.08697823760256868,
+            "priced_payoff_per_probe": 0.03697823760256868,
+            "brier_loss": null
+          },
+          "global": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 3657,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.08697823760256868,
+            "rescue_given_early": 0.08697823760256868,
+            "priced_payoff_per_probe": 0.03697823760256868,
+            "brier_loss": 0.08409150926121838
+          },
+          "calendar": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 3657,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.08697823760256868,
+            "rescue_given_early": 0.08697823760256868,
+            "priced_payoff_per_probe": 0.03697823760256868,
+            "brier_loss": 0.08363469107057729
+          },
+          "load": {
+            "probes": 42045,
+            "act_early_count": 41298,
+            "rescue_count": 3628,
+            "act_early_fraction": 0.9822333214413129,
+            "rescue_fraction": 0.08628850041622071,
+            "rescue_given_early": 0.08784929052254346,
+            "priced_payoff_per_probe": 0.03717683434415507,
+            "brier_loss": 0.08273427575390524
+          },
+          "recency": {
+            "probes": 42045,
+            "act_early_count": 38621,
+            "rescue_count": 3534,
+            "act_early_fraction": 0.9185634439291236,
+            "rescue_fraction": 0.08405280057081699,
+            "rescue_given_early": 0.09150462183786023,
+            "priced_payoff_per_probe": 0.03812462837436081,
+            "brier_loss": 0.0781532325846694
+          },
+          "rate": {
+            "probes": 42045,
+            "act_early_count": 21950,
+            "rescue_count": 2751,
+            "act_early_fraction": 0.5220596979426805,
+            "rescue_fraction": 0.06542989653942205,
+            "rescue_given_early": 0.12533029612756263,
+            "priced_payoff_per_probe": 0.03932691164228803,
+            "brier_loss": 0.07648990247351792
+          },
+          "full_history": {
+            "probes": 42045,
+            "act_early_count": 33363,
+            "rescue_count": 3319,
+            "act_early_fraction": 0.7935069568319657,
+            "rescue_fraction": 0.07893923177547865,
+            "rescue_given_early": 0.09948146149926565,
+            "priced_payoff_per_probe": 0.03926388393388037,
+            "brier_loss": 0.07756941986931246
+          },
+          "hpc2n_full_history": {
+            "probes": 42045,
+            "act_early_count": 37993,
+            "rescue_count": 3476,
+            "act_early_fraction": 0.9036270662385539,
+            "rescue_fraction": 0.08267332619812107,
+            "rescue_given_early": 0.09149053773063459,
+            "priced_payoff_per_probe": 0.03749197288619337,
+            "brier_loss": 0.07921112171079639
+          }
+        },
+        "contrasts": {
+          "rate_minus_sdsc_full_history": {
+            "left": "rate",
+            "right": "full_history",
+            "difference_per_probe": 6.302770840765847e-05,
+            "paired_week_bootstrap_95": [
+              -0.0011615653590075201,
+              0.001349744321560233
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 9,
+            "weeks_favoring_right": 12,
+            "discordance": {
+              "right_only_actions": 12180,
+              "right_only_rescues": 591,
+              "left_only_actions": 767,
+              "left_only_rescues": 23
+            }
+          },
+          "rate_minus_hpc2n_full_history": {
+            "left": "rate",
+            "right": "hpc2n_full_history",
+            "difference_per_probe": 0.0018349387560946606,
+            "paired_week_bootstrap_95": [
+              0.00026691232048374903,
+              0.0033273873231061957
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 15,
+            "weeks_favoring_right": 6,
+            "discordance": {
+              "right_only_actions": 16086,
+              "right_only_rescues": 726,
+              "left_only_actions": 43,
+              "left_only_rescues": 1
+            }
+          },
+          "sdsc_full_history_minus_selected": {
+            "left": "full_history",
+            "right": "rate",
+            "difference_per_probe": -6.302770840765847e-05,
+            "paired_week_bootstrap_95": [
+              -0.001349744321560233,
+              0.0011615653590075201
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 12,
+            "weeks_favoring_right": 9,
+            "discordance": {
+              "left_only_actions": 12180,
+              "left_only_rescues": 591,
+              "right_only_actions": 767,
+              "right_only_rescues": 23
+            }
+          }
+        }
+      },
+      "10": {
+        "selected_baseline": "rate",
+        "validation": {
+          "wait": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": null
+          },
+          "early": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 4875,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.11594719942918302,
+            "rescue_given_early": 0.11594719942918302,
+            "priced_payoff_per_probe": 0.015947199429183018,
+            "brier_loss": null
+          },
+          "global": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 4875,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.11594719942918302,
+            "rescue_given_early": 0.11594719942918302,
+            "priced_payoff_per_probe": 0.015947199429183018,
+            "brier_loss": 0.1040582101833132
+          },
+          "calendar": {
+            "probes": 42045,
+            "act_early_count": 35313,
+            "rescue_count": 4473,
+            "act_early_fraction": 0.8398858366036389,
+            "rescue_fraction": 0.10638601498394577,
+            "rescue_given_early": 0.12666723303032879,
+            "priced_payoff_per_probe": 0.022397431323581875,
+            "brier_loss": 0.10223243799155378
+          },
+          "load": {
+            "probes": 42045,
+            "act_early_count": 34338,
+            "rescue_count": 4413,
+            "act_early_fraction": 0.8166963967178024,
+            "rescue_fraction": 0.10495897252943275,
+            "rescue_given_early": 0.12851651231871397,
+            "priced_payoff_per_probe": 0.023289332857652514,
+            "brier_loss": 0.10133152324342361
+          },
+          "recency": {
+            "probes": 42045,
+            "act_early_count": 23819,
+            "rescue_count": 3960,
+            "act_early_fraction": 0.5665120704007611,
+            "rescue_fraction": 0.09418480199785943,
+            "rescue_given_early": 0.16625383097527185,
+            "priced_payoff_per_probe": 0.03753359495778333,
+            "brier_loss": 0.09578162089502452
+          },
+          "rate": {
+            "probes": 42045,
+            "act_early_count": 17307,
+            "rescue_count": 3415,
+            "act_early_fraction": 0.41163039600428114,
+            "rescue_fraction": 0.08122249970269949,
+            "rescue_given_early": 0.19731900387126597,
+            "priced_payoff_per_probe": 0.04005946010227138,
+            "brier_loss": 0.09564408383519951
+          },
+          "full_history": {
+            "probes": 42045,
+            "act_early_count": 20265,
+            "rescue_count": 3713,
+            "act_early_fraction": 0.4819835890117731,
+            "rescue_fraction": 0.08831014389344749,
+            "rescue_given_early": 0.1832223044658278,
+            "priced_payoff_per_probe": 0.04011178499227019,
+            "brier_loss": 0.09552151171134289
+          },
+          "hpc2n_full_history": {
+            "probes": 42045,
+            "act_early_count": 24954,
+            "rescue_count": 4041,
+            "act_early_fraction": 0.5935069568319657,
+            "rescue_fraction": 0.09611130931145201,
+            "rescue_given_early": 0.1619379658571772,
+            "priced_payoff_per_probe": 0.03676061362825544,
+            "brier_loss": 0.09731593435992958
+          }
+        },
+        "holdout": {
+          "wait": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": null
+          },
+          "early": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 3657,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.08697823760256868,
+            "rescue_given_early": 0.08697823760256868,
+            "priced_payoff_per_probe": -0.013021762397431323,
+            "brier_loss": null
+          },
+          "global": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 3657,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.08697823760256868,
+            "rescue_given_early": 0.08697823760256868,
+            "priced_payoff_per_probe": -0.013021762397431323,
+            "brier_loss": 0.08409150926121838
+          },
+          "calendar": {
+            "probes": 42045,
+            "act_early_count": 35349,
+            "rescue_count": 3333,
+            "act_early_fraction": 0.8407420620763467,
+            "rescue_fraction": 0.07927220834819836,
+            "rescue_given_early": 0.09428838156666383,
+            "priced_payoff_per_probe": -0.004801997859436318,
+            "brier_loss": 0.08363469107057729
+          },
+          "load": {
+            "probes": 42045,
+            "act_early_count": 34285,
+            "rescue_count": 3251,
+            "act_early_fraction": 0.8154358425496492,
+            "rescue_fraction": 0.07732191699369723,
+            "rescue_given_early": 0.09482280880851685,
+            "priced_payoff_per_probe": -0.004221667261267689,
+            "brier_loss": 0.08273427575390524
+          },
+          "recency": {
+            "probes": 42045,
+            "act_early_count": 22236,
+            "rescue_count": 2786,
+            "act_early_fraction": 0.5288619336425259,
+            "rescue_fraction": 0.06626233797122132,
+            "rescue_given_early": 0.12529231876236732,
+            "priced_payoff_per_probe": 0.013376144606968725,
+            "brier_loss": 0.0781532325846694
+          },
+          "rate": {
+            "probes": 42045,
+            "act_early_count": 14092,
+            "rescue_count": 2110,
+            "act_early_fraction": 0.3351647044832917,
+            "rescue_fraction": 0.05018432631704126,
+            "rescue_given_early": 0.14973034345728073,
+            "priced_payoff_per_probe": 0.016667855868712094,
+            "brier_loss": 0.07648990247351792
+          },
+          "full_history": {
+            "probes": 42045,
+            "act_early_count": 18541,
+            "rescue_count": 2518,
+            "act_early_fraction": 0.4409799024854323,
+            "rescue_fraction": 0.05988821500772981,
+            "rescue_given_early": 0.13580713014400517,
+            "priced_payoff_per_probe": 0.015790224759186587,
+            "brier_loss": 0.07756941986931246
+          },
+          "hpc2n_full_history": {
+            "probes": 42045,
+            "act_early_count": 23357,
+            "rescue_count": 2760,
+            "act_early_fraction": 0.5555238435010108,
+            "rescue_fraction": 0.065643952907599,
+            "rescue_given_early": 0.11816586034165347,
+            "priced_payoff_per_probe": 0.010091568557497918,
+            "brier_loss": 0.07921112171079639
+          }
+        },
+        "contrasts": {
+          "rate_minus_sdsc_full_history": {
+            "left": "rate",
+            "right": "full_history",
+            "difference_per_probe": 0.0008776311095255084,
+            "paired_week_bootstrap_95": [
+              -0.0006017362349863242,
+              0.0023403496254013555
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 13,
+            "weeks_favoring_right": 8,
+            "discordance": {
+              "right_only_actions": 6302,
+              "right_only_rescues": 539,
+              "left_only_actions": 1853,
+              "left_only_rescues": 131
+            }
+          },
+          "rate_minus_hpc2n_full_history": {
+            "left": "rate",
+            "right": "hpc2n_full_history",
+            "difference_per_probe": 0.006576287311214175,
+            "paired_week_bootstrap_95": [
+              0.004743008314436886,
+              0.008501555603791332
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 19,
+            "weeks_favoring_right": 2,
+            "discordance": {
+              "right_only_actions": 9419,
+              "right_only_rescues": 673,
+              "left_only_actions": 154,
+              "left_only_rescues": 23
+            }
+          },
+          "sdsc_full_history_minus_selected": {
+            "left": "full_history",
+            "right": "rate",
+            "difference_per_probe": -0.0008776311095255084,
+            "paired_week_bootstrap_95": [
+              -0.0023403496254013555,
+              0.0006017362349863242
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 8,
+            "weeks_favoring_right": 13,
+            "discordance": {
+              "left_only_actions": 6302,
+              "left_only_rescues": 539,
+              "right_only_actions": 1853,
+              "right_only_rescues": 131
+            }
+          }
+        }
+      }
+    }
+  },
+  "raw_processors": {
+    "holdout_full_history_cell_support": {
+      "hpc2n_model": {
+        "any_training_probes": 40077,
+        "at_least_40_training_probes": 17341
+      },
+      "sdsc_model": {
+        "any_training_probes": 40381,
+        "at_least_40_training_probes": 15866
+      }
+    },
+    "prices": {
+      "20": {
+        "selected_baseline": "recency",
+        "validation": {
+          "wait": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": null
+          },
+          "early": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 4875,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.11594719942918302,
+            "rescue_given_early": 0.11594719942918302,
+            "priced_payoff_per_probe": -0.08405280057081699,
+            "brier_loss": null
+          },
+          "global": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": 0.1040582101833132
+          },
+          "calendar": {
+            "probes": 42045,
+            "act_early_count": 10080,
+            "rescue_count": 1814,
+            "act_early_fraction": 0.23974313235818764,
+            "rescue_fraction": 0.04314425020811036,
+            "rescue_given_early": 0.17996031746031746,
+            "priced_payoff_per_probe": -0.004804376263527173,
+            "brier_loss": 0.10223243799155378
+          },
+          "load": {
+            "probes": 42045,
+            "act_early_count": 8053,
+            "rescue_count": 1611,
+            "act_early_fraction": 0.19153288143655606,
+            "rescue_fraction": 0.03831608990367463,
+            "rescue_given_early": 0.20004967093008816,
+            "priced_payoff_per_probe": 9.513616363420145e-06,
+            "brier_loss": 0.1011385896605263
+          },
+          "recency": {
+            "probes": 42045,
+            "act_early_count": 8522,
+            "rescue_count": 2236,
+            "act_early_fraction": 0.2026875966226662,
+            "rescue_fraction": 0.05318111547151861,
+            "rescue_given_early": 0.262379723069702,
+            "priced_payoff_per_probe": 0.012643596146985374,
+            "brier_loss": 0.09578162089502452
+          },
+          "rate": {
+            "probes": 42045,
+            "act_early_count": 7152,
+            "rescue_count": 1945,
+            "act_early_fraction": 0.1701034605779522,
+            "rescue_fraction": 0.04625995956713046,
+            "rescue_given_early": 0.2719519015659955,
+            "priced_payoff_per_probe": 0.012239267451540017,
+            "brier_loss": 0.09564408383519951
+          },
+          "full_history": {
+            "probes": 42045,
+            "act_early_count": 8658,
+            "rescue_count": 2268,
+            "act_early_fraction": 0.20592222618622905,
+            "rescue_fraction": 0.05394220478059222,
+            "rescue_given_early": 0.26195426195426197,
+            "priced_payoff_per_probe": 0.012757759543346415,
+            "brier_loss": 0.09542584544669791
+          },
+          "hpc2n_full_history": {
+            "probes": 42045,
+            "act_early_count": 9940,
+            "rescue_count": 2320,
+            "act_early_fraction": 0.2364133666309906,
+            "rescue_fraction": 0.05517897490783684,
+            "rescue_given_early": 0.23340040241448692,
+            "priced_payoff_per_probe": 0.007896301581638721,
+            "brier_loss": 0.09744208366149917
+          }
+        },
+        "holdout": {
+          "wait": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": null
+          },
+          "early": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 3657,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.08697823760256868,
+            "rescue_given_early": 0.08697823760256868,
+            "priced_payoff_per_probe": -0.11302176239743132,
+            "brier_loss": null
+          },
+          "global": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": 0.08409150926121838
+          },
+          "calendar": {
+            "probes": 42045,
+            "act_early_count": 10065,
+            "rescue_count": 1355,
+            "act_early_fraction": 0.2393863717445594,
+            "rescue_fraction": 0.03222737543108574,
+            "rescue_given_early": 0.13462493790362642,
+            "priced_payoff_per_probe": -0.01564989891782614,
+            "brier_loss": 0.08363469107057729
+          },
+          "load": {
+            "probes": 42045,
+            "act_early_count": 8166,
+            "rescue_count": 1211,
+            "act_early_fraction": 0.19422047805922227,
+            "rescue_fraction": 0.02880247354025449,
+            "rescue_given_early": 0.14829782023022287,
+            "priced_payoff_per_probe": -0.010041622071589963,
+            "brier_loss": 0.08236864354511404
+          },
+          "recency": {
+            "probes": 42045,
+            "act_early_count": 6962,
+            "rescue_count": 1360,
+            "act_early_fraction": 0.16558449280532764,
+            "rescue_fraction": 0.03234629563562849,
+            "rescue_given_early": 0.19534616489514509,
+            "priced_payoff_per_probe": -0.0007706029254370317,
+            "brier_loss": 0.0781532325846694
+          },
+          "rate": {
+            "probes": 42045,
+            "act_early_count": 3818,
+            "rescue_count": 831,
+            "act_early_fraction": 0.09080746818884529,
+            "rescue_fraction": 0.01976453799500535,
+            "rescue_given_early": 0.21765322158198008,
+            "priced_payoff_per_probe": 0.0016030443572362944,
+            "brier_loss": 0.07648990247351792
+          },
+          "full_history": {
+            "probes": 42045,
+            "act_early_count": 6663,
+            "rescue_count": 1353,
+            "act_early_fraction": 0.15847306457367108,
+            "rescue_fraction": 0.03217980734926864,
+            "rescue_given_early": 0.2030616839261594,
+            "priced_payoff_per_probe": 0.0004851944345344274,
+            "brier_loss": 0.07751683374723502
+          },
+          "hpc2n_full_history": {
+            "probes": 42045,
+            "act_early_count": 7451,
+            "rescue_count": 1270,
+            "act_early_fraction": 0.17721488880960876,
+            "rescue_fraction": 0.03020573195385896,
+            "rescue_given_early": 0.17044691987652663,
+            "priced_payoff_per_probe": -0.00523724580806279,
+            "brier_loss": 0.0794992653725127
+          }
+        },
+        "contrasts": {
+          "rate_minus_sdsc_full_history": {
+            "left": "rate",
+            "right": "full_history",
+            "difference_per_probe": 0.0011178499227018671,
+            "paired_week_bootstrap_95": [
+              -0.00031179138321995464,
+              0.002599908352024697
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 13,
+            "weeks_favoring_right": 7,
+            "discordance": {
+              "right_only_actions": 4306,
+              "right_only_rescues": 731,
+              "left_only_actions": 1461,
+              "left_only_rescues": 209
+            }
+          },
+          "rate_minus_hpc2n_full_history": {
+            "left": "rate",
+            "right": "hpc2n_full_history",
+            "difference_per_probe": 0.006840290165299084,
+            "paired_week_bootstrap_95": [
+              0.005523348254690443,
+              0.008191223688904745
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 21,
+            "weeks_favoring_right": 0,
+            "discordance": {
+              "right_only_actions": 4818,
+              "right_only_rescues": 648,
+              "left_only_actions": 1185,
+              "left_only_rescues": 209
+            }
+          },
+          "sdsc_full_history_minus_selected": {
+            "left": "full_history",
+            "right": "recency",
+            "difference_per_probe": 0.0012557973599714592,
+            "paired_week_bootstrap_95": [
+              0.0005547114294672358,
+              0.001969954648526077
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 16,
+            "weeks_favoring_right": 5,
+            "discordance": {
+              "left_only_actions": 1023,
+              "left_only_rescues": 182,
+              "right_only_actions": 1322,
+              "right_only_rescues": 189
+            }
+          }
+        }
+      },
+      "5": {
+        "selected_baseline": "rate",
+        "validation": {
+          "wait": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": null
+          },
+          "early": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 4875,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.11594719942918302,
+            "rescue_given_early": 0.11594719942918302,
+            "priced_payoff_per_probe": 0.06594719942918302,
+            "brier_loss": null
+          },
+          "global": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 4875,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.11594719942918302,
+            "rescue_given_early": 0.11594719942918302,
+            "priced_payoff_per_probe": 0.06594719942918302,
+            "brier_loss": 0.1040582101833132
+          },
+          "calendar": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 4875,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.11594719942918302,
+            "rescue_given_early": 0.11594719942918302,
+            "priced_payoff_per_probe": 0.06594719942918302,
+            "brier_loss": 0.10223243799155378
+          },
+          "load": {
+            "probes": 42045,
+            "act_early_count": 41346,
+            "rescue_count": 4856,
+            "act_early_fraction": 0.9833749554049233,
+            "rescue_fraction": 0.11549530265192057,
+            "rescue_given_early": 0.11744787887582837,
+            "priced_payoff_per_probe": 0.0663265548816744,
+            "brier_loss": 0.1011385896605263
+          },
+          "recency": {
+            "probes": 42045,
+            "act_early_count": 38710,
+            "rescue_count": 4756,
+            "act_early_fraction": 0.9206802235699846,
+            "rescue_fraction": 0.11311689856106552,
+            "rescue_given_early": 0.12286230948075433,
+            "priced_payoff_per_probe": 0.06708288738256629,
+            "brier_loss": 0.09578162089502452
+          },
+          "rate": {
+            "probes": 42045,
+            "act_early_count": 24251,
+            "rescue_count": 4062,
+            "act_early_fraction": 0.5767867760732548,
+            "rescue_fraction": 0.09661077417053157,
+            "rescue_given_early": 0.16749824749494865,
+            "priced_payoff_per_probe": 0.06777143536686883,
+            "brier_loss": 0.09564408383519951
+          },
+          "full_history": {
+            "probes": 42045,
+            "act_early_count": 34872,
+            "rescue_count": 4575,
+            "act_early_fraction": 0.8293970745629683,
+            "rescue_fraction": 0.10881198715661791,
+            "rescue_given_early": 0.131194081211287,
+            "priced_payoff_per_probe": 0.0673421334284695,
+            "brier_loss": 0.09542584544669791
+          },
+          "hpc2n_full_history": {
+            "probes": 42045,
+            "act_early_count": 38545,
+            "rescue_count": 4733,
+            "act_early_fraction": 0.9167558568200738,
+            "rescue_fraction": 0.11256986562016887,
+            "rescue_given_early": 0.12279154235309378,
+            "priced_payoff_per_probe": 0.06673207277916518,
+            "brier_loss": 0.09744208366149917
+          }
+        },
+        "holdout": {
+          "wait": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": null
+          },
+          "early": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 3657,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.08697823760256868,
+            "rescue_given_early": 0.08697823760256868,
+            "priced_payoff_per_probe": 0.03697823760256868,
+            "brier_loss": null
+          },
+          "global": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 3657,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.08697823760256868,
+            "rescue_given_early": 0.08697823760256868,
+            "priced_payoff_per_probe": 0.03697823760256868,
+            "brier_loss": 0.08409150926121838
+          },
+          "calendar": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 3657,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.08697823760256868,
+            "rescue_given_early": 0.08697823760256868,
+            "priced_payoff_per_probe": 0.03697823760256868,
+            "brier_loss": 0.08363469107057729
+          },
+          "load": {
+            "probes": 42045,
+            "act_early_count": 41321,
+            "rescue_count": 3629,
+            "act_early_fraction": 0.9827803543822096,
+            "rescue_fraction": 0.08631228445712927,
+            "rescue_given_early": 0.08782459282205174,
+            "priced_payoff_per_probe": 0.03717326673801879,
+            "brier_loss": 0.08236864354511404
+          },
+          "recency": {
+            "probes": 42045,
+            "act_early_count": 38621,
+            "rescue_count": 3534,
+            "act_early_fraction": 0.9185634439291236,
+            "rescue_fraction": 0.08405280057081699,
+            "rescue_given_early": 0.09150462183786023,
+            "priced_payoff_per_probe": 0.03812462837436081,
+            "brier_loss": 0.0781532325846694
+          },
+          "rate": {
+            "probes": 42045,
+            "act_early_count": 21950,
+            "rescue_count": 2751,
+            "act_early_fraction": 0.5220596979426805,
+            "rescue_fraction": 0.06542989653942205,
+            "rescue_given_early": 0.12533029612756263,
+            "priced_payoff_per_probe": 0.03932691164228803,
+            "brier_loss": 0.07648990247351792
+          },
+          "full_history": {
+            "probes": 42045,
+            "act_early_count": 33874,
+            "rescue_count": 3342,
+            "act_early_fraction": 0.805660601736235,
+            "rescue_fraction": 0.07948626471637531,
+            "rescue_given_early": 0.09865973903288658,
+            "priced_payoff_per_probe": 0.039203234629563564,
+            "brier_loss": 0.07751683374723502
+          },
+          "hpc2n_full_history": {
+            "probes": 42045,
+            "act_early_count": 37955,
+            "rescue_count": 3473,
+            "act_early_fraction": 0.902723272684029,
+            "rescue_fraction": 0.0826019740753954,
+            "rescue_given_early": 0.09150309577130812,
+            "priced_payoff_per_probe": 0.03746581044119396,
+            "brier_loss": 0.0794992653725127
+          }
+        },
+        "contrasts": {
+          "rate_minus_sdsc_full_history": {
+            "left": "rate",
+            "right": "full_history",
+            "difference_per_probe": 0.00012367701272446188,
+            "paired_week_bootstrap_95": [
+              -0.0011855151602241701,
+              0.0014845521541950112
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 9,
+            "weeks_favoring_right": 12,
+            "discordance": {
+              "right_only_actions": 12679,
+              "right_only_rescues": 616,
+              "left_only_actions": 755,
+              "left_only_rescues": 25
+            }
+          },
+          "rate_minus_hpc2n_full_history": {
+            "left": "rate",
+            "right": "hpc2n_full_history",
+            "difference_per_probe": 0.0018611012010940659,
+            "paired_week_bootstrap_95": [
+              0.0004298941798941799,
+              0.003287110216985199
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 14,
+            "weeks_favoring_right": 7,
+            "discordance": {
+              "right_only_actions": 16082,
+              "right_only_rescues": 726,
+              "left_only_actions": 77,
+              "left_only_rescues": 4
+            }
+          },
+          "sdsc_full_history_minus_selected": {
+            "left": "full_history",
+            "right": "rate",
+            "difference_per_probe": -0.00012367701272446188,
+            "paired_week_bootstrap_95": [
+              -0.0014845521541950112,
+              0.0011855151602241701
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 12,
+            "weeks_favoring_right": 9,
+            "discordance": {
+              "left_only_actions": 12679,
+              "left_only_rescues": 616,
+              "right_only_actions": 755,
+              "right_only_rescues": 25
+            }
+          }
+        }
+      },
+      "10": {
+        "selected_baseline": "rate",
+        "validation": {
+          "wait": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": null
+          },
+          "early": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 4875,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.11594719942918302,
+            "rescue_given_early": 0.11594719942918302,
+            "priced_payoff_per_probe": 0.015947199429183018,
+            "brier_loss": null
+          },
+          "global": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 4875,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.11594719942918302,
+            "rescue_given_early": 0.11594719942918302,
+            "priced_payoff_per_probe": 0.015947199429183018,
+            "brier_loss": 0.1040582101833132
+          },
+          "calendar": {
+            "probes": 42045,
+            "act_early_count": 35313,
+            "rescue_count": 4473,
+            "act_early_fraction": 0.8398858366036389,
+            "rescue_fraction": 0.10638601498394577,
+            "rescue_given_early": 0.12666723303032879,
+            "priced_payoff_per_probe": 0.022397431323581875,
+            "brier_loss": 0.10223243799155378
+          },
+          "load": {
+            "probes": 42045,
+            "act_early_count": 34721,
+            "rescue_count": 4436,
+            "act_early_fraction": 0.8258056843857772,
+            "rescue_fraction": 0.10550600547032941,
+            "rescue_given_early": 0.12776129719766136,
+            "priced_payoff_per_probe": 0.022925437031751695,
+            "brier_loss": 0.1011385896605263
+          },
+          "recency": {
+            "probes": 42045,
+            "act_early_count": 23819,
+            "rescue_count": 3960,
+            "act_early_fraction": 0.5665120704007611,
+            "rescue_fraction": 0.09418480199785943,
+            "rescue_given_early": 0.16625383097527185,
+            "priced_payoff_per_probe": 0.03753359495778333,
+            "brier_loss": 0.09578162089502452
+          },
+          "rate": {
+            "probes": 42045,
+            "act_early_count": 17307,
+            "rescue_count": 3415,
+            "act_early_fraction": 0.41163039600428114,
+            "rescue_fraction": 0.08122249970269949,
+            "rescue_given_early": 0.19731900387126597,
+            "priced_payoff_per_probe": 0.04005946010227138,
+            "brier_loss": 0.09564408383519951
+          },
+          "full_history": {
+            "probes": 42045,
+            "act_early_count": 20269,
+            "rescue_count": 3723,
+            "act_early_fraction": 0.4820787251754073,
+            "rescue_fraction": 0.088547984302533,
+            "rescue_given_early": 0.18367951058266319,
+            "priced_payoff_per_probe": 0.04034011178499227,
+            "brier_loss": 0.09542584544669791
+          },
+          "hpc2n_full_history": {
+            "probes": 42045,
+            "act_early_count": 25120,
+            "rescue_count": 4045,
+            "act_early_fraction": 0.5974551076227851,
+            "rescue_fraction": 0.09620644547508622,
+            "rescue_given_early": 0.16102707006369427,
+            "priced_payoff_per_probe": 0.03646093471280771,
+            "brier_loss": 0.09744208366149917
+          }
+        },
+        "holdout": {
+          "wait": {
+            "probes": 42045,
+            "act_early_count": 0,
+            "rescue_count": 0,
+            "act_early_fraction": 0.0,
+            "rescue_fraction": 0.0,
+            "rescue_given_early": null,
+            "priced_payoff_per_probe": 0.0,
+            "brier_loss": null
+          },
+          "early": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 3657,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.08697823760256868,
+            "rescue_given_early": 0.08697823760256868,
+            "priced_payoff_per_probe": -0.013021762397431323,
+            "brier_loss": null
+          },
+          "global": {
+            "probes": 42045,
+            "act_early_count": 42045,
+            "rescue_count": 3657,
+            "act_early_fraction": 1.0,
+            "rescue_fraction": 0.08697823760256868,
+            "rescue_given_early": 0.08697823760256868,
+            "priced_payoff_per_probe": -0.013021762397431323,
+            "brier_loss": 0.08409150926121838
+          },
+          "calendar": {
+            "probes": 42045,
+            "act_early_count": 35349,
+            "rescue_count": 3333,
+            "act_early_fraction": 0.8407420620763467,
+            "rescue_fraction": 0.07927220834819836,
+            "rescue_given_early": 0.09428838156666383,
+            "priced_payoff_per_probe": -0.004801997859436318,
+            "brier_loss": 0.08363469107057729
+          },
+          "load": {
+            "probes": 42045,
+            "act_early_count": 34542,
+            "rescue_count": 3289,
+            "act_early_fraction": 0.8215483410631467,
+            "rescue_fraction": 0.07822571054822214,
+            "rescue_given_early": 0.09521741647848996,
+            "priced_payoff_per_probe": -0.00392912355809252,
+            "brier_loss": 0.08236864354511404
+          },
+          "recency": {
+            "probes": 42045,
+            "act_early_count": 22236,
+            "rescue_count": 2786,
+            "act_early_fraction": 0.5288619336425259,
+            "rescue_fraction": 0.06626233797122132,
+            "rescue_given_early": 0.12529231876236732,
+            "priced_payoff_per_probe": 0.013376144606968725,
+            "brier_loss": 0.0781532325846694
+          },
+          "rate": {
+            "probes": 42045,
+            "act_early_count": 14092,
+            "rescue_count": 2110,
+            "act_early_fraction": 0.3351647044832917,
+            "rescue_fraction": 0.05018432631704126,
+            "rescue_given_early": 0.14973034345728073,
+            "priced_payoff_per_probe": 0.016667855868712094,
+            "brier_loss": 0.07648990247351792
+          },
+          "full_history": {
+            "probes": 42045,
+            "act_early_count": 18487,
+            "rescue_count": 2544,
+            "act_early_fraction": 0.4396955642763706,
+            "rescue_fraction": 0.06050660007135212,
+            "rescue_given_early": 0.13761021258181425,
+            "priced_payoff_per_probe": 0.01653704364371507,
+            "brier_loss": 0.07751683374723502
+          },
+          "hpc2n_full_history": {
+            "probes": 42045,
+            "act_early_count": 23021,
+            "rescue_count": 2746,
+            "act_early_fraction": 0.5475324057557379,
+            "rescue_fraction": 0.0653109763348793,
+            "rescue_given_early": 0.11928239433560663,
+            "priced_payoff_per_probe": 0.010557735759305506,
+            "brier_loss": 0.0794992653725127
+          }
+        },
+        "contrasts": {
+          "rate_minus_sdsc_full_history": {
+            "left": "rate",
+            "right": "full_history",
+            "difference_per_probe": 0.00013081222499702698,
+            "paired_week_bootstrap_95": [
+              -0.001412509448223734,
+              0.0016958021167796408
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 12,
+            "weeks_favoring_right": 9,
+            "discordance": {
+              "right_only_actions": 6263,
+              "right_only_rescues": 556,
+              "left_only_actions": 1868,
+              "left_only_rescues": 122
+            }
+          },
+          "rate_minus_hpc2n_full_history": {
+            "left": "rate",
+            "right": "hpc2n_full_history",
+            "difference_per_probe": 0.006110120109406588,
+            "paired_week_bootstrap_95": [
+              0.004355631141345427,
+              0.007932575536772565
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 20,
+            "weeks_favoring_right": 1,
+            "discordance": {
+              "right_only_actions": 9212,
+              "right_only_rescues": 661,
+              "left_only_actions": 283,
+              "left_only_rescues": 25
+            }
+          },
+          "sdsc_full_history_minus_selected": {
+            "left": "full_history",
+            "right": "rate",
+            "difference_per_probe": -0.00013081222499702698,
+            "paired_week_bootstrap_95": [
+              -0.0016958021167796408,
+              0.001412509448223734
+            ],
+            "holdout_weeks": 21,
+            "weeks_favoring_left": 9,
+            "weeks_favoring_right": 12,
+            "discordance": {
+              "left_only_actions": 6263,
+              "left_only_rescues": 556,
+              "right_only_actions": 1868,
+              "right_only_rescues": 122
+            }
+          }
+        }
+      }
+    }
+  }
+}

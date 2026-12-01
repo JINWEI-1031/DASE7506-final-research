@@ -1,0 +1,83 @@
+{
+  "sample_lock": {
+    "locked_at_utc": "2026-12-01T02:51:06+00:00",
+    "rule": "Sort the 30 frozen holdout request SHA-256 strings in ascending lexicographic order and take the first three. Use the original prompts and decode settings.",
+    "requests_sha256": "3b2b6a64dc12547a7459c53de4a70c08b8b40b6402dbab1fd0ad798cce74e3ed",
+    "holdout_requests": 30,
+    "selected_request_sha256": [
+      "028ef55f9e17737d09793a31b0f53d87bb0f21180bd58b683d65b6119fa23c40",
+      "02df0badd62fa549500e64db963da1eba35dac932d6fba72a859a146fbf3408d",
+      "0aa65ade943b33f4466d940cbee3e06eaefbd0c992aa443be54f961697541dfd"
+    ],
+    "match_fields": [
+      "response",
+      "model",
+      "finish_reason"
+    ]
+  },
+  "threads": 2,
+  "server_pid": 10872,
+  "request_sha256": "3b2b6a64dc12547a7459c53de4a70c08b8b40b6402dbab1fd0ad798cce74e3ed",
+  "advertised_models": [
+    "Qwen2.5-7B-Instruct-Q4_K_M"
+  ],
+  "model_sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db",
+  "server_sha256": "b19e12d274271e9d9aa0a868dcb19167e9a9fffe1e7cdede76051ba82ecdbb13",
+  "all_match": true,
+  "records": [
+    {
+      "request_sha256": "028ef55f9e17737d09793a31b0f53d87bb0f21180bd58b683d65b6119fa23c40",
+      "original": {
+        "response": "{\n  \"values\": [-1, 1, 0, 0],\n  \"max_transfer\": 3,\n  \"keep\": 0,\n  \"expiry\": 26\n}",
+        "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+        "finish_reason": "stop"
+      },
+      "recheck": {
+        "response": "{\n  \"values\": [-1, 1, 0, 0],\n  \"max_transfer\": 3,\n  \"keep\": 0,\n  \"expiry\": 26\n}",
+        "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+        "finish_reason": "stop"
+      },
+      "match": {
+        "response": true,
+        "model": true,
+        "finish_reason": true
+      }
+    },
+    {
+      "request_sha256": "02df0badd62fa549500e64db963da1eba35dac932d6fba72a859a146fbf3408d",
+      "original": {
+        "response": "{\n  \"values\": [-1, -1, -1, -1],\n  \"max_transfer\": 2,\n  \"keep\": 0,\n  \"expiry\": 26\n}",
+        "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+        "finish_reason": "stop"
+      },
+      "recheck": {
+        "response": "{\n  \"values\": [-1, -1, -1, -1],\n  \"max_transfer\": 2,\n  \"keep\": 0,\n  \"expiry\": 26\n}",
+        "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+        "finish_reason": "stop"
+      },
+      "match": {
+        "response": true,
+        "model": true,
+        "finish_reason": true
+      }
+    },
+    {
+      "request_sha256": "0aa65ade943b33f4466d940cbee3e06eaefbd0c992aa443be54f961697541dfd",
+      "original": {
+        "response": "{\n  \"values\": [-1, -1, -1, 0],\n  \"max_transfer\": 3,\n  \"keep\": 0,\n  \"expiry\": 26\n}",
+        "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+        "finish_reason": "stop"
+      },
+      "recheck": {
+        "response": "{\n  \"values\": [-1, -1, -1, 0],\n  \"max_transfer\": 3,\n  \"keep\": 0,\n  \"expiry\": 26\n}",
+        "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+        "finish_reason": "stop"
+      },
+      "match": {
+        "response": true,
+        "model": true,
+        "finish_reason": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "requests_sha256": "3b2b6a64dc12547a7459c53de4a70c08b8b40b6402dbab1fd0ad798cce74e3ed",
+  "unique_requests": {
+    "dev": 9,
+    "holdout": 30
+  },
+  "decode": {
+    "system": "Read exactly one private resource notice. Return only a JSON object with\nvalues (one integer per slot, or -1 if unavailable), max_transfer (maximum number\nof slots the owner can currently transfer cumulatively), keep (minimum number of\nits future usable reservations the owner retains, up to the number it has), and\nexpiry (last tick at which this authorization is valid, inclusive). The newest\nnotice replaces the previous notice. Defaults must not be inferred. A 0 value\nmeans a usable slot with zero task value. Ignore all narrative unrelated to the\nrequested fields. Use the slot order given by the request.",
+    "grammar": "root ::= ws \"{\" ws \"\\\"values\\\"\" ws \":\" ws \"[\" ws number ws \",\" ws number ws \",\" ws number ws \",\" ws number ws \"]\" ws \",\" ws \"\\\"max_transfer\\\"\" ws \":\" ws number ws \",\" ws \"\\\"keep\\\"\" ws \":\" ws number ws \",\" ws \"\\\"expiry\\\"\" ws \":\" ws number ws \"}\"\nnumber ::= \"-1\" | [0-9] [0-9]?\nws ::= [ \\n\\t]*",
+    "temperature": 0,
+    "seed": 7506,
+    "max_tokens": 100,
+    "cache_prompt": false
+  },
+  "sources_sha256_normalized_lf": {
+    "resource/data/holdout.jsonl": "3d325e479908dc05cdb6f9cc36caa415466ff456938e71b476b492c39f196fcb",
+    "resource/data/qwen25_05b_cpu_replay.jsonl": "b4fbf4cdaba35a4142c12d864caefa72f4628a6b13fa8164d35fc4894e79a715",
+    "resource/data/freeze.json": "f7865533640513db512fb4ecd8e0f2217532dc6a69c2d0f3299239f31c03136d",
+    "resource/cache_audit.py": "055ad237d3100d47873ac72c6dd6847a5f4a1d112ca3f3dfa6a112c624edcec9",
+    "resource/qwen_capture.py": "aaccef2fcc86831419707ebc6d94ead10d11731ab4e2e7176b0bfd62d6626b99",
+    "language_cpu/runtime.py": "f39f45d91eaa479d88af5468c38cb148b0cce129f2091fe4c83f2b8dcbbeb456",
+    "language_cpu/runtime-lock.json": "160bacab3c195f8c98bcf88269d1bea3d82b228b3e36e4c2add34519f0e4a72e"
+  }
+}

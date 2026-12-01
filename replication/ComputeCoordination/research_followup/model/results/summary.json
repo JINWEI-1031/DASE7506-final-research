@@ -1,0 +1,524 @@
+{
+  "all": {
+    "templates": 24,
+    "models": {
+      "deepseek": {
+        "raw_loss": {
+          "mean": 0.3098680555555555,
+          "ci95": [
+            0.24614505208333337,
+            0.37210481770833337
+          ]
+        },
+        "order_loss": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "excess_loss": {
+          "mean": 0.3098680555555555,
+          "ci95": [
+            0.24614505208333337,
+            0.37210481770833337
+          ]
+        },
+        "shortfall_loss": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "wrong_order": 0,
+        "too_many": 17,
+        "too_few": 0,
+        "right_count": 7,
+        "exact_raw": 7,
+        "exact_sorted": 7
+      },
+      "qwen": {
+        "raw_loss": {
+          "mean": 0.43649652777777775,
+          "ci95": [
+            0.33850707465277785,
+            0.5296111111111109
+          ]
+        },
+        "order_loss": {
+          "mean": 0.024826388888888884,
+          "ci95": [
+            0.0,
+            0.07447916666666665
+          ]
+        },
+        "excess_loss": {
+          "mean": 0.40986805555555555,
+          "ci95": [
+            0.3127534722222223,
+            0.499439409722222
+          ]
+        },
+        "shortfall_loss": {
+          "mean": 0.0018020833333333335,
+          "ci95": [
+            0.0,
+            0.0054062500000000005
+          ]
+        },
+        "wrong_order": 1,
+        "too_many": 16,
+        "too_few": 1,
+        "right_count": 7,
+        "exact_raw": 6,
+        "exact_sorted": 7
+      }
+    },
+    "rules": {
+      "joint_role_actual": {
+        "regret": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "correct": 72,
+        "exact_sequences": 24
+      },
+      "joint_role_middle": {
+        "regret": {
+          "mean": 0.08856249999999999,
+          "ci95": [
+            0.05166666666666667,
+            0.12166163194444445
+          ]
+        },
+        "correct": 60,
+        "exact_sequences": 12
+      },
+      "joint_push_actual": {
+        "regret": {
+          "mean": 0.02376041666666667,
+          "ci95": [
+            0.0027916666666666697,
+            0.05577430555555554
+          ]
+        },
+        "correct": 68,
+        "exact_sequences": 20
+      },
+      "joint_push_middle": {
+        "regret": {
+          "mean": 0.10919097222222221,
+          "ci95": [
+            0.05785590277777779,
+            0.16685069444444445
+          ]
+        },
+        "correct": 59,
+        "exact_sequences": 12
+      },
+      "product_role_actual": {
+        "regret": {
+          "mean": 0.07211458333333334,
+          "ci95": [
+            0.04054166666666668,
+            0.10872187499999998
+          ]
+        },
+        "correct": 58,
+        "exact_sequences": 10
+      },
+      "product_role_middle": {
+        "regret": {
+          "mean": 0.23652777777777775,
+          "ci95": [
+            0.19441809895833334,
+            0.27477951388888894
+          ]
+        },
+        "correct": 54,
+        "exact_sequences": 12
+      },
+      "product_push_actual": {
+        "regret": {
+          "mean": 0.1926284722222222,
+          "ci95": [
+            0.1497786892361111,
+            0.231215060763889
+          ]
+        },
+        "correct": 53,
+        "exact_sequences": 8
+      },
+      "product_push_middle": {
+        "regret": {
+          "mean": 0.23652777777777775,
+          "ci95": [
+            0.19441809895833334,
+            0.27477951388888894
+          ]
+        },
+        "correct": 54,
+        "exact_sequences": 12
+      }
+    },
+    "dependence_by_cost_interaction": {
+      "mean": 0.0967534722222222,
+      "ci95": [
+        0.040524305555555556,
+        0.15558680555555557
+      ]
+    }
+  },
+  "crossover": {
+    "templates": 12,
+    "models": {
+      "deepseek": {
+        "raw_loss": {
+          "mean": 0.42463888888888884,
+          "ci95": [
+            0.3299791666666667,
+            0.5147025173611113
+          ]
+        },
+        "order_loss": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "excess_loss": {
+          "mean": 0.42463888888888884,
+          "ci95": [
+            0.3299791666666667,
+            0.5147025173611113
+          ]
+        },
+        "shortfall_loss": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "wrong_order": 0,
+        "too_many": 11,
+        "too_few": 0,
+        "right_count": 1,
+        "exact_raw": 1,
+        "exact_sorted": 1
+      },
+      "qwen": {
+        "raw_loss": {
+          "mean": 0.4174548611111111,
+          "ci95": [
+            0.2732557291666666,
+            0.5565590277777778
+          ]
+        },
+        "order_loss": {
+          "mean": 0.04965277777777777,
+          "ci95": [
+            0.0,
+            0.1489583333333333
+          ]
+        },
+        "excess_loss": {
+          "mean": 0.3641979166666666,
+          "ci95": [
+            0.22203472222222223,
+            0.49022769097222224
+          ]
+        },
+        "shortfall_loss": {
+          "mean": 0.003604166666666667,
+          "ci95": [
+            0.0,
+            0.010812500000000001
+          ]
+        },
+        "wrong_order": 1,
+        "too_many": 10,
+        "too_few": 1,
+        "right_count": 1,
+        "exact_raw": 0,
+        "exact_sorted": 1
+      }
+    },
+    "rules": {
+      "joint_role_actual": {
+        "regret": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "correct": 36,
+        "exact_sequences": 12
+      },
+      "joint_role_middle": {
+        "regret": {
+          "mean": 0.17712499999999998,
+          "ci95": [
+            0.1008043402777778,
+            0.24265590277777782
+          ]
+        },
+        "correct": 24,
+        "exact_sequences": 0
+      },
+      "joint_push_actual": {
+        "regret": {
+          "mean": 0.043895833333333335,
+          "ci95": [
+            0.0027916666666666697,
+            0.10566666666666664
+          ]
+        },
+        "correct": 33,
+        "exact_sequences": 9
+      },
+      "joint_push_middle": {
+        "regret": {
+          "mean": 0.21838194444444442,
+          "ci95": [
+            0.11092361111111114,
+            0.33476388888888886
+          ]
+        },
+        "correct": 23,
+        "exact_sequences": 0
+      },
+      "product_role_actual": {
+        "regret": {
+          "mean": 0.11820833333333335,
+          "ci95": [
+            0.0565138888888889,
+            0.18865277777777775
+          ]
+        },
+        "correct": 28,
+        "exact_sequences": 4
+      },
+      "product_role_middle": {
+        "regret": {
+          "mean": 0.4730555555555555,
+          "ci95": [
+            0.38733680555555555,
+            0.5496736111111112
+          ]
+        },
+        "correct": 18,
+        "exact_sequences": 0
+      },
+      "product_push_actual": {
+        "regret": {
+          "mean": 0.3592361111111111,
+          "ci95": [
+            0.2720208333333333,
+            0.43833133680555564
+          ]
+        },
+        "correct": 23,
+        "exact_sequences": 2
+      },
+      "product_push_middle": {
+        "regret": {
+          "mean": 0.4730555555555555,
+          "ci95": [
+            0.38733680555555555,
+            0.5496736111111112
+          ]
+        },
+        "correct": 18,
+        "exact_sequences": 0
+      }
+    },
+    "dependence_by_cost_interaction": {
+      "mean": 0.19713194444444443,
+      "ci95": [
+        0.08625694444444444,
+        0.3184236111111111
+      ]
+    }
+  },
+  "constant_optimum": {
+    "templates": 12,
+    "models": {
+      "deepseek": {
+        "raw_loss": {
+          "mean": 0.19509722222222223,
+          "ci95": [
+            0.12139583333333336,
+            0.2938854166666667
+          ]
+        },
+        "order_loss": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "excess_loss": {
+          "mean": 0.19509722222222223,
+          "ci95": [
+            0.12139583333333336,
+            0.2938854166666667
+          ]
+        },
+        "shortfall_loss": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "wrong_order": 0,
+        "too_many": 6,
+        "too_few": 0,
+        "right_count": 6,
+        "exact_raw": 6,
+        "exact_sorted": 6
+      },
+      "qwen": {
+        "raw_loss": {
+          "mean": 0.45553819444444443,
+          "ci95": [
+            0.2994791666666667,
+            0.5433541666666667
+          ]
+        },
+        "order_loss": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "excess_loss": {
+          "mean": 0.45553819444444443,
+          "ci95": [
+            0.2994791666666667,
+            0.5433541666666667
+          ]
+        },
+        "shortfall_loss": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "wrong_order": 0,
+        "too_many": 6,
+        "too_few": 0,
+        "right_count": 6,
+        "exact_raw": 6,
+        "exact_sorted": 6
+      }
+    },
+    "rules": {
+      "joint_role_actual": {
+        "regret": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "correct": 36,
+        "exact_sequences": 12
+      },
+      "joint_role_middle": {
+        "regret": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "correct": 36,
+        "exact_sequences": 12
+      },
+      "joint_push_actual": {
+        "regret": {
+          "mean": 0.003625000000000001,
+          "ci95": [
+            0.0,
+            0.010875000000000003
+          ]
+        },
+        "correct": 35,
+        "exact_sequences": 11
+      },
+      "joint_push_middle": {
+        "regret": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "correct": 36,
+        "exact_sequences": 12
+      },
+      "product_role_actual": {
+        "regret": {
+          "mean": 0.026020833333333333,
+          "ci95": [
+            0.019645833333333335,
+            0.02920833333333334
+          ]
+        },
+        "correct": 30,
+        "exact_sequences": 6
+      },
+      "product_role_middle": {
+        "regret": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "correct": 36,
+        "exact_sequences": 12
+      },
+      "product_push_actual": {
+        "regret": {
+          "mean": 0.026020833333333333,
+          "ci95": [
+            0.019645833333333335,
+            0.02920833333333334
+          ]
+        },
+        "correct": 30,
+        "exact_sequences": 6
+      },
+      "product_push_middle": {
+        "regret": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "correct": 36,
+        "exact_sequences": 12
+      }
+    },
+    "dependence_by_cost_interaction": {
+      "mean": -0.003625000000000001,
+      "ci95": [
+        -0.010875000000000003,
+        0.0
+      ]
+    }
+  }
+}

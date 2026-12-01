@@ -1,0 +1,47 @@
+{
+  "build_info": "b12864-2924a0e26",
+  "frozen_at_utc": "2026-12-01T11:49:59.506853+00:00",
+  "frozen_file_sha256": {
+    "../blinded_models/cases.jsonl": "d6076113a53ae10fa9575e27d15cb23c35ba483b6f8087c2ca07c9ede66cc46e",
+    "../blinded_models/lock.json": "e938b4dea2b0961316a3178955c141deaf8b354774d958f0c71e188ae2a4e3d4",
+    "../blinded_models/requests.jsonl": "73d7b2a4cf86b96552a8f0a48455c6838fdc2292cbd15ab68a5815c8be9a09c1",
+    "../local_qwen_paper/capture_main_json_object.json": "0cd4ec7be052a459998db110aa01c7c442a9cdf803d0a501b6fe302a287a2d55",
+    "../local_qwen_paper/raw_main_json_object.jsonl": "88989ce1156fbbb4a29ad5b3ee0a7ed837b25da3597ddaf23ae6d47652253579",
+    "../local_qwen_paper/run.py": "06acc0dd7d3f2f63fdff4dce3ab11ae9299e3c700004bb949cda29b8b43e700d",
+    "../local_qwen_paper/score.py": "7f544115f7f819188389032e91212b3ebbe94835d1cfe43397a5359b1d9eba1c",
+    "protocol.md": "9ae0a10e98f2ccbffe2885bf5a9b03512182581547278e32d717cf87c0f08194",
+    "study.py": "d650865c30839cc1f8d3e6ba97ec22de343688acd942976ac2054885dc44fb21"
+  },
+  "llama_cpp_version": "version: 1.1.0-dev (build 12864, commit 2924a0e26)\nbuilt with Clang 22.1.8 for Windows x86_64",
+  "max_tokens": 96,
+  "ordered_requests_sha256": "cb8cba2b56b1cc3e3ec3bf26ceeb256df2a7a6a77e6741b8a77e74bafbd4c164",
+  "replacement": {
+    "archived": "Return exactly one JSON object containing the key action, with one legal action as its value.",
+    "explicit": "Return exactly one JSON object with exactly one key named action. Its value must be one legal action. Do not include any other fields."
+  },
+  "request_count": 48,
+  "runtime_arguments": [
+    "--alias",
+    "local-qwen2.5-1.5b-instruct-q4_k_m",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "<loopback-port>",
+    "--n-gpu-layers",
+    "0",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--parallel",
+    "1",
+    "--ctx-size",
+    "2048",
+    "--no-context-shift",
+    "--no-warmup"
+  ],
+  "seed": 7506,
+  "server_executable_sha256": "b19e12d274271e9d9aa0a868dcb19167e9a9fffe1e7cdede76051ba82ecdbb13",
+  "temperature": 0,
+  "weights_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+}

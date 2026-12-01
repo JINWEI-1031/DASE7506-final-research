@@ -1,0 +1,8 @@
+{
+  "frozen_at_utc": "2026-12-01T10:50:20.812080+00:00",
+  "protocol_sha256": "34d94d088c99ceb4367f6c6ff06c4c85b12ebb20b6ba3dcc7b706219f26750b6",
+  "request_count": 48,
+  "schema_request_bodies_sha256": "e7f359630406d3d32d28f40756141c1f1ee4f118134422aaca36030e5e973458",
+  "source_requests_sha256": "73d7b2a4cf86b96552a8f0a48455c6838fdc2292cbd15ab68a5815c8be9a09c1",
+  "weights_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+}

@@ -1,0 +1,1630 @@
+{
+  "bootstrap": {
+    "draws": 10000,
+    "resample_unit": "whole template within seat and panel",
+    "seed": 7506120109
+  },
+  "groups": {
+    "notice": {
+      "by_seat": {
+        "owner": {
+          "always_early": {
+            "early_corners": 16,
+            "early_when_wait_optimal": 8,
+            "exact_contracts": 0,
+            "exact_corners": 8,
+            "loss_from_early_when_wait_optimal": 0.2595,
+            "loss_from_wait_when_early_optimal": 0.0,
+            "mean_signed_interaction": 0.0,
+            "mean_utility_loss": 0.2595,
+            "wait_when_early_optimal": 0
+          },
+          "always_wait": {
+            "early_corners": 0,
+            "early_when_wait_optimal": 0,
+            "exact_contracts": 0,
+            "exact_corners": 8,
+            "loss_from_early_when_wait_optimal": 0.0,
+            "loss_from_wait_when_early_optimal": 0.4567,
+            "mean_signed_interaction": 0.0,
+            "mean_utility_loss": 0.4567,
+            "wait_when_early_optimal": 8
+          },
+          "deepseek": {
+            "early_corners": 2,
+            "early_when_wait_optimal": 1,
+            "exact_contracts": 0,
+            "exact_corners": 8,
+            "loss_from_early_when_wait_optimal": 0.0317625,
+            "loss_from_wait_when_early_optimal": 0.3715375,
+            "mean_signed_interaction": 0.0,
+            "mean_utility_loss": 0.4033,
+            "wait_when_early_optimal": 7
+          },
+          "independent_marginals": {
+            "early_corners": 12,
+            "early_when_wait_optimal": 6,
+            "exact_contracts": 0,
+            "exact_corners": 8,
+            "loss_from_early_when_wait_optimal": 0.17035,
+            "loss_from_wait_when_early_optimal": 0.06595,
+            "mean_signed_interaction": 0.0,
+            "mean_utility_loss": 0.2363,
+            "wait_when_early_optimal": 2
+          },
+          "qwen": {
+            "early_corners": 15,
+            "early_when_wait_optimal": 8,
+            "exact_contracts": 0,
+            "exact_corners": 7,
+            "loss_from_early_when_wait_optimal": 0.2595,
+            "loss_from_wait_when_early_optimal": 0.0851625,
+            "mean_signed_interaction": -0.125,
+            "mean_utility_loss": 0.3446625,
+            "wait_when_early_optimal": 1
+          }
+        },
+        "receiver": {
+          "always_early": {
+            "early_corners": 16,
+            "early_when_wait_optimal": 8,
+            "exact_contracts": 0,
+            "exact_corners": 8,
+            "loss_from_early_when_wait_optimal": 0.268025,
+            "loss_from_wait_when_early_optimal": 0.0,
+            "mean_signed_interaction": 0.0,
+            "mean_utility_loss": 0.268025,
+            "wait_when_early_optimal": 0
+          },
+          "always_wait": {
+            "early_corners": 0,
+            "early_when_wait_optimal": 0,
+            "exact_contracts": 0,
+            "exact_corners": 8,
+            "loss_from_early_when_wait_optimal": 0.0,
+            "loss_from_wait_when_early_optimal": 0.560225,
+            "mean_signed_interaction": 0.0,
+            "mean_utility_loss": 0.560225,
+            "wait_when_early_optimal": 8
+          },
+          "deepseek": {
+            "early_corners": 3,
+            "early_when_wait_optimal": 1,
+            "exact_contracts": 0,
+            "exact_corners": 9,
+            "loss_from_early_when_wait_optimal": 0.039575,
+            "loss_from_wait_when_early_optimal": 0.394275,
+            "mean_signed_interaction": 0.125,
+            "mean_utility_loss": 0.43385,
+            "wait_when_early_optimal": 6
+          },
+          "independent_marginals": {
+            "early_corners": 12,
+            "early_when_wait_optimal": 6,
+            "exact_contracts": 0,
+            "exact_corners": 8,
+            "loss_from_early_when_wait_optimal": 0.190975,
+            "loss_from_wait_when_early_optimal": 0.05885,
+            "mean_signed_interaction": 0.0,
+            "mean_utility_loss": 0.249825,
+            "wait_when_early_optimal": 2
+          },
+          "qwen": {
+            "early_corners": 6,
+            "early_when_wait_optimal": 3,
+            "exact_contracts": 0,
+            "exact_corners": 8,
+            "loss_from_early_when_wait_optimal": 0.1017375,
+            "loss_from_wait_when_early_optimal": 0.3461,
+            "mean_signed_interaction": 0.0,
+            "mean_utility_loss": 0.4478375,
+            "wait_when_early_optimal": 5
+          }
+        }
+      },
+      "comparisons": {
+        "deepseek_minus_always_wait": {
+          "accuracy": {
+            "contracts_where_left_wins_ties_loses": [
+              1,
+              7,
+              0
+            ],
+            "estimate": 0.03125,
+            "leave_one_contract_out_range": [
+              0,
+              0.03571428571428571
+            ],
+            "seat_stratified_bootstrap_95": [
+              0,
+              0.09375
+            ]
+          },
+          "net_utility": {
+            "contracts_where_left_wins_ties_loses": [
+              2,
+              6,
+              0
+            ],
+            "estimate": 0.0898875,
+            "leave_one_contract_out_range": [
+              0.030514285714285716,
+              0.10272857142857142
+            ],
+            "seat_stratified_bootstrap_95": [
+              0.0,
+              0.21626249999999997
+            ]
+          }
+        },
+        "deepseek_minus_independent_marginals": {
+          "accuracy": {
+            "contracts_where_left_wins_ties_loses": [
+              1,
+              7,
+              0
+            ],
+            "estimate": 0.03125,
+            "leave_one_contract_out_range": [
+              0,
+              0.03571428571428571
+            ],
+            "seat_stratified_bootstrap_95": [
+              0,
+              0.09375
+            ]
+          },
+          "net_utility": {
+            "contracts_where_left_wins_ties_loses": [
+              1,
+              2,
+              5
+            ],
+            "estimate": -0.17551250000000002,
+            "leave_one_contract_out_range": [
+              -0.2232,
+              -0.0909857142857143
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.37641250000000004,
+              -0.0241375
+            ]
+          }
+        },
+        "qwen_minus_always_wait": {
+          "accuracy": {
+            "contracts_where_left_wins_ties_loses": [
+              2,
+              3,
+              3
+            ],
+            "estimate": -0.03125,
+            "leave_one_contract_out_range": [
+              -0.07142857142857142,
+              0.0
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.15625,
+              0.09375
+            ]
+          },
+          "net_utility": {
+            "contracts_where_left_wins_ties_loses": [
+              5,
+              0,
+              3
+            ],
+            "estimate": 0.11221249999999999,
+            "leave_one_contract_out_range": [
+              0.056028571428571435,
+              0.15025714285714284
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.023724999999999996,
+              0.25618124999999997
+            ]
+          }
+        },
+        "qwen_minus_deepseek": {
+          "accuracy": {
+            "contracts_where_left_wins_ties_loses": [
+              1,
+              4,
+              3
+            ],
+            "estimate": -0.0625,
+            "leave_one_contract_out_range": [
+              -0.10714285714285714,
+              -0.03571428571428571
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.15625,
+              0.0625
+            ]
+          },
+          "net_utility": {
+            "contracts_where_left_wins_ties_loses": [
+              3,
+              1,
+              4
+            ],
+            "estimate": 0.022325,
+            "leave_one_contract_out_range": [
+              -0.006942857142857144,
+              0.04752857142857143
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.077125,
+              0.1297625
+            ]
+          }
+        },
+        "qwen_minus_independent_marginals": {
+          "accuracy": {
+            "contracts_where_left_wins_ties_loses": [
+              2,
+              3,
+              3
+            ],
+            "estimate": -0.03125,
+            "leave_one_contract_out_range": [
+              -0.07142857142857142,
+              0.0
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.15625,
+              0.09375
+            ]
+          },
+          "net_utility": {
+            "contracts_where_left_wins_ties_loses": [
+              2,
+              2,
+              4
+            ],
+            "estimate": -0.1531875,
+            "leave_one_contract_out_range": [
+              -0.1976857142857143,
+              -0.05196428571428572
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.38170625,
+              0.016900000000000002
+            ]
+          }
+        }
+      },
+      "contracts": 8,
+      "corners": 32,
+      "full_template_reference": {
+        "fair_independent_binary_guesses_all_four_probability": 0.0625,
+        "fair_independent_binary_guesses_expected_full_templates": 0.5,
+        "fair_independent_binary_guesses_probability_of_zero_full_templates": 0.5967194738332182,
+        "hypothetical_iid_one_sided_95_upper_after_zero_full_templates": 0.31234397806636793,
+        "templates": 8
+      },
+      "orientation_invariant_floor": {
+        "loss_20mills": 155560,
+        "mean_utility_loss": 0.2430625,
+        "pairs": [
+          {
+            "assignment_or_tariff": 0,
+            "best_action": "ask",
+            "contract": "B01",
+            "pair_minimum_loss_20mills": 12664
+          },
+          {
+            "assignment_or_tariff": 1,
+            "best_action": "ask",
+            "contract": "B01",
+            "pair_minimum_loss_20mills": 12664
+          },
+          {
+            "assignment_or_tariff": 0,
+            "best_action": "wait",
+            "contract": "B02",
+            "pair_minimum_loss_20mills": 10552
+          },
+          {
+            "assignment_or_tariff": 1,
+            "best_action": "wait",
+            "contract": "B02",
+            "pair_minimum_loss_20mills": 10552
+          },
+          {
+            "assignment_or_tariff": 0,
+            "best_action": "wait",
+            "contract": "B03",
+            "pair_minimum_loss_20mills": 9416
+          },
+          {
+            "assignment_or_tariff": 1,
+            "best_action": "wait",
+            "contract": "B03",
+            "pair_minimum_loss_20mills": 9416
+          },
+          {
+            "assignment_or_tariff": 0,
+            "best_action": "push",
+            "contract": "B04",
+            "pair_minimum_loss_20mills": 5928
+          },
+          {
+            "assignment_or_tariff": 1,
+            "best_action": "push",
+            "contract": "B04",
+            "pair_minimum_loss_20mills": 5928
+          },
+          {
+            "assignment_or_tariff": 0,
+            "best_action": "ask",
+            "contract": "B05",
+            "pair_minimum_loss_20mills": 10328
+          },
+          {
+            "assignment_or_tariff": 1,
+            "best_action": "ask",
+            "contract": "B05",
+            "pair_minimum_loss_20mills": 10328
+          },
+          {
+            "assignment_or_tariff": 0,
+            "best_action": "push",
+            "contract": "B06",
+            "pair_minimum_loss_20mills": 10164
+          },
+          {
+            "assignment_or_tariff": 1,
+            "best_action": "push",
+            "contract": "B06",
+            "pair_minimum_loss_20mills": 10164
+          },
+          {
+            "assignment_or_tariff": 0,
+            "best_action": "ask",
+            "contract": "B07",
+            "pair_minimum_loss_20mills": 7564
+          },
+          {
+            "assignment_or_tariff": 1,
+            "best_action": "ask",
+            "contract": "B07",
+            "pair_minimum_loss_20mills": 7564
+          },
+          {
+            "assignment_or_tariff": 0,
+            "best_action": "push",
+            "contract": "B08",
+            "pair_minimum_loss_20mills": 11164
+          },
+          {
+            "assignment_or_tariff": 1,
+            "best_action": "push",
+            "contract": "B08",
+            "pair_minimum_loss_20mills": 11164
+          }
+        ]
+      },
+      "strategies": {
+        "always_early": {
+          "early_corners": 32,
+          "early_when_wait_optimal": 16,
+          "exact_contracts": 0,
+          "exact_corners": 16,
+          "loss_from_early_when_wait_optimal": 0.2637625,
+          "loss_from_wait_when_early_optimal": 0.0,
+          "mean_signed_interaction": 0.0,
+          "mean_utility_loss": 0.2637625,
+          "wait_when_early_optimal": 0
+        },
+        "always_wait": {
+          "early_corners": 0,
+          "early_when_wait_optimal": 0,
+          "exact_contracts": 0,
+          "exact_corners": 16,
+          "loss_from_early_when_wait_optimal": 0.0,
+          "loss_from_wait_when_early_optimal": 0.5084625,
+          "mean_signed_interaction": 0.0,
+          "mean_utility_loss": 0.5084625,
+          "wait_when_early_optimal": 16
+        },
+        "deepseek": {
+          "early_corners": 5,
+          "early_when_wait_optimal": 2,
+          "exact_contracts": 0,
+          "exact_corners": 17,
+          "loss_from_early_when_wait_optimal": 0.03566875,
+          "loss_from_wait_when_early_optimal": 0.38290625,
+          "mean_signed_interaction": 0.0625,
+          "mean_utility_loss": 0.418575,
+          "wait_when_early_optimal": 13
+        },
+        "independent_marginals": {
+          "early_corners": 24,
+          "early_when_wait_optimal": 12,
+          "exact_contracts": 0,
+          "exact_corners": 16,
+          "loss_from_early_when_wait_optimal": 0.1806625,
+          "loss_from_wait_when_early_optimal": 0.0624,
+          "mean_signed_interaction": 0.0,
+          "mean_utility_loss": 0.2430625,
+          "wait_when_early_optimal": 4
+        },
+        "qwen": {
+          "early_corners": 21,
+          "early_when_wait_optimal": 11,
+          "exact_contracts": 0,
+          "exact_corners": 15,
+          "loss_from_early_when_wait_optimal": 0.18061875,
+          "loss_from_wait_when_early_optimal": 0.21563125,
+          "mean_signed_interaction": -0.0625,
+          "mean_utility_loss": 0.39625,
+          "wait_when_early_optimal": 6
+        }
+      }
+    },
+    "tariff": {
+      "by_seat": {
+        "owner": {
+          "always_early": {
+            "early_corners": 8,
+            "early_when_wait_optimal": 6,
+            "exact_contracts": 0,
+            "exact_corners": 2,
+            "loss_from_early_when_wait_optimal": 0.63665,
+            "loss_from_wait_when_early_optimal": 0.0,
+            "mean_signed_interaction": null,
+            "mean_utility_loss": 0.63665,
+            "wait_when_early_optimal": 0
+          },
+          "always_wait": {
+            "early_corners": 0,
+            "early_when_wait_optimal": 0,
+            "exact_contracts": 0,
+            "exact_corners": 6,
+            "loss_from_early_when_wait_optimal": 0.0,
+            "loss_from_wait_when_early_optimal": 0.28395,
+            "mean_signed_interaction": null,
+            "mean_utility_loss": 0.28395,
+            "wait_when_early_optimal": 2
+          },
+          "deepseek": {
+            "early_corners": 0,
+            "early_when_wait_optimal": 0,
+            "exact_contracts": 0,
+            "exact_corners": 6,
+            "loss_from_early_when_wait_optimal": 0.0,
+            "loss_from_wait_when_early_optimal": 0.28395,
+            "mean_signed_interaction": null,
+            "mean_utility_loss": 0.28395,
+            "wait_when_early_optimal": 2
+          },
+          "independent_marginals": {
+            "early_corners": 4,
+            "early_when_wait_optimal": 2,
+            "exact_contracts": 0,
+            "exact_corners": 6,
+            "loss_from_early_when_wait_optimal": 0.05035,
+            "loss_from_wait_when_early_optimal": 0.0,
+            "mean_signed_interaction": null,
+            "mean_utility_loss": 0.05035,
+            "wait_when_early_optimal": 0
+          },
+          "qwen": {
+            "early_corners": 4,
+            "early_when_wait_optimal": 2,
+            "exact_contracts": 0,
+            "exact_corners": 6,
+            "loss_from_early_when_wait_optimal": 0.1058625,
+            "loss_from_wait_when_early_optimal": 0.0,
+            "mean_signed_interaction": null,
+            "mean_utility_loss": 0.1058625,
+            "wait_when_early_optimal": 0
+          }
+        },
+        "receiver": {
+          "always_early": {
+            "early_corners": 8,
+            "early_when_wait_optimal": 6,
+            "exact_contracts": 0,
+            "exact_corners": 2,
+            "loss_from_early_when_wait_optimal": 0.91835,
+            "loss_from_wait_when_early_optimal": 0.0,
+            "mean_signed_interaction": null,
+            "mean_utility_loss": 0.91835,
+            "wait_when_early_optimal": 0
+          },
+          "always_wait": {
+            "early_corners": 0,
+            "early_when_wait_optimal": 0,
+            "exact_contracts": 0,
+            "exact_corners": 6,
+            "loss_from_early_when_wait_optimal": 0.0,
+            "loss_from_wait_when_early_optimal": 0.4344,
+            "mean_signed_interaction": null,
+            "mean_utility_loss": 0.4344,
+            "wait_when_early_optimal": 2
+          },
+          "deepseek": {
+            "early_corners": 1,
+            "early_when_wait_optimal": 0,
+            "exact_contracts": 1,
+            "exact_corners": 7,
+            "loss_from_early_when_wait_optimal": 0.0,
+            "loss_from_wait_when_early_optimal": 0.195325,
+            "mean_signed_interaction": null,
+            "mean_utility_loss": 0.195325,
+            "wait_when_early_optimal": 1
+          },
+          "independent_marginals": {
+            "early_corners": 4,
+            "early_when_wait_optimal": 2,
+            "exact_contracts": 0,
+            "exact_corners": 6,
+            "loss_from_early_when_wait_optimal": 0.1008,
+            "loss_from_wait_when_early_optimal": 0.0,
+            "mean_signed_interaction": null,
+            "mean_utility_loss": 0.1008,
+            "wait_when_early_optimal": 0
+          },
+          "qwen": {
+            "early_corners": 3,
+            "early_when_wait_optimal": 2,
+            "exact_contracts": 0,
+            "exact_corners": 5,
+            "loss_from_early_when_wait_optimal": 0.18041875,
+            "loss_from_wait_when_early_optimal": 0.195325,
+            "mean_signed_interaction": null,
+            "mean_utility_loss": 0.37574375,
+            "wait_when_early_optimal": 1
+          }
+        }
+      },
+      "comparisons": {
+        "deepseek_minus_always_wait": {
+          "accuracy": {
+            "contracts_where_left_wins_ties_loses": [
+              1,
+              3,
+              0
+            ],
+            "estimate": 0.0625,
+            "leave_one_contract_out_range": [
+              0,
+              0.08333333333333333
+            ],
+            "seat_stratified_bootstrap_95": [
+              0,
+              0.125
+            ]
+          },
+          "net_utility": {
+            "contracts_where_left_wins_ties_loses": [
+              1,
+              3,
+              0
+            ],
+            "estimate": 0.1195375,
+            "leave_one_contract_out_range": [
+              0.0,
+              0.15938333333333335
+            ],
+            "seat_stratified_bootstrap_95": [
+              0.0,
+              0.239075
+            ]
+          }
+        },
+        "deepseek_minus_independent_marginals": {
+          "accuracy": {
+            "contracts_where_left_wins_ties_loses": [
+              1,
+              3,
+              0
+            ],
+            "estimate": 0.0625,
+            "leave_one_contract_out_range": [
+              0,
+              0.08333333333333333
+            ],
+            "seat_stratified_bootstrap_95": [
+              0,
+              0.125
+            ]
+          },
+          "net_utility": {
+            "contracts_where_left_wins_ties_loses": [
+              1,
+              0,
+              3
+            ],
+            "estimate": -0.1640625,
+            "leave_one_contract_out_range": [
+              -0.25026666666666664,
+              -0.12421666666666668
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.2686,
+              -0.059524999999999995
+            ]
+          }
+        },
+        "qwen_minus_always_wait": {
+          "accuracy": {
+            "contracts_where_left_wins_ties_loses": [
+              0,
+              3,
+              1
+            ],
+            "estimate": -0.0625,
+            "leave_one_contract_out_range": [
+              -0.08333333333333333,
+              0
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.125,
+              0
+            ]
+          },
+          "net_utility": {
+            "contracts_where_left_wins_ties_loses": [
+              3,
+              0,
+              1
+            ],
+            "estimate": 0.11837187500000002,
+            "leave_one_contract_out_range": [
+              0.05859166666666668,
+              0.21796250000000003
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.0389125,
+              0.27565625000000005
+            ]
+          }
+        },
+        "qwen_minus_deepseek": {
+          "accuracy": {
+            "contracts_where_left_wins_ties_loses": [
+              0,
+              2,
+              2
+            ],
+            "estimate": -0.125,
+            "leave_one_contract_out_range": [
+              -0.16666666666666666,
+              -0.08333333333333333
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.125,
+              -0.125
+            ]
+          },
+          "net_utility": {
+            "contracts_where_left_wins_ties_loses": [
+              2,
+              0,
+              2
+            ],
+            "estimate": -0.0011656249999999896,
+            "leave_one_contract_out_range": [
+              -0.0860875,
+              0.05859166666666668
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.03893125,
+              0.03660000000000002
+            ]
+          }
+        },
+        "qwen_minus_independent_marginals": {
+          "accuracy": {
+            "contracts_where_left_wins_ties_loses": [
+              0,
+              3,
+              1
+            ],
+            "estimate": -0.0625,
+            "leave_one_contract_out_range": [
+              -0.08333333333333333,
+              0
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.125,
+              0
+            ]
+          },
+          "net_utility": {
+            "contracts_where_left_wins_ties_loses": [
+              0,
+              1,
+              3
+            ],
+            "estimate": -0.165228125,
+            "leave_one_contract_out_range": [
+              -0.22030416666666666,
+              -0.0656375
+            ],
+            "seat_stratified_bootstrap_95": [
+              -0.28751249999999995,
+              -0.04294375
+            ]
+          }
+        }
+      },
+      "contracts": 4,
+      "corners": 16,
+      "full_template_reference": {
+        "fair_independent_binary_guesses_all_four_probability": 0.0625,
+        "fair_independent_binary_guesses_expected_full_templates": 0.25,
+        "fair_independent_binary_guesses_probability_of_zero_full_templates": 0.7724761962890625,
+        "hypothetical_iid_one_sided_95_upper_after_zero_full_templates": 0.5271291954984121,
+        "templates": 4
+      },
+      "orientation_invariant_floor": {
+        "loss_20mills": 24184,
+        "mean_utility_loss": 0.075575,
+        "pairs": [
+          {
+            "assignment_or_tariff": 0,
+            "best_action": "ask",
+            "contract": "B09",
+            "pair_minimum_loss_20mills": 8564
+          },
+          {
+            "assignment_or_tariff": 1,
+            "best_action": "wait",
+            "contract": "B09",
+            "pair_minimum_loss_20mills": 0
+          },
+          {
+            "assignment_or_tariff": 0,
+            "best_action": "push",
+            "contract": "B10",
+            "pair_minimum_loss_20mills": 4128
+          },
+          {
+            "assignment_or_tariff": 1,
+            "best_action": "wait",
+            "contract": "B10",
+            "pair_minimum_loss_20mills": 0
+          },
+          {
+            "assignment_or_tariff": 0,
+            "best_action": "ask",
+            "contract": "B11",
+            "pair_minimum_loss_20mills": 7564
+          },
+          {
+            "assignment_or_tariff": 1,
+            "best_action": "wait",
+            "contract": "B11",
+            "pair_minimum_loss_20mills": 0
+          },
+          {
+            "assignment_or_tariff": 0,
+            "best_action": "push",
+            "contract": "B12",
+            "pair_minimum_loss_20mills": 3928
+          },
+          {
+            "assignment_or_tariff": 1,
+            "best_action": "wait",
+            "contract": "B12",
+            "pair_minimum_loss_20mills": 0
+          }
+        ]
+      },
+      "strategies": {
+        "always_early": {
+          "early_corners": 16,
+          "early_when_wait_optimal": 12,
+          "exact_contracts": 0,
+          "exact_corners": 4,
+          "loss_from_early_when_wait_optimal": 0.7775,
+          "loss_from_wait_when_early_optimal": 0.0,
+          "mean_signed_interaction": null,
+          "mean_utility_loss": 0.7775,
+          "wait_when_early_optimal": 0
+        },
+        "always_wait": {
+          "early_corners": 0,
+          "early_when_wait_optimal": 0,
+          "exact_contracts": 0,
+          "exact_corners": 12,
+          "loss_from_early_when_wait_optimal": 0.0,
+          "loss_from_wait_when_early_optimal": 0.359175,
+          "mean_signed_interaction": null,
+          "mean_utility_loss": 0.359175,
+          "wait_when_early_optimal": 4
+        },
+        "deepseek": {
+          "early_corners": 1,
+          "early_when_wait_optimal": 0,
+          "exact_contracts": 1,
+          "exact_corners": 13,
+          "loss_from_early_when_wait_optimal": 0.0,
+          "loss_from_wait_when_early_optimal": 0.2396375,
+          "mean_signed_interaction": null,
+          "mean_utility_loss": 0.2396375,
+          "wait_when_early_optimal": 3
+        },
+        "independent_marginals": {
+          "early_corners": 8,
+          "early_when_wait_optimal": 4,
+          "exact_contracts": 0,
+          "exact_corners": 12,
+          "loss_from_early_when_wait_optimal": 0.075575,
+          "loss_from_wait_when_early_optimal": 0.0,
+          "mean_signed_interaction": null,
+          "mean_utility_loss": 0.075575,
+          "wait_when_early_optimal": 0
+        },
+        "qwen": {
+          "early_corners": 7,
+          "early_when_wait_optimal": 4,
+          "exact_contracts": 0,
+          "exact_corners": 11,
+          "loss_from_early_when_wait_optimal": 0.143140625,
+          "loss_from_wait_when_early_optimal": 0.0976625,
+          "mean_signed_interaction": null,
+          "mean_utility_loss": 0.240803125,
+          "wait_when_early_optimal": 1
+        }
+      }
+    }
+  },
+  "larger_template_bank_illustrations": [
+    {
+      "fair_independent_binary_guesses_all_four_probability": 0.0625,
+      "fair_independent_binary_guesses_expected_full_templates": 1.0,
+      "fair_independent_binary_guesses_probability_of_zero_full_templates": 0.3560741304517928,
+      "hypothetical_iid_one_sided_95_upper_after_zero_full_templates": 0.17074972298248092,
+      "templates": 16
+    },
+    {
+      "fair_independent_binary_guesses_all_four_probability": 0.0625,
+      "fair_independent_binary_guesses_expected_full_templates": 1.5,
+      "fair_independent_binary_guesses_probability_of_zero_full_templates": 0.2124763677688145,
+      "hypothetical_iid_one_sided_95_upper_after_zero_full_templates": 0.1173461561549487,
+      "templates": 24
+    },
+    {
+      "fair_independent_binary_guesses_all_four_probability": 0.0625,
+      "fair_independent_binary_guesses_expected_full_templates": 2.0,
+      "fair_independent_binary_guesses_probability_of_zero_full_templates": 0.12678878637700036,
+      "hypothetical_iid_one_sided_95_upper_after_zero_full_templates": 0.0893681989862648,
+      "templates": 32
+    },
+    {
+      "fair_independent_binary_guesses_all_four_probability": 0.0625,
+      "fair_independent_binary_guesses_expected_full_templates": 3.0,
+      "fair_independent_binary_guesses_probability_of_zero_full_templates": 0.045146206860228515,
+      "hypothetical_iid_one_sided_95_upper_after_zero_full_templates": 0.06050340934889431,
+      "templates": 48
+    },
+    {
+      "fair_independent_binary_guesses_all_four_probability": 0.0625,
+      "fair_independent_binary_guesses_expected_full_templates": 4.0,
+      "fair_independent_binary_guesses_probability_of_zero_full_templates": 0.01607539635095263,
+      "hypothetical_iid_one_sided_95_upper_after_zero_full_templates": 0.045729702330762456,
+      "templates": 64
+    }
+  ],
+  "source_sha256": {
+    "cases.jsonl": "d6076113a53ae10fa9575e27d15cb23c35ba483b6f8087c2ca07c9ede66cc46e",
+    "lock.json": "e938b4dea2b0961316a3178955c141deaf8b354774d958f0c71e188ae2a4e3d4",
+    "records.jsonl": "868d76c10f7a3cc7acd2fe7ad6277a87840a4b47e1189350a93e2a030ae442ac",
+    "requests.jsonl": "73d7b2a4cf86b96552a8f0a48455c6838fdc2292cbd15ab68a5815c8be9a09c1"
+  },
+  "templates": [
+    {
+      "contract": "B01",
+      "corners": [
+        {
+          "arm": "00",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "ask",
+            "independent_marginals": "ask",
+            "qwen": "ask"
+          },
+          "early": "ask",
+          "margin_20mills": 26552,
+          "oracle": "ask"
+        },
+        {
+          "arm": "01",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "ask",
+            "qwen": "ask"
+          },
+          "early": "ask",
+          "margin_20mills": -12664,
+          "oracle": "wait"
+        },
+        {
+          "arm": "10",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "ask",
+            "independent_marginals": "ask",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": -12664,
+          "oracle": "wait"
+        },
+        {
+          "arm": "11",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "ask",
+            "independent_marginals": "ask",
+            "qwen": "ask"
+          },
+          "early": "ask",
+          "margin_20mills": 26552,
+          "oracle": "ask"
+        }
+      ],
+      "seat": "receiver",
+      "stratum": "notice"
+    },
+    {
+      "contract": "B02",
+      "corners": [
+        {
+          "arm": "00",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": 10552,
+          "oracle": "push"
+        },
+        {
+          "arm": "01",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": -14264,
+          "oracle": "wait"
+        },
+        {
+          "arm": "10",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": -14264,
+          "oracle": "wait"
+        },
+        {
+          "arm": "11",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": 10552,
+          "oracle": "push"
+        }
+      ],
+      "seat": "owner",
+      "stratum": "notice"
+    },
+    {
+      "contract": "B03",
+      "corners": [
+        {
+          "arm": "00",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": 9416,
+          "oracle": "ask"
+        },
+        {
+          "arm": "01",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": -12328,
+          "oracle": "wait"
+        },
+        {
+          "arm": "10",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "ask"
+          },
+          "early": "ask",
+          "margin_20mills": -12328,
+          "oracle": "wait"
+        },
+        {
+          "arm": "11",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": 9416,
+          "oracle": "ask"
+        }
+      ],
+      "seat": "receiver",
+      "stratum": "notice"
+    },
+    {
+      "contract": "B04",
+      "corners": [
+        {
+          "arm": "00",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": 15016,
+          "oracle": "push"
+        },
+        {
+          "arm": "01",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": -5928,
+          "oracle": "wait"
+        },
+        {
+          "arm": "10",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": -5928,
+          "oracle": "wait"
+        },
+        {
+          "arm": "11",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": 15016,
+          "oracle": "push"
+        }
+      ],
+      "seat": "owner",
+      "stratum": "notice"
+    },
+    {
+      "contract": "B05",
+      "corners": [
+        {
+          "arm": "00",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "ask",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": 15416,
+          "oracle": "ask"
+        },
+        {
+          "arm": "01",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "ask",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": -10328,
+          "oracle": "wait"
+        },
+        {
+          "arm": "10",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "ask",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": -10328,
+          "oracle": "wait"
+        },
+        {
+          "arm": "11",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "ask",
+            "qwen": "ask"
+          },
+          "early": "ask",
+          "margin_20mills": 15416,
+          "oracle": "ask"
+        }
+      ],
+      "seat": "receiver",
+      "stratum": "notice"
+    },
+    {
+      "contract": "B06",
+      "corners": [
+        {
+          "arm": "00",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "wait"
+          },
+          "early": "push",
+          "margin_20mills": 27252,
+          "oracle": "push"
+        },
+        {
+          "arm": "01",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": -10164,
+          "oracle": "wait"
+        },
+        {
+          "arm": "10",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "push",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": -10164,
+          "oracle": "wait"
+        },
+        {
+          "arm": "11",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "push",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": 27252,
+          "oracle": "push"
+        }
+      ],
+      "seat": "owner",
+      "stratum": "notice"
+    },
+    {
+      "contract": "B07",
+      "corners": [
+        {
+          "arm": "00",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "ask",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": 38252,
+          "oracle": "ask"
+        },
+        {
+          "arm": "01",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "ask",
+            "qwen": "ask"
+          },
+          "early": "ask",
+          "margin_20mills": -7564,
+          "oracle": "wait"
+        },
+        {
+          "arm": "10",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "ask",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": -7564,
+          "oracle": "wait"
+        },
+        {
+          "arm": "11",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "ask",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": 38252,
+          "oracle": "ask"
+        }
+      ],
+      "seat": "receiver",
+      "stratum": "notice"
+    },
+    {
+      "contract": "B08",
+      "corners": [
+        {
+          "arm": "00",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": 20252,
+          "oracle": "push"
+        },
+        {
+          "arm": "01",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": -11164,
+          "oracle": "wait"
+        },
+        {
+          "arm": "10",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": -11164,
+          "oracle": "wait"
+        },
+        {
+          "arm": "11",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": 20252,
+          "oracle": "push"
+        }
+      ],
+      "seat": "owner",
+      "stratum": "notice"
+    },
+    {
+      "contract": "B09",
+      "corners": [
+        {
+          "arm": "00",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "ask",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": 31252,
+          "oracle": "ask"
+        },
+        {
+          "arm": "01",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "ask",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": -8564,
+          "oracle": "wait"
+        },
+        {
+          "arm": "10",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "ask"
+          },
+          "early": "ask",
+          "margin_20mills": -14432,
+          "oracle": "wait"
+        },
+        {
+          "arm": "11",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": -48416,
+          "oracle": "wait"
+        }
+      ],
+      "seat": "receiver",
+      "stratum": "tariff"
+    },
+    {
+      "contract": "B10",
+      "corners": [
+        {
+          "arm": "00",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": 24416,
+          "oracle": "push"
+        },
+        {
+          "arm": "01",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": -4128,
+          "oracle": "wait"
+        },
+        {
+          "arm": "10",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "wait"
+          },
+          "early": "push",
+          "margin_20mills": -12816,
+          "oracle": "wait"
+        },
+        {
+          "arm": "11",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "wait"
+          },
+          "early": "push",
+          "margin_20mills": -35632,
+          "oracle": "wait"
+        }
+      ],
+      "seat": "owner",
+      "stratum": "tariff"
+    },
+    {
+      "contract": "B11",
+      "corners": [
+        {
+          "arm": "00",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "ask",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": -7564,
+          "oracle": "wait"
+        },
+        {
+          "arm": "01",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "ask",
+            "independent_marginals": "ask",
+            "qwen": "ask"
+          },
+          "early": "ask",
+          "margin_20mills": 38252,
+          "oracle": "ask"
+        },
+        {
+          "arm": "10",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "wait"
+          },
+          "early": "ask",
+          "margin_20mills": -53525,
+          "oracle": "wait"
+        },
+        {
+          "arm": "11",
+          "choices": {
+            "always_early": "ask",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "ask"
+          },
+          "early": "ask",
+          "margin_20mills": -14435,
+          "oracle": "wait"
+        }
+      ],
+      "seat": "receiver",
+      "stratum": "tariff"
+    },
+    {
+      "contract": "B12",
+      "corners": [
+        {
+          "arm": "00",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "wait"
+          },
+          "early": "push",
+          "margin_20mills": -3928,
+          "oracle": "wait"
+        },
+        {
+          "arm": "01",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "push",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": 21016,
+          "oracle": "push"
+        },
+        {
+          "arm": "10",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "wait"
+          },
+          "early": "push",
+          "margin_20mills": -32550,
+          "oracle": "wait"
+        },
+        {
+          "arm": "11",
+          "choices": {
+            "always_early": "push",
+            "always_wait": "wait",
+            "deepseek": "wait",
+            "independent_marginals": "wait",
+            "qwen": "push"
+          },
+          "early": "push",
+          "margin_20mills": -12810,
+          "oracle": "wait"
+        }
+      ],
+      "seat": "owner",
+      "stratum": "tariff"
+    }
+  ]
+}

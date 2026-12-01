@@ -1,0 +1,45 @@
+{"id": "r01", "arm": "lexical", "raw": "ADDRESS", "label": "ADDRESS", "cue_scores": [1, 0]}
+{"id": "r01", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 147, "output_tokens": 2, "wall_seconds": 21.573901}
+{"id": "r01", "arm": "routed", "raw": "ENTITY", "label": "ENTITY", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ENTITY", "finish_reason": "stop", "input_tokens": 247, "output_tokens": 2, "wall_seconds": 19.028966}
+{"id": "r02", "arm": "lexical", "raw": "ENTITY", "label": "ENTITY", "cue_scores": [0, 1]}
+{"id": "r02", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 132, "output_tokens": 2, "wall_seconds": 3.185288}
+{"id": "r02", "arm": "routed", "raw": "ENTITY", "label": "ENTITY", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ENTITY", "finish_reason": "stop", "input_tokens": 232, "output_tokens": 2, "wall_seconds": 4.172352}
+{"id": "r03", "arm": "lexical", "raw": "BOTH", "label": "BOTH", "cue_scores": [0, 0]}
+{"id": "r03", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 126, "output_tokens": 2, "wall_seconds": 3.738885}
+{"id": "r03", "arm": "routed", "raw": "ENTITY", "label": "ENTITY", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ENTITY", "finish_reason": "stop", "input_tokens": 226, "output_tokens": 2, "wall_seconds": 2.673944}
+{"id": "r04", "arm": "lexical", "raw": "ADDRESS", "label": "ADDRESS", "cue_scores": [1, 0]}
+{"id": "r04", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 139, "output_tokens": 2, "wall_seconds": 4.245089}
+{"id": "r04", "arm": "routed", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 239, "output_tokens": 2, "wall_seconds": 4.60739}
+{"id": "r05", "arm": "lexical", "raw": "BOTH", "label": "BOTH", "cue_scores": [0, 0]}
+{"id": "r05", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 120, "output_tokens": 2, "wall_seconds": 3.372202}
+{"id": "r05", "arm": "routed", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 220, "output_tokens": 2, "wall_seconds": 2.325245}
+{"id": "r06", "arm": "lexical", "raw": "ENTITY", "label": "ENTITY", "cue_scores": [0, 2]}
+{"id": "r06", "arm": "direct", "raw": "BOTH", "label": "BOTH", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "BOTH", "finish_reason": "stop", "input_tokens": 136, "output_tokens": 3, "wall_seconds": 4.385642}
+{"id": "r06", "arm": "routed", "raw": "BOTH", "label": "BOTH", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "BOTH", "finish_reason": "stop", "input_tokens": 236, "output_tokens": 3, "wall_seconds": 5.157687}
+{"id": "r07", "arm": "lexical", "raw": "BOTH", "label": "BOTH", "cue_scores": [0, 0]}
+{"id": "r07", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 126, "output_tokens": 2, "wall_seconds": 3.855736}
+{"id": "r07", "arm": "routed", "raw": "ENTITY", "label": "ENTITY", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ENTITY", "finish_reason": "stop", "input_tokens": 226, "output_tokens": 2, "wall_seconds": 4.708458}
+{"id": "r08", "arm": "lexical", "raw": "ENTITY", "label": "ENTITY", "cue_scores": [0, 1]}
+{"id": "r08", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 137, "output_tokens": 2, "wall_seconds": 5.569573}
+{"id": "r08", "arm": "routed", "raw": "ENTITY", "label": "ENTITY", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ENTITY", "finish_reason": "stop", "input_tokens": 237, "output_tokens": 2, "wall_seconds": 3.751439}
+{"id": "r09", "arm": "lexical", "raw": "ADDRESS", "label": "ADDRESS", "cue_scores": [2, 0]}
+{"id": "r09", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 130, "output_tokens": 2, "wall_seconds": 3.679167}
+{"id": "r09", "arm": "routed", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 230, "output_tokens": 2, "wall_seconds": 4.369946}
+{"id": "r10", "arm": "lexical", "raw": "ENTITY", "label": "ENTITY", "cue_scores": [0, 2]}
+{"id": "r10", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 145, "output_tokens": 2, "wall_seconds": 9.420265}
+{"id": "r10", "arm": "routed", "raw": "ENTITY", "label": "ENTITY", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ENTITY", "finish_reason": "stop", "input_tokens": 245, "output_tokens": 2, "wall_seconds": 11.16481}
+{"id": "r11", "arm": "lexical", "raw": "BOTH", "label": "BOTH", "cue_scores": [0, 0]}
+{"id": "r11", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 127, "output_tokens": 2, "wall_seconds": 5.636586}
+{"id": "r11", "arm": "routed", "raw": "ENTITY", "label": "ENTITY", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ENTITY", "finish_reason": "stop", "input_tokens": 227, "output_tokens": 2, "wall_seconds": 4.468267}
+{"id": "r12", "arm": "lexical", "raw": "ADDRESS", "label": "ADDRESS", "cue_scores": [1, 0]}
+{"id": "r12", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 142, "output_tokens": 2, "wall_seconds": 6.425902}
+{"id": "r12", "arm": "routed", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 242, "output_tokens": 2, "wall_seconds": 9.591758}
+{"id": "r13", "arm": "lexical", "raw": "ENTITY", "label": "ENTITY", "cue_scores": [0, 1]}
+{"id": "r13", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 134, "output_tokens": 2, "wall_seconds": 5.61085}
+{"id": "r13", "arm": "routed", "raw": "ENTITY", "label": "ENTITY", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ENTITY", "finish_reason": "stop", "input_tokens": 234, "output_tokens": 2, "wall_seconds": 4.192966}
+{"id": "r14", "arm": "lexical", "raw": "BOTH", "label": "BOTH", "cue_scores": [0, 0]}
+{"id": "r14", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 126, "output_tokens": 2, "wall_seconds": 4.977097}
+{"id": "r14", "arm": "routed", "raw": "ENTITY", "label": "ENTITY", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ENTITY", "finish_reason": "stop", "input_tokens": 226, "output_tokens": 2, "wall_seconds": 3.397298}
+{"id": "r15", "arm": "lexical", "raw": "ADDRESS", "label": "ADDRESS", "cue_scores": [2, 0]}
+{"id": "r15", "arm": "direct", "raw": "ADDRESS", "label": "ADDRESS", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ADDRESS", "finish_reason": "stop", "input_tokens": 134, "output_tokens": 2, "wall_seconds": 3.921843}
+{"id": "r15", "arm": "routed", "raw": "ENTITY", "label": "ENTITY", "model": "Qwen2.5-7B-Instruct-Q4_K_M", "response": "ENTITY", "finish_reason": "stop", "input_tokens": 234, "output_tokens": 2, "wall_seconds": 4.330724}

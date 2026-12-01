@@ -1,0 +1,10 @@
+{
+  "comparisons.csv": "31f5a4a2582930b033b51b91f6f181b6dc87fc867bbe4734edbb774ed3669099",
+  "examples.json": "55e2c67215e501d94488028ba950d3df201343b9398659cfbfa124500f865dab",
+  "frozen_fit.json": "4f048033f0250c32275358df374aa082cae0c22b67d046744ca5c59f51b280f0",
+  "summary.json": "2de2a1d108caa536d72d043e231f3140016fc610712c18a28e7e4ec3c961e782",
+  "test_pairs.jsonl": "6a4ea09e555962ec08bc1b94bba28fe97f0af062c14530489f831dd6f0791d6a",
+  "train_probes.jsonl": "ba24fdcf41655b77859c7d2c410eaf61d71eaaede9f1ed950808e0fa1ce8da23",
+  "validation_probes.jsonl": "96d5eacc6b29539d0c48fde7a306971cfbb4621634ab066af9b49627ce5634ea",
+  "witness.json": "60ba1b3ca794fcfb28920887dcb6fc707dedc35c41f7b6ad826a7eb3f25ab2c7"
+}

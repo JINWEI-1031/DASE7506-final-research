@@ -1,0 +1,5 @@
+# Opening-time adapter
+
+The first comparison with the frozen reference stopped at a branch-level assertion before calculating any policy summaries. The older event executor can start work before the authorization opens when notice arrives first. Earlier panels supplied notice at or after opening. This held-out panel explicitly permits notice before authorization opening and requires both conditions before work starts.
+
+In the executor adapter, expose the authorization to the work-start logic at the later of the actual opening and notice receipt. The executor still emits the same authorization packet at opening. This implements the joint time gate without modifying the original executor. In these contracts, authorization has no other effect on either arm before work starts. The analytic policy still receives the two original clocks separately. Every freeze hash, case, prompt, comparator and bootstrap choice remains as initially recorded. The adapter is sealed before calculating the aggregate statistics and does not use model responses.

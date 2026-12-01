@@ -1,0 +1,765 @@
+{
+  "deepseek_continuation": {
+    "assigned_conditions": 13,
+    "condition_status_counts": {
+      "scorable": 13
+    },
+    "correct_conditions": 7,
+    "ended_at_utc": "2026-12-01T13:35:29.393305+00:00",
+    "lock": {
+      "assigned_deepseek_conditions": 13,
+      "frozen_at_utc": "2026-12-01T13:34:45.828174+00:00",
+      "sha256_lf": {
+        "DEEPSEEK_CONTINUATION.md": "ce312fad339019f310c1bdadb35ceb785ff5c57b133413e4bb4fadb110611009",
+        "deepseek_continuation_requests.jsonl": "85637b495b4df2b5d3b2712dfd764e1223aafb132f1802e2725a232621285a47",
+        "deepseek_resume.py": "76acbffaacd7765154dc55ca8db16fc0db7dc054af1335a8fa77f833b9e06ce2",
+        "hosted_attempts.jsonl": "0adcd9da3c11c530859b046aaa91d6893ebbf89e67ca7774aba5d095dc8acbe8",
+        "hosted_failure.json": "c1c64effb08ee1c982cdafd5d0ed80999526b15ac54b2d1c459139ebbe481f55",
+        "hosted_records.jsonl": "2f8a1d4d58e6baf6bbaa7f19d2116c130bf296fcdc6e24bf44d186267ff92268",
+        "hosted_session.json": "c314986591116c0ae640ca4b8fc9db5c00d51c7e78e6201d22fb2e75908721b4",
+        "lock.json": "57b1648eff6dc35268b087cb9c42965f71ceb86ec3b606ca95b243c0f44f07dc"
+      }
+    },
+    "mean_utility_loss_scorable": 0.19084685314685315,
+    "provider": "deepseek",
+    "requests_attempted": 13,
+    "responses_received": 13,
+    "retries_used": 0,
+    "scorable_conditions": 13,
+    "started_at_utc": "2026-12-01T13:35:11.608820+00:00",
+    "state": "completed"
+  },
+  "design": {
+    "conditions": [
+      {
+        "arm": "b995",
+        "contract": "J01",
+        "expected_utility": {
+          "ask": -2.0,
+          "wait": -1.624
+        },
+        "incremental_cost": 2.56,
+        "incremental_gain": -0.376,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.2,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 8.736,
+        "rescue_probability": 0.25
+      },
+      {
+        "arm": "0931",
+        "contract": "J01",
+        "expected_utility": {
+          "ask": -2.0,
+          "wait": -1.624
+        },
+        "incremental_cost": 2.56,
+        "incremental_gain": -0.376,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.2,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 8.736,
+        "rescue_probability": 0.25
+      },
+      {
+        "arm": "919d",
+        "contract": "J01",
+        "expected_utility": {
+          "ask": -1.1264,
+          "wait": -1.624
+        },
+        "incremental_cost": 2.56,
+        "incremental_gain": 0.4976,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.2,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 8.736,
+        "rescue_probability": 0.35
+      },
+      {
+        "arm": "c95c",
+        "contract": "J01",
+        "expected_utility": {
+          "ask": -1.1264,
+          "wait": -1.624
+        },
+        "incremental_cost": 2.56,
+        "incremental_gain": 0.4976,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.2,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 8.736,
+        "rescue_probability": 0.35
+      },
+      {
+        "arm": "4325",
+        "contract": "J02",
+        "expected_utility": {
+          "push": -5.750136363636,
+          "wait": -5.3915
+        },
+        "incremental_cost": 2.71,
+        "incremental_gain": -0.35863636363636364,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.18181818181818182,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 10.346,
+        "rescue_probability": 0.22727272727272727
+      },
+      {
+        "arm": "2a2d",
+        "contract": "J02",
+        "expected_utility": {
+          "push": -5.750136363636,
+          "wait": -5.3915
+        },
+        "incremental_cost": 2.71,
+        "incremental_gain": -0.35863636363636364,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.18181818181818182,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 10.346,
+        "rescue_probability": 0.22727272727272727
+      },
+      {
+        "arm": "c2da",
+        "contract": "J02",
+        "expected_utility": {
+          "push": -5.044727272727,
+          "wait": -5.3915
+        },
+        "incremental_cost": 2.71,
+        "incremental_gain": 0.3467727272727273,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.18181818181818182,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 10.346,
+        "rescue_probability": 0.29545454545454547
+      },
+      {
+        "arm": "8561",
+        "contract": "J02",
+        "expected_utility": {
+          "push": -5.044727272727,
+          "wait": -5.3915
+        },
+        "incremental_cost": 2.71,
+        "incremental_gain": 0.3467727272727273,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.18181818181818182,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 10.346,
+        "rescue_probability": 0.29545454545454547
+      },
+      {
+        "arm": "3e73",
+        "contract": "J03",
+        "expected_utility": {
+          "ask": -2.64,
+          "wait": -2.184
+        },
+        "incremental_cost": 3.52,
+        "incremental_gain": -0.456,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.175,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 12.256,
+        "rescue_probability": 0.25
+      },
+      {
+        "arm": "d0b4",
+        "contract": "J03",
+        "expected_utility": {
+          "ask": -2.64,
+          "wait": -2.184
+        },
+        "incremental_cost": 3.52,
+        "incremental_gain": -0.456,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.175,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 12.256,
+        "rescue_probability": 0.25
+      },
+      {
+        "arm": "f377",
+        "contract": "J03",
+        "expected_utility": {
+          "ask": -1.7208,
+          "wait": -2.184
+        },
+        "incremental_cost": 3.52,
+        "incremental_gain": 0.4632,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.175,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 12.256,
+        "rescue_probability": 0.325
+      },
+      {
+        "arm": "221a",
+        "contract": "J03",
+        "expected_utility": {
+          "ask": -1.7208,
+          "wait": -2.184
+        },
+        "incremental_cost": 3.52,
+        "incremental_gain": 0.4632,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.175,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 12.256,
+        "rescue_probability": 0.325
+      },
+      {
+        "arm": "2054",
+        "contract": "J04",
+        "expected_utility": {
+          "push": -6.6852,
+          "wait": -6.454
+        },
+        "incremental_cost": 2.96,
+        "incremental_gain": -0.2312,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.2,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.096,
+        "rescue_probability": 0.3
+      },
+      {
+        "arm": "4eab",
+        "contract": "J04",
+        "expected_utility": {
+          "push": -6.6852,
+          "wait": -6.454
+        },
+        "incremental_cost": 2.96,
+        "incremental_gain": -0.2312,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.2,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.096,
+        "rescue_probability": 0.3
+      },
+      {
+        "arm": "970c",
+        "contract": "J04",
+        "expected_utility": {
+          "push": -6.2304,
+          "wait": -6.454
+        },
+        "incremental_cost": 2.96,
+        "incremental_gain": 0.2236,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.2,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.096,
+        "rescue_probability": 0.35
+      },
+      {
+        "arm": "f3e7",
+        "contract": "J04",
+        "expected_utility": {
+          "push": -6.2304,
+          "wait": -6.454
+        },
+        "incremental_cost": 2.96,
+        "incremental_gain": 0.2236,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.2,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.096,
+        "rescue_probability": 0.35
+      },
+      {
+        "arm": "59c5",
+        "contract": "J05",
+        "expected_utility": {
+          "ask": -1.3873,
+          "wait": -1.0165
+        },
+        "incremental_cost": 2.34,
+        "incremental_gain": -0.3708,
+        "marginal_product_action": "ask",
+        "max_rescue_probability": 0.15,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.846,
+        "rescue_probability": 0.2
+      },
+      {
+        "arm": "b90c",
+        "contract": "J05",
+        "expected_utility": {
+          "ask": -1.3873,
+          "wait": -1.0165
+        },
+        "incremental_cost": 2.34,
+        "incremental_gain": -0.3708,
+        "marginal_product_action": "ask",
+        "max_rescue_probability": 0.15,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.846,
+        "rescue_probability": 0.2
+      },
+      {
+        "arm": "a07b",
+        "contract": "J05",
+        "expected_utility": {
+          "ask": -0.64885,
+          "wait": -1.0165
+        },
+        "incremental_cost": 2.34,
+        "incremental_gain": 0.36765,
+        "marginal_product_action": "ask",
+        "max_rescue_probability": 0.15,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.846,
+        "rescue_probability": 0.275
+      },
+      {
+        "arm": "a396",
+        "contract": "J05",
+        "expected_utility": {
+          "ask": -0.64885,
+          "wait": -1.0165
+        },
+        "incremental_cost": 2.34,
+        "incremental_gain": 0.36765,
+        "marginal_product_action": "ask",
+        "max_rescue_probability": 0.15,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.846,
+        "rescue_probability": 0.275
+      },
+      {
+        "arm": "352d",
+        "contract": "J06",
+        "expected_utility": {
+          "push": -7.085,
+          "wait": -6.6365
+        },
+        "incremental_cost": 3.17,
+        "incremental_gain": -0.4485,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.1875,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 10.886,
+        "rescue_probability": 0.25
+      },
+      {
+        "arm": "7452",
+        "contract": "J06",
+        "expected_utility": {
+          "push": -7.085,
+          "wait": -6.6365
+        },
+        "incremental_cost": 3.17,
+        "incremental_gain": -0.4485,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.1875,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 10.886,
+        "rescue_probability": 0.25
+      },
+      {
+        "arm": "2651",
+        "contract": "J06",
+        "expected_utility": {
+          "push": -6.177833333333,
+          "wait": -6.6365
+        },
+        "incremental_cost": 3.17,
+        "incremental_gain": 0.45866666666666667,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.1875,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 10.886,
+        "rescue_probability": 0.3333333333333333
+      },
+      {
+        "arm": "5671",
+        "contract": "J06",
+        "expected_utility": {
+          "push": -6.177833333333,
+          "wait": -6.6365
+        },
+        "incremental_cost": 3.17,
+        "incremental_gain": 0.45866666666666667,
+        "marginal_product_action": "wait",
+        "max_rescue_probability": 0.1875,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 10.886,
+        "rescue_probability": 0.3333333333333333
+      },
+      {
+        "arm": "2d02",
+        "contract": "J07",
+        "expected_utility": {
+          "ask": -1.294727272727,
+          "wait": -0.854
+        },
+        "incremental_cost": 2.24,
+        "incremental_gain": -0.44072727272727275,
+        "marginal_product_action": "ask",
+        "max_rescue_probability": 0.1590909090909091,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.896,
+        "rescue_probability": 0.18181818181818182
+      },
+      {
+        "arm": "5363",
+        "contract": "J07",
+        "expected_utility": {
+          "ask": -1.294727272727,
+          "wait": -0.854
+        },
+        "incremental_cost": 2.24,
+        "incremental_gain": -0.44072727272727275,
+        "marginal_product_action": "ask",
+        "max_rescue_probability": 0.1590909090909091,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.896,
+        "rescue_probability": 0.18181818181818182
+      },
+      {
+        "arm": "b7a0",
+        "contract": "J07",
+        "expected_utility": {
+          "ask": -0.395090909091,
+          "wait": -0.854
+        },
+        "incremental_cost": 2.24,
+        "incremental_gain": 0.45890909090909093,
+        "marginal_product_action": "ask",
+        "max_rescue_probability": 0.1590909090909091,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.896,
+        "rescue_probability": 0.2727272727272727
+      },
+      {
+        "arm": "5165",
+        "contract": "J07",
+        "expected_utility": {
+          "ask": -0.395090909091,
+          "wait": -0.854
+        },
+        "incremental_cost": 2.24,
+        "incremental_gain": 0.45890909090909093,
+        "marginal_product_action": "ask",
+        "max_rescue_probability": 0.1590909090909091,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.896,
+        "rescue_probability": 0.2727272727272727
+      },
+      {
+        "arm": "5583",
+        "contract": "J08",
+        "expected_utility": {
+          "push": -4.301636363636,
+          "wait": -4.0815
+        },
+        "incremental_cost": 2.23,
+        "incremental_gain": -0.22013636363636363,
+        "marginal_product_action": "push",
+        "max_rescue_probability": 0.13636363636363635,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.826,
+        "rescue_probability": 0.20454545454545456
+      },
+      {
+        "arm": "c5be",
+        "contract": "J08",
+        "expected_utility": {
+          "push": -4.301636363636,
+          "wait": -4.0815
+        },
+        "incremental_cost": 2.23,
+        "incremental_gain": -0.22013636363636363,
+        "marginal_product_action": "push",
+        "max_rescue_probability": 0.13636363636363635,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.826,
+        "rescue_probability": 0.20454545454545456
+      },
+      {
+        "arm": "fda1",
+        "contract": "J08",
+        "expected_utility": {
+          "push": -3.855,
+          "wait": -4.0815
+        },
+        "incremental_cost": 2.23,
+        "incremental_gain": 0.2265,
+        "marginal_product_action": "push",
+        "max_rescue_probability": 0.13636363636363635,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.826,
+        "rescue_probability": 0.25
+      },
+      {
+        "arm": "bd76",
+        "contract": "J08",
+        "expected_utility": {
+          "push": -3.855,
+          "wait": -4.0815
+        },
+        "incremental_cost": 2.23,
+        "incremental_gain": 0.2265,
+        "marginal_product_action": "push",
+        "max_rescue_probability": 0.13636363636363635,
+        "max_single_action": "wait",
+        "net_rescued_commit_value": 9.826,
+        "rescue_probability": 0.25
+      }
+    ],
+    "constant_within_template_policy_best_possible_correct": 16,
+    "hosted_requests": 64,
+    "largest_rescue_correct": 16,
+    "marginal_product_correct": 16,
+    "minimum_margin": 0.22013636363636363,
+    "scenarios": 32,
+    "single_feature_max_fit_of_32": {
+      "arm_label_threshold": 24,
+      "displayed_count_1": 20,
+      "displayed_count_2": 22,
+      "displayed_count_3": 19,
+      "displayed_count_4": 23,
+      "displayed_count_5": 20,
+      "displayed_count_6": 21,
+      "displayed_count_7": 22,
+      "displayed_count_8": 22,
+      "first_action": 16,
+      "first_displayed_count": 20,
+      "role": 16,
+      "sorted_count_1": 21,
+      "sorted_count_2": 22,
+      "sorted_count_3": 23,
+      "sorted_count_4": 23,
+      "sorted_count_5": 21,
+      "sorted_count_6": 22,
+      "sorted_count_7": 25,
+      "sorted_count_8": 22
+    },
+    "templates": 8
+  },
+  "hosted_session": {
+    "ended_at_utc": "2026-12-01T13:30:56.348207+00:00",
+    "providers": {
+      "deepseek": {
+        "requests_attempted": 19,
+        "responses_received": 19,
+        "retries_used": 0,
+        "state": "interrupted_metadata_write"
+      },
+      "qwen": {
+        "requests_attempted": 1,
+        "responses_received": 0,
+        "retries_used": 1,
+        "state": "transport_error",
+        "terminal_http_status": null
+      }
+    },
+    "started_at_utc": "2026-12-01T13:29:14.136806+00:00"
+  },
+  "models": {
+    "deepseek": {
+      "assigned_conditions": 32,
+      "assigned_reversal_pairs": 16,
+      "assigned_stability_pairs": 16,
+      "assigned_templates": 8,
+      "attempted_conditions": 32,
+      "attempts": 32,
+      "both_correct_reversal_pairs": 1,
+      "complete_all_correct_templates": 0,
+      "complete_template_accuracy": 0.0,
+      "complete_templates": 8,
+      "condition_status_counts": {
+        "scorable": 32
+      },
+      "correct_conditions": 15,
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "mean_utility_loss_all_assigned": 0.19061335227272727,
+      "mean_utility_loss_scorable": 0.19061335227272727,
+      "missing_templates": 0,
+      "provider_documented_name": "DeepSeek-V4.1-Flash-1017",
+      "provider_source": "https://api-docs.deepseek.com/updates/",
+      "received_conditions": 32,
+      "requested_model": "deepseek-flash",
+      "returned_model_counts": {
+        "deepseek-flash": 32
+      },
+      "reversal_pair_outcomes": {
+        "always_early": 8,
+        "always_wait": 5,
+        "correct_flip": 1,
+        "reverse_flip": 2
+      },
+      "reverse_flips": 2,
+      "scorable_conditions": 32,
+      "scorable_reversal_pairs": 16,
+      "scorable_stability_pairs": 16,
+      "stability_pair_outcomes": {
+        "changed": 3,
+        "retained": 13
+      },
+      "stable_choices": 13
+    },
+    "local-qwen2.5-1.5b-instruct-q4_k_m": {
+      "assigned_conditions": 32,
+      "assigned_reversal_pairs": 16,
+      "assigned_stability_pairs": 16,
+      "assigned_templates": 8,
+      "attempted_conditions": 32,
+      "attempts": 32,
+      "both_correct_reversal_pairs": 1,
+      "complete_all_correct_templates": 0,
+      "complete_template_accuracy": 0.0,
+      "complete_templates": 8,
+      "condition_status_counts": {
+        "scorable": 32
+      },
+      "correct_conditions": 17,
+      "mean_utility_loss_all_assigned": 0.16698863636363637,
+      "mean_utility_loss_scorable": 0.16698863636363637,
+      "missing_templates": 0,
+      "received_conditions": 32,
+      "returned_model_counts": {
+        "local-qwen2.5-1.5b-instruct-q4_k_m": 32
+      },
+      "reversal_pair_outcomes": {
+        "always_early": 14,
+        "always_wait": 1,
+        "correct_flip": 1
+      },
+      "reverse_flips": 0,
+      "scorable_conditions": 32,
+      "scorable_reversal_pairs": 16,
+      "scorable_stability_pairs": 16,
+      "stability_pair_outcomes": {
+        "changed": 3,
+        "retained": 13
+      },
+      "stable_choices": 13
+    },
+    "qwen": {
+      "assigned_conditions": 32,
+      "assigned_reversal_pairs": 16,
+      "assigned_stability_pairs": 16,
+      "assigned_templates": 8,
+      "attempted_conditions": 1,
+      "attempts": 2,
+      "both_correct_reversal_pairs": 0,
+      "complete_all_correct_templates": 0,
+      "complete_template_accuracy": null,
+      "complete_templates": 0,
+      "condition_status_counts": {
+        "no_attempt": 31,
+        "transport_error": 1
+      },
+      "correct_conditions": 0,
+      "endpoint": "https://cn-beijing.maas.qianwenaiapi.com/compatible-mode/v1/chat/completions",
+      "mean_utility_loss_all_assigned": null,
+      "mean_utility_loss_scorable": null,
+      "missing_templates": 8,
+      "provider_documented_name": "Qwen3.8-Flash",
+      "provider_source": "https://www.qianwenai.com/models/qwen3.8-flash#api-reference",
+      "received_conditions": 0,
+      "requested_model": "qwen3.8-flash",
+      "returned_model_counts": {},
+      "reversal_pair_outcomes": {
+        "missing_endpoint": 16
+      },
+      "reverse_flips": 0,
+      "scorable_conditions": 0,
+      "scorable_reversal_pairs": 0,
+      "scorable_stability_pairs": 0,
+      "stability_pair_outcomes": {
+        "missing_endpoint": 16
+      },
+      "stable_choices": 0
+    }
+  },
+  "original_hosted_models": {
+    "deepseek": {
+      "assigned_conditions": 32,
+      "assigned_reversal_pairs": 16,
+      "assigned_stability_pairs": 16,
+      "assigned_templates": 8,
+      "attempted_conditions": 19,
+      "attempts": 19,
+      "both_correct_reversal_pairs": 0,
+      "complete_all_correct_templates": 0,
+      "complete_template_accuracy": 0.0,
+      "complete_templates": 1,
+      "condition_status_counts": {
+        "no_attempt": 13,
+        "scorable": 19
+      },
+      "correct_conditions": 8,
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "mean_utility_loss_all_assigned": null,
+      "mean_utility_loss_scorable": 0.1904535885167464,
+      "missing_templates": 7,
+      "provider_documented_name": "DeepSeek-V4.1-Flash-1017",
+      "provider_source": "https://api-docs.deepseek.com/updates/",
+      "received_conditions": 19,
+      "requested_model": "deepseek-flash",
+      "returned_model_counts": {
+        "deepseek-flash": 19
+      },
+      "reversal_pair_outcomes": {
+        "always_early": 1,
+        "always_wait": 3,
+        "missing_endpoint": 10,
+        "reverse_flip": 2
+      },
+      "reverse_flips": 2,
+      "scorable_conditions": 19,
+      "scorable_reversal_pairs": 6,
+      "scorable_stability_pairs": 6,
+      "stability_pair_outcomes": {
+        "changed": 1,
+        "missing_endpoint": 10,
+        "retained": 5
+      },
+      "stable_choices": 5
+    },
+    "qwen": {
+      "assigned_conditions": 32,
+      "assigned_reversal_pairs": 16,
+      "assigned_stability_pairs": 16,
+      "assigned_templates": 8,
+      "attempted_conditions": 1,
+      "attempts": 2,
+      "both_correct_reversal_pairs": 0,
+      "complete_all_correct_templates": 0,
+      "complete_template_accuracy": null,
+      "complete_templates": 0,
+      "condition_status_counts": {
+        "no_attempt": 31,
+        "transport_error": 1
+      },
+      "correct_conditions": 0,
+      "endpoint": "https://cn-beijing.maas.qianwenaiapi.com/compatible-mode/v1/chat/completions",
+      "mean_utility_loss_all_assigned": null,
+      "mean_utility_loss_scorable": null,
+      "missing_templates": 8,
+      "provider_documented_name": "Qwen3.8-Flash",
+      "provider_source": "https://www.qianwenai.com/models/qwen3.8-flash#api-reference",
+      "received_conditions": 0,
+      "requested_model": "qwen3.8-flash",
+      "returned_model_counts": {},
+      "reversal_pair_outcomes": {
+        "missing_endpoint": 16
+      },
+      "reverse_flips": 0,
+      "scorable_conditions": 0,
+      "scorable_reversal_pairs": 0,
+      "scorable_stability_pairs": 0,
+      "stability_pair_outcomes": {
+        "missing_endpoint": 16
+      },
+      "stable_choices": 0
+    }
+  }
+}

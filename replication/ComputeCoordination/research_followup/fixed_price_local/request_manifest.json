@@ -1,0 +1,46 @@
+{
+  "archived_control_sha256": "fe1c34bcb59c47d5cb2f42c8ec2e1c1e8b6c762181946c8873eef33fee562e1d",
+  "archived_runtime_helper_sha256": "06acc0dd7d3f2f63fdff4dce3ab11ae9299e3c700004bb949cda29b8b43e700d",
+  "archived_server_properties_sha256": "0cd4ec7be052a459998db110aa01c7c442a9cdf803d0a501b6fe302a287a2d55",
+  "attempts_per_context": 1,
+  "collector_sha256": "a3bcb0f1363c71b675694e4170fd75c2fd12f94237d1ef136255ebe44ee67bc1",
+  "frozen_at_utc": "2026-12-01T13:28:58.240721+00:00",
+  "llama_cpp_version": "version: 1.1.0-dev (build 12864, commit 2924a0e26)\nbuilt with Clang 22.1.8 for Windows x86_64",
+  "max_tokens": 96,
+  "model": "local-qwen2.5-1.5b-instruct-q4_k_m",
+  "request_count": 32,
+  "request_ledger_sha256": "7222f834bae4fd3ce204b070eeb6ad409e53847c22e88cb850c5f27c95477dd2",
+  "response_format": {
+    "type": "json_object"
+  },
+  "runtime_arguments": [
+    "--alias",
+    "local-qwen2.5-1.5b-instruct-q4_k_m",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "<loopback-port>",
+    "--n-gpu-layers",
+    "0",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--parallel",
+    "1",
+    "--ctx-size",
+    "2048",
+    "--no-context-shift",
+    "--no-warmup"
+  ],
+  "seed": 7506,
+  "server_executable_sha256": "b19e12d274271e9d9aa0a868dcb19167e9a9fffe1e7cdede76051ba82ecdbb13",
+  "shared_file_sha256": {
+    "cases.jsonl": "11e55be4ed310fc82074cf1173a060a9bf3cd237c425ee9c7769e13dd04a72fe",
+    "lock.json": "57b1648eff6dc35268b087cb9c42965f71ceb86ec3b606ca95b243c0f44f07dc",
+    "requests.jsonl": "7a13dddfb37252c47596869a85fdb7356c9584fff48ae154e0c0b7c6f6651cb6"
+  },
+  "temperature": 0,
+  "timeout_seconds": 90,
+  "weights_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+}

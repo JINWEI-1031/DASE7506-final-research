@@ -1,0 +1,27 @@
+{
+  "title": "Parallel Workloads Archive SDSC SP2, archive-cleaned Standard Workload Format",
+  "filename": "sdsc_sp2.swf",
+  "archive_filename": "SDSC-SP2-1998-4.2-cln.swf",
+  "archive_page": "https://www.cs.huji.ac.il/labs/parallel/workload/l_sdsc_sp2/index.html",
+  "archive_gzip": "https://www.cs.huji.ac.il/labs/parallel/workload/l_sdsc_sp2/SDSC-SP2-1998-4.2-cln.swf.gz",
+  "field_schema": "https://www.cs.huji.ac.il/labs/parallel/workload/swf.html",
+  "archive_paper": "https://doi.org/10.1016/j.jpdc.2014.06.013",
+  "mirror_urls": [
+    "https://raw.githubusercontent.com/wrench-project/task_clustering_batch_datasets/f349db7f7783333f668e79618da62f8714fd7f2c/workloads/sdsc_sp2.swf"
+  ],
+  "independent_mirror_verification": {
+    "url": "https://raw.githubusercontent.com/DIR-LAB/deep-batch-scheduler/cd433e3d62a01705f255bd48cb55b393862800e7/data/SDSC-SP2-1998-4.2-cln.swf",
+    "normalized_sha256": "64bc6c621c97fe10e74cfc6a8c568ba544fddd99c4f810473027dca99efc2ed1",
+    "match": "All 59715 rows match field for field in order. Headers differ in MaxRecords and cleaning comments. UnixStartTime and MaxProcs match."
+  },
+  "retrieved_utc_date": "2026-12-01",
+  "normalized_bytes": 5601165,
+  "normalized_sha256": "2bb635f4b5793f52bd49ccb8fd913d95f9c5be6346925162cadcaf0117e28cf2",
+  "archive_original_records": 73496,
+  "archive_removed_records": 13781,
+  "records_expected": 59715,
+  "max_processors_expected": 128,
+  "acknowledgment": "Victor Hazlewood provided the workload log and assisted with its background and interpretation. Dror Feitelson converted it to SWF.",
+  "copyright": "Copyright 2000 The Regents of the University of California. All rights reserved.",
+  "terms": "The NPACI JOBLOG agreement permits use, copying, modification and distribution for educational, research and nonprofit purposes, with the copyright notice preserved in copies and proper referencing in publications based on the data."
+}

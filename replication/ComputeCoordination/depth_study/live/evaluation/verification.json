@@ -1,0 +1,11 @@
+{
+  "verified_trials": 1248,
+  "verified_blocks": 32,
+  "verified_result_frames": 2816,
+  "independent_workload_proofs": 224,
+  "results_sha256": "ca0fb26e822533fe608fb5482422a31c691fe2e734d0b509cfcc4218dc60d75b",
+  "trial_protocol_invariants": "pass",
+  "session_wall_s": 126.80438239999998,
+  "bootstrap_draws": 4000,
+  "resampling_unit": "fresh process session block"
+}

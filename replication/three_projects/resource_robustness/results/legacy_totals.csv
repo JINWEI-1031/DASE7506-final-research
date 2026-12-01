@@ -1,0 +1,7 @@
+regime,policy,cases,messages,all_messages,all_input_inclusive_events,bytes,combined_bytes,all_input_inclusive_bytes,gross_value,handoff_cost,net_value,moves,idle_slots,rejected_transfers,locked_moves,public_notices,public_bytes,private_inputs,private_bytes
+low,targeted,96,366,574,974,36463,37919,120935,3533,367,3166,146,137,0,0,208,1456,400,83016
+low,local_rebid,96,398,606,1006,40367,41823,124839,3533,367,3166,146,137,0,0,208,1456,400,83016
+high,targeted,96,366,574,974,36463,37919,120935,3533,367,3166,146,137,0,0,208,1456,400,83016
+high,local_rebid,96,398,606,1006,40367,41823,124839,3533,367,3166,146,137,0,0,208,1456,400,83016
+high_revision_metered,targeted,96,352,560,960,35564,37020,120036,3476,358,3118,143,140,0,0,208,1456,400,83016
+high_revision_metered,local_rebid,96,376,584,984,39172,40628,123644,3476,358,3118,143,140,0,0,208,1456,400,83016

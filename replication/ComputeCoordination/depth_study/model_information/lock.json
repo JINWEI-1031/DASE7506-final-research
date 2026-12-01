@@ -1,0 +1,22 @@
+{
+  "files_sha256": {
+    "design.py": "eaf762db4b5f3cc91539c903db3f5424ecab6f9cbcd36acfb296cded451da5fd",
+    "capture.py": "82f412a7313b5842a0ba71f1ffa71d7fc0e9b68dd61834a6b66ca40c8375b1db",
+    "score.py": "0d23223c3440b1019be9834b0360337e62c02444a99ad976c16c21fb15f3fe46",
+    "protocol.md": "f1cc8245fe7c3780f7c5f5c3f0ab008e3b133dd945d462b45eb125ad917424a3",
+    "cases.jsonl": "73b9d6dd047e30c0e0966f22361c710fdbe1d3855a78ae3493b10509806ad376",
+    "requests.jsonl": "416d30044b9398fe723cbf01f64e6ff8e1331061bba99ab69b65aabde86680e8",
+    "../../deepseek_experiment/simulator.py": "e0f7045a896505057666e3ab5a817b6ebb722185fa4b1e2a9caa609cefa6f53c",
+    "../../deepseek_experiment/collect.py": "004b8eb52629ac636121e8da879e2a40400396eecd9de826cf29748c3959be90",
+    "../../deepseek_experiment/evaluate.py": "1a2033edf8f87a20dda511f2b35c807179a2990210d6b287f9b0a0373530c482",
+    "../../deepseek_experiment/study.py": "75918e62a81b02d47e36c048f4d0b5f94a170c8443a259bc62ad9aed98f3031b"
+  },
+  "templates": 56,
+  "requests": 224,
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "seed": 75062631,
+  "bootstrap_seed": 75062632,
+  "bootstrap_draws": 4000,
+  "packet_price": 0.35,
+  "byte_price": 0.001
+}

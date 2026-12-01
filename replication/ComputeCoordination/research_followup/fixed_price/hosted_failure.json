@@ -1,0 +1,43 @@
+{
+  "error": "PermissionError",
+  "operation": "replace hosted_session.tmp with hosted_session.json",
+  "staged_session_metadata": {
+    "ended_at_utc": "2026-12-01T13:30:56.348207+00:00",
+    "providers": {
+      "deepseek": {
+        "requests_attempted": 19,
+        "responses_received": 19,
+        "retries_used": 0,
+        "state": "ready"
+      },
+      "qwen": {
+        "requests_attempted": 1,
+        "responses_received": 0,
+        "retries_used": 1,
+        "state": "transport_error",
+        "terminal_http_status": null
+      }
+    },
+    "started_at_utc": "2026-12-01T13:29:14.136806+00:00"
+  },
+  "stale_session_metadata": {
+    "ended_at_utc": null,
+    "providers": {
+      "deepseek": {
+        "requests_attempted": 18,
+        "responses_received": 18,
+        "retries_used": 0,
+        "state": "ready"
+      },
+      "qwen": {
+        "requests_attempted": 1,
+        "responses_received": 0,
+        "retries_used": 1,
+        "state": "transport_error",
+        "terminal_http_status": null
+      }
+    },
+    "started_at_utc": "2026-12-01T13:29:14.136806+00:00"
+  },
+  "winerror": 5
+}

@@ -1,0 +1,146 @@
+{
+  "conditional_generated_law_expected_payoff": {
+    "independent": {
+      "joint_minus_hazard": {
+        "ci95": [
+          -0.0064347981770833335,
+          -0.0013624081307870369
+        ],
+        "expected_delta": -0.003879195601851852
+      },
+      "joint_minus_independent": {
+        "ci95": [
+          -0.013410596788194446,
+          -0.008719226707175926
+        ],
+        "expected_delta": -0.010991984953703704
+      },
+      "joint_minus_true_distribution": {
+        "ci95": [
+          -0.013410596788194446,
+          -0.008719226707175926
+        ],
+        "expected_delta": -0.010991984953703704
+      },
+      "true_distribution_minus_independent": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "expected_delta": 0.0
+      }
+    },
+    "stable": {
+      "joint_minus_hazard": {
+        "ci95": [
+          0.014805024631076386,
+          0.02366110073061343
+        ],
+        "expected_delta": 0.019107294560185187
+      },
+      "joint_minus_independent": {
+        "ci95": [
+          0.008392131401909723,
+          0.014636841869212967
+        ],
+        "expected_delta": 0.011329458912037037
+      },
+      "joint_minus_true_distribution": {
+        "ci95": [
+          -8.887424045138876e-05,
+          -9.2534722222222e-06
+        ],
+        "expected_delta": -4.381655092592587e-05
+      },
+      "true_distribution_minus_independent": {
+        "ci95": [
+          0.008433456199363424,
+          0.014689181387442133
+        ],
+        "expected_delta": 0.011373275462962962
+      }
+    },
+    "swapped": {
+      "joint_minus_hazard": {
+        "ci95": [
+          -0.030523864872685182,
+          -0.013086160264756943
+        ],
+        "expected_delta": -0.02166260127314815
+      },
+      "joint_minus_independent": {
+        "ci95": [
+          -0.04250807110821758,
+          -0.027841178240740738
+        ],
+        "expected_delta": -0.03502817997685185
+      },
+      "joint_minus_true_distribution": {
+        "ci95": [
+          -0.057024447193287045,
+          -0.04163180251736111
+        ],
+        "expected_delta": -0.049011393229166665
+      },
+      "true_distribution_minus_independent": {
+        "ci95": [
+          0.011028288519965276,
+          0.01716582779947917
+        ],
+        "expected_delta": 0.013983213252314814
+      }
+    },
+    "weak": {
+      "joint_minus_hazard": {
+        "ci95": [
+          0.0010520908564814826,
+          0.00539551634837963
+        ],
+        "expected_delta": 0.0031935706018518524
+      },
+      "joint_minus_independent": {
+        "ci95": [
+          -0.005549608940972222,
+          -0.0026873333333333337
+        ],
+        "expected_delta": -0.00412384837962963
+      },
+      "joint_minus_true_distribution": {
+        "ci95": [
+          -0.006950405381944445,
+          -0.004206941261574075
+        ],
+        "expected_delta": -0.0055483796296296305
+      },
+      "true_distribution_minus_independent": {
+        "ci95": [
+          0.0007977677951388888,
+          0.0021514872685185187
+        ],
+        "expected_delta": 0.0014245312500000002
+      }
+    }
+  },
+  "probe_amortization": {
+    "already_available_complete_logs_incremental_transfer": 0.0,
+    "gross_required_joint_vs_validation_only_hazard": {
+      "best_ci95_contracts": 104257,
+      "point_contracts": 221776,
+      "transfer_cost": 3064.3199999999997,
+      "worst_ci95_contracts": null
+    },
+    "incremental_joint_vs_no_history_independence": {
+      "best_ci95_contracts": 119316,
+      "point_contracts": 272309,
+      "transfer_cost": 3064.3199999999997,
+      "worst_ci95_contracts": null
+    },
+    "incremental_joint_vs_validation_only_hazard": {
+      "best_ci95_contracts": 69505,
+      "point_contracts": 147851,
+      "transfer_cost": 2042.8799999999999,
+      "worst_ci95_contracts": null
+    }
+  },
+  "type": "post_hoc_generated_law_diagnostic_and_cost_accounting"
+}

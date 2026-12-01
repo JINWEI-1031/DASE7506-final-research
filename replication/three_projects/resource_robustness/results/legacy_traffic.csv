@@ -1,0 +1,85 @@
+regime,policy,channel,sender,receiver,kind,events,bytes
+high,local_rebid,private input,environment,A,private notice text,256,53088
+high,local_rebid,private input,environment,B,private notice text,144,29928
+high,local_rebid,protocol,A,B,cache_push,32,3776
+high,local_rebid,protocol,A,B,direct_query,96,11336
+high,local_rebid,protocol,A,B,direct_reply,8,952
+high,local_rebid,protocol,A,ledger,transfer_order,35,3270
+high,local_rebid,protocol,B,A,cache_push,24,2824
+high,local_rebid,protocol,B,A,direct_query,8,952
+high,local_rebid,protocol,B,A,direct_reply,96,11496
+high,local_rebid,protocol,B,ledger,transfer_order,32,3282
+high,local_rebid,protocol,ledger,A,receipt,35,1295
+high,local_rebid,protocol,ledger,B,receipt,32,1184
+high,local_rebid,public,A,public channel,revision metadata,160,1120
+high,local_rebid,public,B,public channel,revision metadata,48,336
+high,targeted,private input,environment,A,private notice text,256,53088
+high,targeted,private input,environment,B,private notice text,144,29928
+high,targeted,protocol,A,B,cache_push,48,5680
+high,targeted,protocol,A,B,direct_query,72,8432
+high,targeted,protocol,A,B,direct_reply,8,952
+high,targeted,protocol,A,ledger,transfer_order,35,3270
+high,targeted,protocol,B,A,cache_push,24,2824
+high,targeted,protocol,B,A,direct_query,8,952
+high,targeted,protocol,B,A,direct_reply,72,8592
+high,targeted,protocol,B,ledger,transfer_order,32,3282
+high,targeted,protocol,ledger,A,receipt,35,1295
+high,targeted,protocol,ledger,B,receipt,32,1184
+high,targeted,public,A,public channel,revision metadata,160,1120
+high,targeted,public,B,public channel,revision metadata,48,336
+high_revision_metered,local_rebid,private input,environment,A,private notice text,256,53088
+high_revision_metered,local_rebid,private input,environment,B,private notice text,144,29928
+high_revision_metered,local_rebid,protocol,A,B,cache_push,32,3776
+high_revision_metered,local_rebid,protocol,A,B,direct_query,96,11336
+high_revision_metered,local_rebid,protocol,A,B,direct_reply,8,952
+high_revision_metered,local_rebid,protocol,A,ledger,transfer_order,35,3270
+high_revision_metered,local_rebid,protocol,B,A,cache_push,21,2479
+high_revision_metered,local_rebid,protocol,B,A,direct_query,8,952
+high_revision_metered,local_rebid,protocol,B,A,direct_reply,96,11496
+high_revision_metered,local_rebid,protocol,B,ledger,transfer_order,29,3024
+high_revision_metered,local_rebid,protocol,ledger,A,receipt,35,1295
+high_revision_metered,local_rebid,protocol,ledger,B,receipt,16,592
+high_revision_metered,local_rebid,public,A,public channel,revision metadata,160,1120
+high_revision_metered,local_rebid,public,B,public channel,revision metadata,48,336
+high_revision_metered,targeted,private input,environment,A,private notice text,256,53088
+high_revision_metered,targeted,private input,environment,B,private notice text,144,29928
+high_revision_metered,targeted,protocol,A,B,cache_push,48,5680
+high_revision_metered,targeted,protocol,A,B,direct_query,72,8432
+high_revision_metered,targeted,protocol,A,B,direct_reply,8,952
+high_revision_metered,targeted,protocol,A,ledger,transfer_order,35,3270
+high_revision_metered,targeted,protocol,B,A,cache_push,21,2479
+high_revision_metered,targeted,protocol,B,A,direct_query,8,952
+high_revision_metered,targeted,protocol,B,A,direct_reply,72,8592
+high_revision_metered,targeted,protocol,B,ledger,transfer_order,29,3024
+high_revision_metered,targeted,protocol,ledger,A,receipt,35,1295
+high_revision_metered,targeted,protocol,ledger,B,receipt,24,888
+high_revision_metered,targeted,public,A,public channel,revision metadata,160,1120
+high_revision_metered,targeted,public,B,public channel,revision metadata,48,336
+low,local_rebid,private input,environment,A,private notice text,256,53088
+low,local_rebid,private input,environment,B,private notice text,144,29928
+low,local_rebid,protocol,A,B,cache_push,32,3776
+low,local_rebid,protocol,A,B,direct_query,96,11336
+low,local_rebid,protocol,A,B,direct_reply,8,952
+low,local_rebid,protocol,A,ledger,transfer_order,35,3270
+low,local_rebid,protocol,B,A,cache_push,24,2824
+low,local_rebid,protocol,B,A,direct_query,8,952
+low,local_rebid,protocol,B,A,direct_reply,96,11496
+low,local_rebid,protocol,B,ledger,transfer_order,32,3282
+low,local_rebid,protocol,ledger,A,receipt,35,1295
+low,local_rebid,protocol,ledger,B,receipt,32,1184
+low,local_rebid,public,A,public channel,revision metadata,160,1120
+low,local_rebid,public,B,public channel,revision metadata,48,336
+low,targeted,private input,environment,A,private notice text,256,53088
+low,targeted,private input,environment,B,private notice text,144,29928
+low,targeted,protocol,A,B,cache_push,48,5680
+low,targeted,protocol,A,B,direct_query,72,8432
+low,targeted,protocol,A,B,direct_reply,8,952
+low,targeted,protocol,A,ledger,transfer_order,35,3270
+low,targeted,protocol,B,A,cache_push,24,2824
+low,targeted,protocol,B,A,direct_query,8,952
+low,targeted,protocol,B,A,direct_reply,72,8592
+low,targeted,protocol,B,ledger,transfer_order,32,3282
+low,targeted,protocol,ledger,A,receipt,35,1295
+low,targeted,protocol,ledger,B,receipt,32,1184
+low,targeted,public,A,public channel,revision metadata,160,1120
+low,targeted,public,B,public channel,revision metadata,48,336

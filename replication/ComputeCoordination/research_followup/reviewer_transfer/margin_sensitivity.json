@@ -1,0 +1,1114 @@
+{
+  "analysis": "Exploratory reviewer-requested sensitivity after the unfiltered headline was observed.",
+  "cohorts": {
+    "full": {
+      "0.00": {
+        "assigned": {
+          "corners": 224,
+          "templates_all_four_corners": 56,
+          "templates_represented": 56
+        },
+        "baselines": {
+          "always_early": {
+            "accuracy": 0.3928571428571429,
+            "corners": 224,
+            "correct": 88,
+            "mean_regret": 0.35176473364495126
+          },
+          "always_wait": {
+            "accuracy": 0.6071428571428572,
+            "corners": 224,
+            "correct": 136,
+            "mean_regret": 0.6986933050735227
+          },
+          "best_single_rescue": {
+            "accuracy": 0.9821428571428571,
+            "corners": 224,
+            "correct": 220,
+            "mean_regret": 0.0038303571428571427
+          },
+          "earliest_notice": {
+            "accuracy": 0.5446428571428572,
+            "corners": 224,
+            "correct": 122,
+            "mean_regret": 0.5069952793362391
+          },
+          "early_success_only": {
+            "accuracy": 0.4642857142857143,
+            "corners": 224,
+            "correct": 104,
+            "mean_regret": 0.30262187650209416
+          },
+          "exact_rescue": {
+            "accuracy": 1.0,
+            "corners": 224,
+            "correct": 224,
+            "mean_regret": 0
+          },
+          "marginal_independence": {
+            "accuracy": 0.6785714285714286,
+            "corners": 224,
+            "correct": 152,
+            "mean_regret": 0.15081607293066557
+          },
+          "mechanism_ablated": {
+            "accuracy": 0.5892857142857143,
+            "corners": 224,
+            "correct": 132,
+            "mean_regret": 0.2551921281998012
+          },
+          "unpriced_rescue": {
+            "accuracy": 0.6785714285714286,
+            "corners": 224,
+            "correct": 152,
+            "mean_regret": 0.15814866221637985
+          }
+        },
+        "excluded": {
+          "corners": 0,
+          "templates_all_four_corners": 0,
+          "templates_represented": 0
+        },
+        "reference_early": 88
+      },
+      "0.05": {
+        "assigned": {
+          "corners": 220,
+          "templates_all_four_corners": 52,
+          "templates_represented": 56
+        },
+        "baselines": {
+          "always_early": {
+            "accuracy": 0.38636363636363635,
+            "corners": 220,
+            "correct": 85,
+            "mean_regret": 0.35815903562031404
+          },
+          "always_wait": {
+            "accuracy": 0.6136363636363636,
+            "corners": 220,
+            "correct": 135,
+            "mean_regret": 0.7113919901657686
+          },
+          "best_single_rescue": {
+            "accuracy": 0.9818181818181818,
+            "corners": 220,
+            "correct": 216,
+            "mean_regret": 0.0039
+          },
+          "earliest_notice": {
+            "accuracy": 0.5409090909090909,
+            "corners": 220,
+            "correct": 119,
+            "mean_regret": 0.5162119548696253
+          },
+          "early_success_only": {
+            "accuracy": 0.4590909090909091,
+            "corners": 220,
+            "correct": 101,
+            "mean_regret": 0.3081226719839504
+          },
+          "exact_rescue": {
+            "accuracy": 1.0,
+            "corners": 220,
+            "correct": 220,
+            "mean_regret": 0
+          },
+          "marginal_independence": {
+            "accuracy": 0.6772727272727272,
+            "corners": 220,
+            "correct": 149,
+            "mean_regret": 0.1535567628930413
+          },
+          "mechanism_ablated": {
+            "accuracy": 0.5863636363636364,
+            "corners": 220,
+            "correct": 129,
+            "mean_regret": 0.25983056462161574
+          },
+          "unpriced_rescue": {
+            "accuracy": 0.6772727272727272,
+            "corners": 220,
+            "correct": 149,
+            "mean_regret": 0.1610226719839504
+          }
+        },
+        "excluded": {
+          "corners": 4,
+          "templates_all_four_corners": 0,
+          "templates_represented": 4
+        },
+        "reference_early": 85
+      },
+      "0.10": {
+        "assigned": {
+          "corners": 219,
+          "templates_all_four_corners": 51,
+          "templates_represented": 56
+        },
+        "baselines": {
+          "always_early": {
+            "accuracy": 0.3881278538812786,
+            "corners": 219,
+            "correct": 85,
+            "mean_regret": 0.35937412000417135
+          },
+          "always_wait": {
+            "accuracy": 0.6118721461187215,
+            "corners": 219,
+            "correct": 134,
+            "mean_regret": 0.714640355417667
+          },
+          "best_single_rescue": {
+            "accuracy": 0.9817351598173516,
+            "corners": 219,
+            "correct": 215,
+            "mean_regret": 0.003917808219178082
+          },
+          "earliest_notice": {
+            "accuracy": 0.54337899543379,
+            "corners": 219,
+            "correct": 119,
+            "mean_regret": 0.5181487420811051
+          },
+          "early_success_only": {
+            "accuracy": 0.4611872146118722,
+            "corners": 219,
+            "correct": 101,
+            "mean_regret": 0.309109279821523
+          },
+          "exact_rescue": {
+            "accuracy": 1.0,
+            "corners": 219,
+            "correct": 219,
+            "mean_regret": 0
+          },
+          "marginal_independence": {
+            "accuracy": 0.680365296803653,
+            "corners": 219,
+            "correct": 149,
+            "mean_regret": 0.1538375903238061
+          },
+          "mechanism_ablated": {
+            "accuracy": 0.589041095890411,
+            "corners": 219,
+            "correct": 129,
+            "mean_regret": 0.26059666055342423
+          },
+          "unpriced_rescue": {
+            "accuracy": 0.680365296803653,
+            "corners": 219,
+            "correct": 149,
+            "mean_regret": 0.16133759032380607
+          }
+        },
+        "excluded": {
+          "corners": 5,
+          "templates_all_four_corners": 0,
+          "templates_represented": 5
+        },
+        "reference_early": 85
+      },
+      "0.20": {
+        "assigned": {
+          "corners": 210,
+          "templates_all_four_corners": 43,
+          "templates_represented": 56
+        },
+        "baselines": {
+          "always_early": {
+            "accuracy": 0.3904761904761904,
+            "corners": 210,
+            "correct": 82,
+            "mean_regret": 0.3705072399657221
+          },
+          "always_wait": {
+            "accuracy": 0.6095238095238096,
+            "corners": 210,
+            "correct": 128,
+            "mean_regret": 0.7431082754117575
+          },
+          "best_single_rescue": {
+            "accuracy": 0.9904761904761905,
+            "corners": 210,
+            "correct": 208,
+            "mean_regret": 0.0024095238095238098
+          },
+          "earliest_notice": {
+            "accuracy": 0.5428571428571429,
+            "corners": 210,
+            "correct": 114,
+            "mean_regret": 0.5376516535382607
+          },
+          "early_success_only": {
+            "accuracy": 0.4666666666666667,
+            "corners": 210,
+            "correct": 98,
+            "mean_regret": 0.3180881923466745
+          },
+          "exact_rescue": {
+            "accuracy": 1.0,
+            "corners": 210,
+            "correct": 210,
+            "mean_regret": 0
+          },
+          "marginal_independence": {
+            "accuracy": 0.6952380952380952,
+            "corners": 210,
+            "correct": 146,
+            "mean_regret": 0.156162001870484
+          },
+          "mechanism_ablated": {
+            "accuracy": 0.5761904761904761,
+            "corners": 210,
+            "correct": 121,
+            "mean_regret": 0.27107179881956667
+          },
+          "unpriced_rescue": {
+            "accuracy": 0.6952380952380952,
+            "corners": 210,
+            "correct": 146,
+            "mean_regret": 0.16398343044191258
+          }
+        },
+        "excluded": {
+          "corners": 14,
+          "templates_all_four_corners": 0,
+          "templates_represented": 13
+        },
+        "reference_early": 82
+      }
+    },
+    "live_assigned": {
+      "0.00": {
+        "assigned": {
+          "corners": 32,
+          "templates_all_four_corners": 8,
+          "templates_represented": 8
+        },
+        "baselines": {
+          "always_early": {
+            "accuracy": 0.40625,
+            "corners": 32,
+            "correct": 13,
+            "mean_regret": 0.37137442884806166
+          },
+          "always_wait": {
+            "accuracy": 0.59375,
+            "corners": 32,
+            "correct": 19,
+            "mean_regret": 0.8146634913480616
+          },
+          "best_single_rescue": {
+            "accuracy": 1.0,
+            "corners": 32,
+            "correct": 32,
+            "mean_regret": 0
+          },
+          "earliest_notice": {
+            "accuracy": 0.53125,
+            "corners": 32,
+            "correct": 17,
+            "mean_regret": 0.5656713038480616
+          },
+          "early_success_only": {
+            "accuracy": 0.46875,
+            "corners": 32,
+            "correct": 15,
+            "mean_regret": 0.30868692884806165
+          },
+          "exact_rescue": {
+            "accuracy": 1.0,
+            "corners": 32,
+            "correct": 32,
+            "mean_regret": 0
+          },
+          "marginal_independence": {
+            "accuracy": 0.65625,
+            "corners": 32,
+            "correct": 21,
+            "mean_regret": 0.17089005384806166
+          },
+          "mechanism_ablated": {
+            "accuracy": 0.53125,
+            "corners": 32,
+            "correct": 17,
+            "mean_regret": 0.30013707765758546
+          },
+          "unpriced_rescue": {
+            "accuracy": 0.65625,
+            "corners": 32,
+            "correct": 21,
+            "mean_regret": 0.18118692884806165
+          }
+        },
+        "deepseek": {
+          "model": {
+            "accuracy": 0.46875,
+            "corners": 32,
+            "correct": 15,
+            "mean_regret": 0.6129681788480617
+          },
+          "paired_baselines": {
+            "always_early": {
+              "accuracy": 0.40625,
+              "corners": 32,
+              "correct": 13,
+              "mean_regret": 0.37137442884806166
+            },
+            "always_wait": {
+              "accuracy": 0.59375,
+              "corners": 32,
+              "correct": 19,
+              "mean_regret": 0.8146634913480616
+            },
+            "best_single_rescue": {
+              "accuracy": 1.0,
+              "corners": 32,
+              "correct": 32,
+              "mean_regret": 0
+            },
+            "earliest_notice": {
+              "accuracy": 0.53125,
+              "corners": 32,
+              "correct": 17,
+              "mean_regret": 0.5656713038480616
+            },
+            "early_success_only": {
+              "accuracy": 0.46875,
+              "corners": 32,
+              "correct": 15,
+              "mean_regret": 0.30868692884806165
+            },
+            "exact_rescue": {
+              "accuracy": 1.0,
+              "corners": 32,
+              "correct": 32,
+              "mean_regret": 0
+            },
+            "marginal_independence": {
+              "accuracy": 0.65625,
+              "corners": 32,
+              "correct": 21,
+              "mean_regret": 0.17089005384806166
+            },
+            "mechanism_ablated": {
+              "accuracy": 0.53125,
+              "corners": 32,
+              "correct": 17,
+              "mean_regret": 0.30013707765758546
+            },
+            "unpriced_rescue": {
+              "accuracy": 0.65625,
+              "corners": 32,
+              "correct": 21,
+              "mean_regret": 0.18118692884806165
+            }
+          },
+          "scorable": {
+            "corners": 32,
+            "templates_all_four_corners": 8,
+            "templates_represented": 8
+          }
+        },
+        "excluded": {
+          "corners": 0,
+          "templates_all_four_corners": 0,
+          "templates_represented": 0
+        },
+        "qwen": {
+          "model": {
+            "accuracy": 0.34375,
+            "corners": 32,
+            "correct": 11,
+            "mean_regret": 0.6048380170177045
+          },
+          "paired_baselines": {
+            "always_early": {
+              "accuracy": 0.40625,
+              "corners": 32,
+              "correct": 13,
+              "mean_regret": 0.37137442884806166
+            },
+            "always_wait": {
+              "accuracy": 0.59375,
+              "corners": 32,
+              "correct": 19,
+              "mean_regret": 0.8146634913480616
+            },
+            "best_single_rescue": {
+              "accuracy": 1.0,
+              "corners": 32,
+              "correct": 32,
+              "mean_regret": 0
+            },
+            "earliest_notice": {
+              "accuracy": 0.53125,
+              "corners": 32,
+              "correct": 17,
+              "mean_regret": 0.5656713038480616
+            },
+            "early_success_only": {
+              "accuracy": 0.46875,
+              "corners": 32,
+              "correct": 15,
+              "mean_regret": 0.30868692884806165
+            },
+            "exact_rescue": {
+              "accuracy": 1.0,
+              "corners": 32,
+              "correct": 32,
+              "mean_regret": 0
+            },
+            "marginal_independence": {
+              "accuracy": 0.65625,
+              "corners": 32,
+              "correct": 21,
+              "mean_regret": 0.17089005384806166
+            },
+            "mechanism_ablated": {
+              "accuracy": 0.53125,
+              "corners": 32,
+              "correct": 17,
+              "mean_regret": 0.30013707765758546
+            },
+            "unpriced_rescue": {
+              "accuracy": 0.65625,
+              "corners": 32,
+              "correct": 21,
+              "mean_regret": 0.18118692884806165
+            }
+          },
+          "scorable": {
+            "corners": 32,
+            "templates_all_four_corners": 8,
+            "templates_represented": 8
+          }
+        },
+        "reference_early": 13
+      },
+      "0.05": {
+        "assigned": {
+          "corners": 31,
+          "templates_all_four_corners": 7,
+          "templates_represented": 8
+        },
+        "baselines": {
+          "always_early": {
+            "accuracy": 0.3870967741935484,
+            "corners": 31,
+            "correct": 12,
+            "mean_regret": 0.383354249133483
+          },
+          "always_wait": {
+            "accuracy": 0.6129032258064516,
+            "corners": 31,
+            "correct": 19,
+            "mean_regret": 0.840932878165741
+          },
+          "best_single_rescue": {
+            "accuracy": 1.0,
+            "corners": 31,
+            "correct": 31,
+            "mean_regret": 0
+          },
+          "earliest_notice": {
+            "accuracy": 0.5161290322580645,
+            "corners": 31,
+            "correct": 16,
+            "mean_regret": 0.5839187652625153
+          },
+          "early_success_only": {
+            "accuracy": 0.4516129032258065,
+            "corners": 31,
+            "correct": 14,
+            "mean_regret": 0.3186445717141282
+          },
+          "exact_rescue": {
+            "accuracy": 1.0,
+            "corners": 31,
+            "correct": 31,
+            "mean_regret": 0
+          },
+          "marginal_independence": {
+            "accuracy": 0.6451612903225806,
+            "corners": 31,
+            "correct": 20,
+            "mean_regret": 0.1764026362302572
+          },
+          "mechanism_ablated": {
+            "accuracy": 0.5161290322580645,
+            "corners": 31,
+            "correct": 16,
+            "mean_regret": 0.3098189188723463
+          },
+          "unpriced_rescue": {
+            "accuracy": 0.6451612903225806,
+            "corners": 31,
+            "correct": 20,
+            "mean_regret": 0.1870316684883217
+          }
+        },
+        "deepseek": {
+          "model": {
+            "accuracy": 0.4838709677419355,
+            "corners": 31,
+            "correct": 15,
+            "mean_regret": 0.6327312652625152
+          },
+          "paired_baselines": {
+            "always_early": {
+              "accuracy": 0.3870967741935484,
+              "corners": 31,
+              "correct": 12,
+              "mean_regret": 0.383354249133483
+            },
+            "always_wait": {
+              "accuracy": 0.6129032258064516,
+              "corners": 31,
+              "correct": 19,
+              "mean_regret": 0.840932878165741
+            },
+            "best_single_rescue": {
+              "accuracy": 1.0,
+              "corners": 31,
+              "correct": 31,
+              "mean_regret": 0
+            },
+            "earliest_notice": {
+              "accuracy": 0.5161290322580645,
+              "corners": 31,
+              "correct": 16,
+              "mean_regret": 0.5839187652625153
+            },
+            "early_success_only": {
+              "accuracy": 0.4516129032258065,
+              "corners": 31,
+              "correct": 14,
+              "mean_regret": 0.3186445717141282
+            },
+            "exact_rescue": {
+              "accuracy": 1.0,
+              "corners": 31,
+              "correct": 31,
+              "mean_regret": 0
+            },
+            "marginal_independence": {
+              "accuracy": 0.6451612903225806,
+              "corners": 31,
+              "correct": 20,
+              "mean_regret": 0.1764026362302572
+            },
+            "mechanism_ablated": {
+              "accuracy": 0.5161290322580645,
+              "corners": 31,
+              "correct": 16,
+              "mean_regret": 0.3098189188723463
+            },
+            "unpriced_rescue": {
+              "accuracy": 0.6451612903225806,
+              "corners": 31,
+              "correct": 20,
+              "mean_regret": 0.1870316684883217
+            }
+          },
+          "scorable": {
+            "corners": 31,
+            "templates_all_four_corners": 7,
+            "templates_represented": 8
+          }
+        },
+        "excluded": {
+          "corners": 1,
+          "templates_all_four_corners": 0,
+          "templates_represented": 1
+        },
+        "qwen": {
+          "model": {
+            "accuracy": 0.3548387096774194,
+            "corners": 31,
+            "correct": 11,
+            "mean_regret": 0.6243388401473079
+          },
+          "paired_baselines": {
+            "always_early": {
+              "accuracy": 0.3870967741935484,
+              "corners": 31,
+              "correct": 12,
+              "mean_regret": 0.383354249133483
+            },
+            "always_wait": {
+              "accuracy": 0.6129032258064516,
+              "corners": 31,
+              "correct": 19,
+              "mean_regret": 0.840932878165741
+            },
+            "best_single_rescue": {
+              "accuracy": 1.0,
+              "corners": 31,
+              "correct": 31,
+              "mean_regret": 0
+            },
+            "earliest_notice": {
+              "accuracy": 0.5161290322580645,
+              "corners": 31,
+              "correct": 16,
+              "mean_regret": 0.5839187652625153
+            },
+            "early_success_only": {
+              "accuracy": 0.4516129032258065,
+              "corners": 31,
+              "correct": 14,
+              "mean_regret": 0.3186445717141282
+            },
+            "exact_rescue": {
+              "accuracy": 1.0,
+              "corners": 31,
+              "correct": 31,
+              "mean_regret": 0
+            },
+            "marginal_independence": {
+              "accuracy": 0.6451612903225806,
+              "corners": 31,
+              "correct": 20,
+              "mean_regret": 0.1764026362302572
+            },
+            "mechanism_ablated": {
+              "accuracy": 0.5161290322580645,
+              "corners": 31,
+              "correct": 16,
+              "mean_regret": 0.3098189188723463
+            },
+            "unpriced_rescue": {
+              "accuracy": 0.6451612903225806,
+              "corners": 31,
+              "correct": 20,
+              "mean_regret": 0.1870316684883217
+            }
+          },
+          "scorable": {
+            "corners": 31,
+            "templates_all_four_corners": 7,
+            "templates_represented": 8
+          }
+        },
+        "reference_early": 12
+      },
+      "0.10": {
+        "assigned": {
+          "corners": 31,
+          "templates_all_four_corners": 7,
+          "templates_represented": 8
+        },
+        "baselines": {
+          "always_early": {
+            "accuracy": 0.3870967741935484,
+            "corners": 31,
+            "correct": 12,
+            "mean_regret": 0.383354249133483
+          },
+          "always_wait": {
+            "accuracy": 0.6129032258064516,
+            "corners": 31,
+            "correct": 19,
+            "mean_regret": 0.840932878165741
+          },
+          "best_single_rescue": {
+            "accuracy": 1.0,
+            "corners": 31,
+            "correct": 31,
+            "mean_regret": 0
+          },
+          "earliest_notice": {
+            "accuracy": 0.5161290322580645,
+            "corners": 31,
+            "correct": 16,
+            "mean_regret": 0.5839187652625153
+          },
+          "early_success_only": {
+            "accuracy": 0.4516129032258065,
+            "corners": 31,
+            "correct": 14,
+            "mean_regret": 0.3186445717141282
+          },
+          "exact_rescue": {
+            "accuracy": 1.0,
+            "corners": 31,
+            "correct": 31,
+            "mean_regret": 0
+          },
+          "marginal_independence": {
+            "accuracy": 0.6451612903225806,
+            "corners": 31,
+            "correct": 20,
+            "mean_regret": 0.1764026362302572
+          },
+          "mechanism_ablated": {
+            "accuracy": 0.5161290322580645,
+            "corners": 31,
+            "correct": 16,
+            "mean_regret": 0.3098189188723463
+          },
+          "unpriced_rescue": {
+            "accuracy": 0.6451612903225806,
+            "corners": 31,
+            "correct": 20,
+            "mean_regret": 0.1870316684883217
+          }
+        },
+        "deepseek": {
+          "model": {
+            "accuracy": 0.4838709677419355,
+            "corners": 31,
+            "correct": 15,
+            "mean_regret": 0.6327312652625152
+          },
+          "paired_baselines": {
+            "always_early": {
+              "accuracy": 0.3870967741935484,
+              "corners": 31,
+              "correct": 12,
+              "mean_regret": 0.383354249133483
+            },
+            "always_wait": {
+              "accuracy": 0.6129032258064516,
+              "corners": 31,
+              "correct": 19,
+              "mean_regret": 0.840932878165741
+            },
+            "best_single_rescue": {
+              "accuracy": 1.0,
+              "corners": 31,
+              "correct": 31,
+              "mean_regret": 0
+            },
+            "earliest_notice": {
+              "accuracy": 0.5161290322580645,
+              "corners": 31,
+              "correct": 16,
+              "mean_regret": 0.5839187652625153
+            },
+            "early_success_only": {
+              "accuracy": 0.4516129032258065,
+              "corners": 31,
+              "correct": 14,
+              "mean_regret": 0.3186445717141282
+            },
+            "exact_rescue": {
+              "accuracy": 1.0,
+              "corners": 31,
+              "correct": 31,
+              "mean_regret": 0
+            },
+            "marginal_independence": {
+              "accuracy": 0.6451612903225806,
+              "corners": 31,
+              "correct": 20,
+              "mean_regret": 0.1764026362302572
+            },
+            "mechanism_ablated": {
+              "accuracy": 0.5161290322580645,
+              "corners": 31,
+              "correct": 16,
+              "mean_regret": 0.3098189188723463
+            },
+            "unpriced_rescue": {
+              "accuracy": 0.6451612903225806,
+              "corners": 31,
+              "correct": 20,
+              "mean_regret": 0.1870316684883217
+            }
+          },
+          "scorable": {
+            "corners": 31,
+            "templates_all_four_corners": 7,
+            "templates_represented": 8
+          }
+        },
+        "excluded": {
+          "corners": 1,
+          "templates_all_four_corners": 0,
+          "templates_represented": 1
+        },
+        "qwen": {
+          "model": {
+            "accuracy": 0.3548387096774194,
+            "corners": 31,
+            "correct": 11,
+            "mean_regret": 0.6243388401473079
+          },
+          "paired_baselines": {
+            "always_early": {
+              "accuracy": 0.3870967741935484,
+              "corners": 31,
+              "correct": 12,
+              "mean_regret": 0.383354249133483
+            },
+            "always_wait": {
+              "accuracy": 0.6129032258064516,
+              "corners": 31,
+              "correct": 19,
+              "mean_regret": 0.840932878165741
+            },
+            "best_single_rescue": {
+              "accuracy": 1.0,
+              "corners": 31,
+              "correct": 31,
+              "mean_regret": 0
+            },
+            "earliest_notice": {
+              "accuracy": 0.5161290322580645,
+              "corners": 31,
+              "correct": 16,
+              "mean_regret": 0.5839187652625153
+            },
+            "early_success_only": {
+              "accuracy": 0.4516129032258065,
+              "corners": 31,
+              "correct": 14,
+              "mean_regret": 0.3186445717141282
+            },
+            "exact_rescue": {
+              "accuracy": 1.0,
+              "corners": 31,
+              "correct": 31,
+              "mean_regret": 0
+            },
+            "marginal_independence": {
+              "accuracy": 0.6451612903225806,
+              "corners": 31,
+              "correct": 20,
+              "mean_regret": 0.1764026362302572
+            },
+            "mechanism_ablated": {
+              "accuracy": 0.5161290322580645,
+              "corners": 31,
+              "correct": 16,
+              "mean_regret": 0.3098189188723463
+            },
+            "unpriced_rescue": {
+              "accuracy": 0.6451612903225806,
+              "corners": 31,
+              "correct": 20,
+              "mean_regret": 0.1870316684883217
+            }
+          },
+          "scorable": {
+            "corners": 31,
+            "templates_all_four_corners": 7,
+            "templates_represented": 8
+          }
+        },
+        "reference_early": 12
+      },
+      "0.20": {
+        "assigned": {
+          "corners": 31,
+          "templates_all_four_corners": 7,
+          "templates_represented": 8
+        },
+        "baselines": {
+          "always_early": {
+            "accuracy": 0.3870967741935484,
+            "corners": 31,
+            "correct": 12,
+            "mean_regret": 0.383354249133483
+          },
+          "always_wait": {
+            "accuracy": 0.6129032258064516,
+            "corners": 31,
+            "correct": 19,
+            "mean_regret": 0.840932878165741
+          },
+          "best_single_rescue": {
+            "accuracy": 1.0,
+            "corners": 31,
+            "correct": 31,
+            "mean_regret": 0
+          },
+          "earliest_notice": {
+            "accuracy": 0.5161290322580645,
+            "corners": 31,
+            "correct": 16,
+            "mean_regret": 0.5839187652625153
+          },
+          "early_success_only": {
+            "accuracy": 0.4516129032258065,
+            "corners": 31,
+            "correct": 14,
+            "mean_regret": 0.3186445717141282
+          },
+          "exact_rescue": {
+            "accuracy": 1.0,
+            "corners": 31,
+            "correct": 31,
+            "mean_regret": 0
+          },
+          "marginal_independence": {
+            "accuracy": 0.6451612903225806,
+            "corners": 31,
+            "correct": 20,
+            "mean_regret": 0.1764026362302572
+          },
+          "mechanism_ablated": {
+            "accuracy": 0.5161290322580645,
+            "corners": 31,
+            "correct": 16,
+            "mean_regret": 0.3098189188723463
+          },
+          "unpriced_rescue": {
+            "accuracy": 0.6451612903225806,
+            "corners": 31,
+            "correct": 20,
+            "mean_regret": 0.1870316684883217
+          }
+        },
+        "deepseek": {
+          "model": {
+            "accuracy": 0.4838709677419355,
+            "corners": 31,
+            "correct": 15,
+            "mean_regret": 0.6327312652625152
+          },
+          "paired_baselines": {
+            "always_early": {
+              "accuracy": 0.3870967741935484,
+              "corners": 31,
+              "correct": 12,
+              "mean_regret": 0.383354249133483
+            },
+            "always_wait": {
+              "accuracy": 0.6129032258064516,
+              "corners": 31,
+              "correct": 19,
+              "mean_regret": 0.840932878165741
+            },
+            "best_single_rescue": {
+              "accuracy": 1.0,
+              "corners": 31,
+              "correct": 31,
+              "mean_regret": 0
+            },
+            "earliest_notice": {
+              "accuracy": 0.5161290322580645,
+              "corners": 31,
+              "correct": 16,
+              "mean_regret": 0.5839187652625153
+            },
+            "early_success_only": {
+              "accuracy": 0.4516129032258065,
+              "corners": 31,
+              "correct": 14,
+              "mean_regret": 0.3186445717141282
+            },
+            "exact_rescue": {
+              "accuracy": 1.0,
+              "corners": 31,
+              "correct": 31,
+              "mean_regret": 0
+            },
+            "marginal_independence": {
+              "accuracy": 0.6451612903225806,
+              "corners": 31,
+              "correct": 20,
+              "mean_regret": 0.1764026362302572
+            },
+            "mechanism_ablated": {
+              "accuracy": 0.5161290322580645,
+              "corners": 31,
+              "correct": 16,
+              "mean_regret": 0.3098189188723463
+            },
+            "unpriced_rescue": {
+              "accuracy": 0.6451612903225806,
+              "corners": 31,
+              "correct": 20,
+              "mean_regret": 0.1870316684883217
+            }
+          },
+          "scorable": {
+            "corners": 31,
+            "templates_all_four_corners": 7,
+            "templates_represented": 8
+          }
+        },
+        "excluded": {
+          "corners": 1,
+          "templates_all_four_corners": 0,
+          "templates_represented": 1
+        },
+        "qwen": {
+          "model": {
+            "accuracy": 0.3548387096774194,
+            "corners": 31,
+            "correct": 11,
+            "mean_regret": 0.6243388401473079
+          },
+          "paired_baselines": {
+            "always_early": {
+              "accuracy": 0.3870967741935484,
+              "corners": 31,
+              "correct": 12,
+              "mean_regret": 0.383354249133483
+            },
+            "always_wait": {
+              "accuracy": 0.6129032258064516,
+              "corners": 31,
+              "correct": 19,
+              "mean_regret": 0.840932878165741
+            },
+            "best_single_rescue": {
+              "accuracy": 1.0,
+              "corners": 31,
+              "correct": 31,
+              "mean_regret": 0
+            },
+            "earliest_notice": {
+              "accuracy": 0.5161290322580645,
+              "corners": 31,
+              "correct": 16,
+              "mean_regret": 0.5839187652625153
+            },
+            "early_success_only": {
+              "accuracy": 0.4516129032258065,
+              "corners": 31,
+              "correct": 14,
+              "mean_regret": 0.3186445717141282
+            },
+            "exact_rescue": {
+              "accuracy": 1.0,
+              "corners": 31,
+              "correct": 31,
+              "mean_regret": 0
+            },
+            "marginal_independence": {
+              "accuracy": 0.6451612903225806,
+              "corners": 31,
+              "correct": 20,
+              "mean_regret": 0.1764026362302572
+            },
+            "mechanism_ablated": {
+              "accuracy": 0.5161290322580645,
+              "corners": 31,
+              "correct": 16,
+              "mean_regret": 0.3098189188723463
+            },
+            "unpriced_rescue": {
+              "accuracy": 0.6451612903225806,
+              "corners": 31,
+              "correct": 20,
+              "mean_regret": 0.1870316684883217
+            }
+          },
+          "scorable": {
+            "corners": 31,
+            "templates_all_four_corners": 7,
+            "templates_represented": 8
+          }
+        },
+        "reference_early": 12
+      }
+    }
+  },
+  "inclusion": "Absolute exact expected utility difference at least the displayed threshold."
+}

@@ -1,0 +1,1146 @@
+{
+  "scope": "Post hoc single-case supplemental replay",
+  "time_unit": "simulated event tick",
+  "trace_line_one_based": 1201,
+  "case": "holdout:sequential_receiver_need:00",
+  "backend": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+  "regime": "low",
+  "policy": "targeted",
+  "slot_starts": [
+    6,
+    13,
+    20,
+    28
+  ],
+  "baseline_matches_original_trace_and_metrics": true,
+  "arms": [
+    {
+      "arm": "baseline",
+      "delayed_packet": null,
+      "extra_delivery_ticks": 0,
+      "order_arrival_tick": 10,
+      "commit_accepted": true,
+      "receipted_order": {
+        "accepted": true
+      },
+      "first_ordered_slot_start_tick": 13,
+      "gross_value": 53,
+      "handoff_cost": 9,
+      "net_value": 44,
+      "assignment": "ABBB",
+      "moves": 3,
+      "idle_slots": 1,
+      "rejected_transfers": 0,
+      "messages": 5,
+      "bytes": 496,
+      "locked_attempts": 0,
+      "locked_moves": 0,
+      "cache_hits": 1,
+      "events": [
+        {
+          "tick": 0,
+          "event": "notice",
+          "user": "A",
+          "revision": 0,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 0,
+          "event": "notice",
+          "user": "B",
+          "revision": 0,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 3,
+          "event": "notice",
+          "user": "A",
+          "revision": 1,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 3,
+          "event": "public_revision",
+          "user": "A",
+          "revision": 1,
+          "bytes": 7
+        },
+        {
+          "tick": 3,
+          "event": "send",
+          "sender": "A",
+          "receiver": "B",
+          "kind": "direct_query",
+          "bytes": 117,
+          "payload": {
+            "user": "A",
+            "revision": 1,
+            "quote": {
+              "values": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "max_transfer": 4,
+              "keep": 0,
+              "expiry": 26
+            }
+          }
+        },
+        {
+          "tick": 4,
+          "event": "receive",
+          "sender": "A",
+          "receiver": "B",
+          "kind": "direct_query"
+        },
+        {
+          "tick": 4,
+          "event": "cache_sync",
+          "user": "A",
+          "revision": 1
+        },
+        {
+          "tick": 4,
+          "event": "send",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "direct_reply",
+          "bytes": 117,
+          "payload": {
+            "user": "B",
+            "revision": 0,
+            "quote": {
+              "values": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "max_transfer": 0,
+              "keep": 0,
+              "expiry": 26
+            }
+          }
+        },
+        {
+          "tick": 5,
+          "event": "receive",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "direct_reply"
+        },
+        {
+          "tick": 6,
+          "event": "start",
+          "slot": 0,
+          "owner": "A",
+          "occupied": false
+        },
+        {
+          "tick": 9,
+          "event": "notice",
+          "user": "B",
+          "revision": 1,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 9,
+          "event": "public_revision",
+          "user": "B",
+          "revision": 1,
+          "bytes": 7
+        },
+        {
+          "tick": 9,
+          "event": "send",
+          "sender": "B",
+          "receiver": "ledger",
+          "kind": "transfer_order",
+          "bytes": 106,
+          "payload": {
+            "slots": [
+              1,
+              2,
+              3
+            ],
+            "versions": {
+              "A": 1,
+              "B": 1
+            },
+            "expected": {
+              "1": "A",
+              "2": "A",
+              "3": "A"
+            }
+          }
+        },
+        {
+          "tick": 9,
+          "event": "send",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "cache_push",
+          "bytes": 119,
+          "payload": {
+            "user": "B",
+            "revision": 1,
+            "quote": {
+              "values": [
+                16,
+                18,
+                19,
+                16
+              ],
+              "max_transfer": 2,
+              "keep": 0,
+              "expiry": 26
+            }
+          }
+        },
+        {
+          "tick": 10,
+          "event": "receive",
+          "sender": "B",
+          "receiver": "ledger",
+          "kind": "transfer_order"
+        },
+        {
+          "tick": 10,
+          "event": "commit",
+          "accepted": true,
+          "slots": [
+            1,
+            2,
+            3
+          ],
+          "versions": {
+            "A": 1,
+            "B": 1
+          },
+          "role": "B"
+        },
+        {
+          "tick": 10,
+          "event": "send",
+          "sender": "ledger",
+          "receiver": "B",
+          "kind": "receipt",
+          "bytes": 37,
+          "payload": {
+            "accepted": true
+          }
+        },
+        {
+          "tick": 10,
+          "event": "receive",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "cache_push"
+        },
+        {
+          "tick": 10,
+          "event": "cache_sync",
+          "user": "B",
+          "revision": 1
+        },
+        {
+          "tick": 11,
+          "event": "receive",
+          "sender": "ledger",
+          "receiver": "B",
+          "kind": "receipt"
+        },
+        {
+          "tick": 13,
+          "event": "start",
+          "slot": 1,
+          "owner": "B",
+          "occupied": true
+        },
+        {
+          "tick": 20,
+          "event": "start",
+          "slot": 2,
+          "owner": "B",
+          "occupied": true
+        },
+        {
+          "tick": 28,
+          "event": "start",
+          "slot": 3,
+          "owner": "B",
+          "occupied": true
+        }
+      ]
+    },
+    {
+      "arm": "direct_reply_plus_3",
+      "delayed_packet": {
+        "tick": 4,
+        "event": "send",
+        "sender": "B",
+        "receiver": "A",
+        "kind": "direct_reply",
+        "bytes": 117,
+        "payload": {
+          "user": "B",
+          "revision": 0,
+          "quote": {
+            "values": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max_transfer": 0,
+            "keep": 0,
+            "expiry": 26
+          }
+        }
+      },
+      "extra_delivery_ticks": 3,
+      "order_arrival_tick": 10,
+      "commit_accepted": true,
+      "receipted_order": {
+        "accepted": true
+      },
+      "first_ordered_slot_start_tick": 13,
+      "gross_value": 53,
+      "handoff_cost": 9,
+      "net_value": 44,
+      "assignment": "ABBB",
+      "moves": 3,
+      "idle_slots": 1,
+      "rejected_transfers": 0,
+      "messages": 5,
+      "bytes": 496,
+      "locked_attempts": 0,
+      "locked_moves": 0,
+      "cache_hits": 1,
+      "events": [
+        {
+          "tick": 0,
+          "event": "notice",
+          "user": "A",
+          "revision": 0,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 0,
+          "event": "notice",
+          "user": "B",
+          "revision": 0,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 3,
+          "event": "notice",
+          "user": "A",
+          "revision": 1,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 3,
+          "event": "public_revision",
+          "user": "A",
+          "revision": 1,
+          "bytes": 7
+        },
+        {
+          "tick": 3,
+          "event": "send",
+          "sender": "A",
+          "receiver": "B",
+          "kind": "direct_query",
+          "bytes": 117,
+          "payload": {
+            "user": "A",
+            "revision": 1,
+            "quote": {
+              "values": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "max_transfer": 4,
+              "keep": 0,
+              "expiry": 26
+            }
+          }
+        },
+        {
+          "tick": 4,
+          "event": "receive",
+          "sender": "A",
+          "receiver": "B",
+          "kind": "direct_query"
+        },
+        {
+          "tick": 4,
+          "event": "cache_sync",
+          "user": "A",
+          "revision": 1
+        },
+        {
+          "tick": 4,
+          "event": "send",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "direct_reply",
+          "bytes": 117,
+          "payload": {
+            "user": "B",
+            "revision": 0,
+            "quote": {
+              "values": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "max_transfer": 0,
+              "keep": 0,
+              "expiry": 26
+            }
+          }
+        },
+        {
+          "tick": 6,
+          "event": "start",
+          "slot": 0,
+          "owner": "A",
+          "occupied": false
+        },
+        {
+          "tick": 8,
+          "event": "receive",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "direct_reply"
+        },
+        {
+          "tick": 9,
+          "event": "notice",
+          "user": "B",
+          "revision": 1,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 9,
+          "event": "public_revision",
+          "user": "B",
+          "revision": 1,
+          "bytes": 7
+        },
+        {
+          "tick": 9,
+          "event": "send",
+          "sender": "B",
+          "receiver": "ledger",
+          "kind": "transfer_order",
+          "bytes": 106,
+          "payload": {
+            "slots": [
+              1,
+              2,
+              3
+            ],
+            "versions": {
+              "A": 1,
+              "B": 1
+            },
+            "expected": {
+              "1": "A",
+              "2": "A",
+              "3": "A"
+            }
+          }
+        },
+        {
+          "tick": 9,
+          "event": "send",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "cache_push",
+          "bytes": 119,
+          "payload": {
+            "user": "B",
+            "revision": 1,
+            "quote": {
+              "values": [
+                16,
+                18,
+                19,
+                16
+              ],
+              "max_transfer": 2,
+              "keep": 0,
+              "expiry": 26
+            }
+          }
+        },
+        {
+          "tick": 10,
+          "event": "receive",
+          "sender": "B",
+          "receiver": "ledger",
+          "kind": "transfer_order"
+        },
+        {
+          "tick": 10,
+          "event": "commit",
+          "accepted": true,
+          "slots": [
+            1,
+            2,
+            3
+          ],
+          "versions": {
+            "A": 1,
+            "B": 1
+          },
+          "role": "B"
+        },
+        {
+          "tick": 10,
+          "event": "send",
+          "sender": "ledger",
+          "receiver": "B",
+          "kind": "receipt",
+          "bytes": 37,
+          "payload": {
+            "accepted": true
+          }
+        },
+        {
+          "tick": 10,
+          "event": "receive",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "cache_push"
+        },
+        {
+          "tick": 10,
+          "event": "cache_sync",
+          "user": "B",
+          "revision": 1
+        },
+        {
+          "tick": 11,
+          "event": "receive",
+          "sender": "ledger",
+          "receiver": "B",
+          "kind": "receipt"
+        },
+        {
+          "tick": 13,
+          "event": "start",
+          "slot": 1,
+          "owner": "B",
+          "occupied": true
+        },
+        {
+          "tick": 20,
+          "event": "start",
+          "slot": 2,
+          "owner": "B",
+          "occupied": true
+        },
+        {
+          "tick": 28,
+          "event": "start",
+          "slot": 3,
+          "owner": "B",
+          "occupied": true
+        }
+      ]
+    },
+    {
+      "arm": "transfer_order_plus_2",
+      "delayed_packet": {
+        "tick": 9,
+        "event": "send",
+        "sender": "B",
+        "receiver": "ledger",
+        "kind": "transfer_order",
+        "bytes": 106,
+        "payload": {
+          "slots": [
+            1,
+            2,
+            3
+          ],
+          "versions": {
+            "A": 1,
+            "B": 1
+          },
+          "expected": {
+            "1": "A",
+            "2": "A",
+            "3": "A"
+          }
+        }
+      },
+      "extra_delivery_ticks": 2,
+      "order_arrival_tick": 12,
+      "commit_accepted": true,
+      "receipted_order": {
+        "accepted": true
+      },
+      "first_ordered_slot_start_tick": 13,
+      "gross_value": 53,
+      "handoff_cost": 9,
+      "net_value": 44,
+      "assignment": "ABBB",
+      "moves": 3,
+      "idle_slots": 1,
+      "rejected_transfers": 0,
+      "messages": 5,
+      "bytes": 496,
+      "locked_attempts": 0,
+      "locked_moves": 0,
+      "cache_hits": 1,
+      "events": [
+        {
+          "tick": 0,
+          "event": "notice",
+          "user": "A",
+          "revision": 0,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 0,
+          "event": "notice",
+          "user": "B",
+          "revision": 0,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 3,
+          "event": "notice",
+          "user": "A",
+          "revision": 1,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 3,
+          "event": "public_revision",
+          "user": "A",
+          "revision": 1,
+          "bytes": 7
+        },
+        {
+          "tick": 3,
+          "event": "send",
+          "sender": "A",
+          "receiver": "B",
+          "kind": "direct_query",
+          "bytes": 117,
+          "payload": {
+            "user": "A",
+            "revision": 1,
+            "quote": {
+              "values": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "max_transfer": 4,
+              "keep": 0,
+              "expiry": 26
+            }
+          }
+        },
+        {
+          "tick": 4,
+          "event": "receive",
+          "sender": "A",
+          "receiver": "B",
+          "kind": "direct_query"
+        },
+        {
+          "tick": 4,
+          "event": "cache_sync",
+          "user": "A",
+          "revision": 1
+        },
+        {
+          "tick": 4,
+          "event": "send",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "direct_reply",
+          "bytes": 117,
+          "payload": {
+            "user": "B",
+            "revision": 0,
+            "quote": {
+              "values": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "max_transfer": 0,
+              "keep": 0,
+              "expiry": 26
+            }
+          }
+        },
+        {
+          "tick": 5,
+          "event": "receive",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "direct_reply"
+        },
+        {
+          "tick": 6,
+          "event": "start",
+          "slot": 0,
+          "owner": "A",
+          "occupied": false
+        },
+        {
+          "tick": 9,
+          "event": "notice",
+          "user": "B",
+          "revision": 1,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 9,
+          "event": "public_revision",
+          "user": "B",
+          "revision": 1,
+          "bytes": 7
+        },
+        {
+          "tick": 9,
+          "event": "send",
+          "sender": "B",
+          "receiver": "ledger",
+          "kind": "transfer_order",
+          "bytes": 106,
+          "payload": {
+            "slots": [
+              1,
+              2,
+              3
+            ],
+            "versions": {
+              "A": 1,
+              "B": 1
+            },
+            "expected": {
+              "1": "A",
+              "2": "A",
+              "3": "A"
+            }
+          }
+        },
+        {
+          "tick": 9,
+          "event": "send",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "cache_push",
+          "bytes": 119,
+          "payload": {
+            "user": "B",
+            "revision": 1,
+            "quote": {
+              "values": [
+                16,
+                18,
+                19,
+                16
+              ],
+              "max_transfer": 2,
+              "keep": 0,
+              "expiry": 26
+            }
+          }
+        },
+        {
+          "tick": 10,
+          "event": "receive",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "cache_push"
+        },
+        {
+          "tick": 10,
+          "event": "cache_sync",
+          "user": "B",
+          "revision": 1
+        },
+        {
+          "tick": 12,
+          "event": "receive",
+          "sender": "B",
+          "receiver": "ledger",
+          "kind": "transfer_order"
+        },
+        {
+          "tick": 12,
+          "event": "commit",
+          "accepted": true,
+          "slots": [
+            1,
+            2,
+            3
+          ],
+          "versions": {
+            "A": 1,
+            "B": 1
+          },
+          "role": "B"
+        },
+        {
+          "tick": 12,
+          "event": "send",
+          "sender": "ledger",
+          "receiver": "B",
+          "kind": "receipt",
+          "bytes": 37,
+          "payload": {
+            "accepted": true
+          }
+        },
+        {
+          "tick": 13,
+          "event": "start",
+          "slot": 1,
+          "owner": "B",
+          "occupied": true
+        },
+        {
+          "tick": 13,
+          "event": "receive",
+          "sender": "ledger",
+          "receiver": "B",
+          "kind": "receipt"
+        },
+        {
+          "tick": 20,
+          "event": "start",
+          "slot": 2,
+          "owner": "B",
+          "occupied": true
+        },
+        {
+          "tick": 28,
+          "event": "start",
+          "slot": 3,
+          "owner": "B",
+          "occupied": true
+        }
+      ]
+    },
+    {
+      "arm": "transfer_order_plus_3",
+      "delayed_packet": {
+        "tick": 9,
+        "event": "send",
+        "sender": "B",
+        "receiver": "ledger",
+        "kind": "transfer_order",
+        "bytes": 106,
+        "payload": {
+          "slots": [
+            1,
+            2,
+            3
+          ],
+          "versions": {
+            "A": 1,
+            "B": 1
+          },
+          "expected": {
+            "1": "A",
+            "2": "A",
+            "3": "A"
+          }
+        }
+      },
+      "extra_delivery_ticks": 3,
+      "order_arrival_tick": 13,
+      "commit_accepted": false,
+      "receipted_order": {
+        "accepted": false
+      },
+      "first_ordered_slot_start_tick": 13,
+      "gross_value": 0,
+      "handoff_cost": 0,
+      "net_value": 0,
+      "assignment": "AAAA",
+      "moves": 0,
+      "idle_slots": 4,
+      "rejected_transfers": 1,
+      "messages": 5,
+      "bytes": 497,
+      "locked_attempts": 1,
+      "locked_moves": 0,
+      "cache_hits": 1,
+      "events": [
+        {
+          "tick": 0,
+          "event": "notice",
+          "user": "A",
+          "revision": 0,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 0,
+          "event": "notice",
+          "user": "B",
+          "revision": 0,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 3,
+          "event": "notice",
+          "user": "A",
+          "revision": 1,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 3,
+          "event": "public_revision",
+          "user": "A",
+          "revision": 1,
+          "bytes": 7
+        },
+        {
+          "tick": 3,
+          "event": "send",
+          "sender": "A",
+          "receiver": "B",
+          "kind": "direct_query",
+          "bytes": 117,
+          "payload": {
+            "user": "A",
+            "revision": 1,
+            "quote": {
+              "values": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "max_transfer": 4,
+              "keep": 0,
+              "expiry": 26
+            }
+          }
+        },
+        {
+          "tick": 4,
+          "event": "receive",
+          "sender": "A",
+          "receiver": "B",
+          "kind": "direct_query"
+        },
+        {
+          "tick": 4,
+          "event": "cache_sync",
+          "user": "A",
+          "revision": 1
+        },
+        {
+          "tick": 4,
+          "event": "send",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "direct_reply",
+          "bytes": 117,
+          "payload": {
+            "user": "B",
+            "revision": 0,
+            "quote": {
+              "values": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "max_transfer": 0,
+              "keep": 0,
+              "expiry": 26
+            }
+          }
+        },
+        {
+          "tick": 5,
+          "event": "receive",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "direct_reply"
+        },
+        {
+          "tick": 6,
+          "event": "start",
+          "slot": 0,
+          "owner": "A",
+          "occupied": false
+        },
+        {
+          "tick": 9,
+          "event": "notice",
+          "user": "B",
+          "revision": 1,
+          "parse_ok": true,
+          "error": ""
+        },
+        {
+          "tick": 9,
+          "event": "public_revision",
+          "user": "B",
+          "revision": 1,
+          "bytes": 7
+        },
+        {
+          "tick": 9,
+          "event": "send",
+          "sender": "B",
+          "receiver": "ledger",
+          "kind": "transfer_order",
+          "bytes": 106,
+          "payload": {
+            "slots": [
+              1,
+              2,
+              3
+            ],
+            "versions": {
+              "A": 1,
+              "B": 1
+            },
+            "expected": {
+              "1": "A",
+              "2": "A",
+              "3": "A"
+            }
+          }
+        },
+        {
+          "tick": 9,
+          "event": "send",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "cache_push",
+          "bytes": 119,
+          "payload": {
+            "user": "B",
+            "revision": 1,
+            "quote": {
+              "values": [
+                16,
+                18,
+                19,
+                16
+              ],
+              "max_transfer": 2,
+              "keep": 0,
+              "expiry": 26
+            }
+          }
+        },
+        {
+          "tick": 10,
+          "event": "receive",
+          "sender": "B",
+          "receiver": "A",
+          "kind": "cache_push"
+        },
+        {
+          "tick": 10,
+          "event": "cache_sync",
+          "user": "B",
+          "revision": 1
+        },
+        {
+          "tick": 13,
+          "event": "start",
+          "slot": 1,
+          "owner": "A",
+          "occupied": false
+        },
+        {
+          "tick": 13,
+          "event": "receive",
+          "sender": "B",
+          "receiver": "ledger",
+          "kind": "transfer_order"
+        },
+        {
+          "tick": 13,
+          "event": "commit",
+          "accepted": false,
+          "slots": [
+            1,
+            2,
+            3
+          ],
+          "versions": {
+            "A": 1,
+            "B": 1
+          },
+          "role": "B"
+        },
+        {
+          "tick": 13,
+          "event": "send",
+          "sender": "ledger",
+          "receiver": "B",
+          "kind": "receipt",
+          "bytes": 38,
+          "payload": {
+            "accepted": false
+          }
+        },
+        {
+          "tick": 14,
+          "event": "receive",
+          "sender": "ledger",
+          "receiver": "B",
+          "kind": "receipt"
+        },
+        {
+          "tick": 20,
+          "event": "start",
+          "slot": 2,
+          "owner": "A",
+          "occupied": false
+        },
+        {
+          "tick": 28,
+          "event": "start",
+          "slot": 3,
+          "owner": "A",
+          "occupied": false
+        }
+      ]
+    }
+  ]
+}

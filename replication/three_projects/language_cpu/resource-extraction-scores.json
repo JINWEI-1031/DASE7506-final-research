@@ -1,0 +1,42 @@
+{
+  "dev": {
+    "unique_notices": 9,
+    "rules_exact": 9,
+    "calls": 9,
+    "input_tokens": 1866,
+    "output_tokens": 453,
+    "wall_seconds": 124.0172,
+    "model_json_object": 9,
+    "raw_exact_values": 3,
+    "raw_exact_max_transfer": 9,
+    "raw_exact_keep": 9,
+    "raw_exact_expiry": 9,
+    "model_valid": 6,
+    "model_exact": 3,
+    "model_exact_values": 3,
+    "model_exact_max_transfer": 6,
+    "model_exact_keep": 6,
+    "model_exact_expiry": 6,
+    "missing": 0
+  },
+  "holdout": {
+    "unique_notices": 30,
+    "rules_exact": 30,
+    "calls": 30,
+    "input_tokens": 6581,
+    "output_tokens": 1408,
+    "wall_seconds": 467.0514,
+    "model_json_object": 30,
+    "raw_exact_values": 4,
+    "raw_exact_max_transfer": 30,
+    "raw_exact_keep": 30,
+    "raw_exact_expiry": 30,
+    "model_valid": 28,
+    "model_exact": 4,
+    "model_exact_values": 4,
+    "model_exact_max_transfer": 28,
+    "model_exact_keep": 28,
+    "model_exact_expiry": 28,
+    "missing": 0
+  }
+}

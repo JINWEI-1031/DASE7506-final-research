@@ -1,0 +1,142 @@
+{
+  "pooled": {
+    "templates": 56,
+    "price_blind_cue_matches": 112,
+    "worlds": 112,
+    "paired_intervals": {
+      "joint_matched_minus_swapped": {
+        "mean": 0.00577232142857143,
+        "ci95": [
+          -0.03555803571428571,
+          0.04179241071428571
+        ]
+      },
+      "alignment_component": {
+        "mean": 0.0028861607142857152,
+        "ci95": [
+          -0.017779017857142854,
+          0.020896205357142855
+        ]
+      },
+      "common_action_shift_vs_marginal": {
+        "mean": 0.26831696428571433,
+        "ci95": [
+          0.1682547991071429,
+          0.3684443080357146
+        ]
+      },
+      "common_action_shift_vs_reference": {
+        "mean": 0.22989732142857147,
+        "ci95": [
+          0.1295837053571429,
+          0.3293799107142858
+        ]
+      }
+    }
+  },
+  "switch": {
+    "templates": 40,
+    "price_blind_cue_matches": 80,
+    "worlds": 80,
+    "paired_intervals": {
+      "joint_matched_minus_swapped": {
+        "mean": 0.00808125,
+        "ci95": [
+          -0.04978124999999999,
+          0.05915625
+        ]
+      },
+      "alignment_component": {
+        "mean": 0.004040625,
+        "ci95": [
+          -0.024890624999999996,
+          0.029578125
+        ]
+      },
+      "common_action_shift_vs_marginal": {
+        "mean": 0.10099375000000006,
+        "ci95": [
+          0.02838109375000002,
+          0.17452531250000008
+        ]
+      },
+      "common_action_shift_vs_reference": {
+        "mean": 0.10010625000000006,
+        "ci95": [
+          0.039264062500000044,
+          0.16350656250000004
+        ]
+      }
+    }
+  },
+  "wait_control": {
+    "templates": 8,
+    "price_blind_cue_matches": 16,
+    "worlds": 16,
+    "paired_intervals": {
+      "joint_matched_minus_swapped": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "alignment_component": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "common_action_shift_vs_marginal": {
+        "mean": -0.029374999999999984,
+        "ci95": [
+          -0.08812499999999995,
+          0.0
+        ]
+      },
+      "common_action_shift_vs_reference": {
+        "mean": -0.029374999999999984,
+        "ci95": [
+          -0.08812499999999995,
+          0.0
+        ]
+      }
+    }
+  },
+  "early_control": {
+    "templates": 8,
+    "price_blind_cue_matches": 16,
+    "worlds": 16,
+    "paired_intervals": {
+      "joint_matched_minus_swapped": {
+        "mean": 6.938893903907228e-18,
+        "ci95": [
+          0.0,
+          2.0816681711721685e-17
+        ]
+      },
+      "alignment_component": {
+        "mean": 6.938893903907228e-18,
+        "ci95": [
+          0.0,
+          2.0816681711721685e-17
+        ]
+      },
+      "common_action_shift_vs_marginal": {
+        "mean": 1.402625,
+        "ci95": [
+          0.8145,
+          1.9762499999999998
+        ]
+      },
+      "common_action_shift_vs_reference": {
+        "mean": 1.138125,
+        "ci95": [
+          0.5435000000000001,
+          1.7814999999999999
+        ]
+      }
+    }
+  }
+}

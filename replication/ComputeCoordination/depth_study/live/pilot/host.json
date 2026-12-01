@@ -1,0 +1,28 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+  "logical_cpus": 8,
+  "main_pid": 37896,
+  "clock": {
+    "implementation": "QueryPerformanceCounter()",
+    "monotonic": true,
+    "adjustable": false,
+    "resolution": 1e-07
+  },
+  "manifest_sha256": "ceefaf7ad052dc0ceb21393ceaafb9ec8d5227cc1ae516e849218a4770242b24",
+  "source_sha256": "6faef1f8e60fa5c674a82d33a113157f75ea38295cc39134147467818175e9b1",
+  "sessions": [
+    {
+      "block": 0,
+      "worker_pid": 7044,
+      "authority_pid": 21764,
+      "runtime_s": 4.9042774
+    },
+    {
+      "block": 1,
+      "worker_pid": 15888,
+      "authority_pid": 2364,
+      "runtime_s": 5.9783873
+    }
+  ]
+}

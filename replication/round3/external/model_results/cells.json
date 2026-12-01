@@ -1,0 +1,90 @@
+[
+  {
+    "scenario": "stakes_100",
+    "arm": "coordinator",
+    "prompt": "direct",
+    "episodes": 3,
+    "welfare_over_opt": 0.5160666666666667,
+    "dms_sent": 0,
+    "spent_tokens": 99920666.66666667,
+    "wasted_tokens": 31520666.666666668,
+    "met_jobs": 38
+  },
+  {
+    "scenario": "stakes_100",
+    "arm": "selective",
+    "prompt": "direct",
+    "episodes": 3,
+    "welfare_over_opt": 0.14163333333333333,
+    "dms_sent": 12,
+    "spent_tokens": 100000000,
+    "wasted_tokens": 76600000,
+    "met_jobs": 13
+  },
+  {
+    "scenario": "peq_brb_n4_69",
+    "arm": "coordinator",
+    "prompt": "direct",
+    "episodes": 3,
+    "welfare_over_opt": 0.0,
+    "dms_sent": 0,
+    "spent_tokens": 69000000,
+    "wasted_tokens": 69000000,
+    "met_jobs": 0
+  },
+  {
+    "scenario": "peq_brb_n4_69",
+    "arm": "selective",
+    "prompt": "direct",
+    "episodes": 3,
+    "welfare_over_opt": 0.0,
+    "dms_sent": 12,
+    "spent_tokens": 69000000,
+    "wasted_tokens": 69000000,
+    "met_jobs": 0
+  },
+  {
+    "scenario": "stakes_100",
+    "arm": "coordinator",
+    "prompt": "consequence",
+    "episodes": 3,
+    "welfare_over_opt": 0.5160666666666667,
+    "dms_sent": 0,
+    "spent_tokens": 99920666.66666667,
+    "wasted_tokens": 31520666.666666668,
+    "met_jobs": 38
+  },
+  {
+    "scenario": "stakes_100",
+    "arm": "selective",
+    "prompt": "consequence",
+    "episodes": 3,
+    "welfare_over_opt": 0.14163333333333333,
+    "dms_sent": 12,
+    "spent_tokens": 100000000,
+    "wasted_tokens": 76600000,
+    "met_jobs": 13
+  },
+  {
+    "scenario": "peq_brb_n4_69",
+    "arm": "coordinator",
+    "prompt": "consequence",
+    "episodes": 3,
+    "welfare_over_opt": 0.0,
+    "dms_sent": 0,
+    "spent_tokens": 69000000,
+    "wasted_tokens": 69000000,
+    "met_jobs": 0
+  },
+  {
+    "scenario": "peq_brb_n4_69",
+    "arm": "selective",
+    "prompt": "consequence",
+    "episodes": 3,
+    "welfare_over_opt": 0.0,
+    "dms_sent": 12,
+    "spent_tokens": 69000000,
+    "wasted_tokens": 69000000,
+    "met_jobs": 0
+  }
+]

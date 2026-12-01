@@ -1,0 +1,15 @@
+{
+  "frozen_at_utc": "2026-12-01T10:50:28.661567+00:00",
+  "sha256_lf": {
+    "../../deepseek_experiment/simulator.py": "7e12104dffdac45ea05ae223f5f9eb9257c7792509931999c43b34cb9c3313b9",
+    "../blinded_models/design.py": "dc2afb9a5496061da25b24832aaa9d8a1341279f8edbed75681b6d9d65166234",
+    "../blinded_models/retry.py": "188c876e11f7a7fcfb731ebaf4c774daded2fe231af6711b527a7dd960a21a41",
+    "../blinded_models/run.py": "72d1b91864498b096a0a28afd0653f4eee627526bd7e3d27a8c7c11f165d81b2",
+    "PROTOCOL.md": "ef44a63c01e3b47055081519ca5567d04b39c0a99c164c63dfae0e3ae9d27562",
+    "cohort_design.py": "5b65b9df1ea4f75f80cf0e52df085fc7b9784a75b5b733c212a39a0c0934dcea",
+    "collect_live.py": "26eb71b033294af7b42bc3197839d6f3158fba99199c070d179671b323eac858",
+    "requests.jsonl": "da7740a09547e95c4210446828f165b2bb8ea6a3654db4fecda202f4ecc01d5f",
+    "score.py": "4db64a18df2a68e757b546e7753001d98f41c3ca1d7f6b06b9a37dfed81d47e1",
+    "templates.jsonl": "86ad39a8c66ea67db83887a538fcc672f20f73064c437f32d48e863cea35cb6f"
+  }
+}

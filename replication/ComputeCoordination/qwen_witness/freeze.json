@@ -1,0 +1,93 @@
+{
+  "scope": "Post hoc single-case supplemental replay",
+  "case": "holdout:sequential_receiver_need:00",
+  "backend": "qwen_15b",
+  "regime": "low",
+  "policy": "targeted",
+  "capture_model": {
+    "name": "Qwen2.5-1.5B-Instruct-Q4_K_M",
+    "repository": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "original_files": {
+    "holdout": {
+      "path": "three_projects/resource/data/holdout.jsonl",
+      "sha256": "3d325e479908dc05cdb6f9cc36caa415466ff456938e71b476b492c39f196fcb"
+    },
+    "capture": {
+      "path": "three_projects/resource_scale/results/qwen25_15b_cpu_replay.jsonl",
+      "sha256": "16e0f661d55f7ed167c7c4c8c586c7ecb219b84d024fe42548936bde5c90b198"
+    },
+    "traces": {
+      "path": "three_projects/resource_seven/paired/traces.jsonl.gz",
+      "sha256": "5b671fb30400b4f5fcc959d38fcbde4f07038ce2dac142e219cad937eed341fb"
+    },
+    "cases": {
+      "path": "three_projects/resource_seven/paired/cases.csv",
+      "sha256": "6470f50704a8c8df02fa47700289b308342accd5ecbf2637b1fc089a299a320e"
+    },
+    "model_lock": {
+      "path": "three_projects/resource_scale/runtime-lock.json",
+      "sha256": "1be622785ae03741c00617e6fdc42e41ec666f1b180730bb5367750ad2fc5969"
+    },
+    "simulation": {
+      "path": "three_projects/resource/simulation.py",
+      "sha256": "9fad6160d5352f5d55fd121b07ef6637920fb7aa90b5764c22600d05992c814c"
+    },
+    "language": {
+      "path": "three_projects/resource/language.py",
+      "sha256": "4acbfe955e5fc8d858c58f94215b7eb9abb0007b81247a7e5b2b4f6546541a8e"
+    },
+    "scoring": {
+      "path": "three_projects/resource/scoring.py",
+      "sha256": "b8c6bdf808ff703490dacf4fd8e60d355b85952428aaee5545433703e3f405dc"
+    },
+    "cache_audit": {
+      "path": "three_projects/resource/cache_audit.py",
+      "sha256": "055ad237d3100d47873ac72c6dd6847a5f4a1d112ca3f3dfa6a112c624edcec9"
+    },
+    "holdout_freeze": {
+      "path": "three_projects/resource/data/freeze.json",
+      "sha256": "f7865533640513db512fb4ecd8e0f2217532dc6a69c2d0f3299239f31c03136d"
+    },
+    "original_budget_and_trial": {
+      "path": "three_projects/resource/run.py",
+      "sha256": "9b7798e47fe61b7fa19b2a88e098a80b98fa4fef317085a40b8c5ad76bb2f54b"
+    },
+    "original_qwen_protocol_freeze": {
+      "path": "three_projects/resource_scale/freeze.json",
+      "sha256": "bf480a36db80caf3fd26ac1446bb464a3c43426e033479b39dd6e3f63016282d"
+    },
+    "original_qwen_evaluation": {
+      "path": "three_projects/resource_scale/replay.py",
+      "sha256": "46e3f16dea76241504ec606d29a7fe1458dd050049628fa4fddb8840838c7427"
+    }
+  },
+  "fixture_lines_one_based": {
+    "holdout": 9,
+    "capture": [
+      10,
+      12,
+      16,
+      17
+    ],
+    "traces": 1201,
+    "cases": 1202
+  },
+  "bundled_files_sha256_normalized_lf": {
+    ".gitattributes": "962df7d2548a92876d22d937297978367eb289f45c141fec2c8d0bb0e4be6a7a",
+    "engine/cache_audit.py": "14e66012af7eff4e07f348a67ef64eae49055f0de49d5fe5b7d99d59e710c1bd",
+    "engine/language.py": "4acbfe955e5fc8d858c58f94215b7eb9abb0007b81247a7e5b2b4f6546541a8e",
+    "engine/scoring.py": "67cd6ac43312334e02f2bb8839ac898667917d0abeb402bbe021e4e0b542ac24",
+    "engine/simulation.py": "bcd046c25316cecf72b8b9340a39b34ec06ac90c126850c633d6243843672d72",
+    "expected.json": "e890ef02387ba2f9f2c40e6692b4ef4b643c26e1e856312ab914b88eb5558588",
+    "fixtures/baseline_metrics.csv": "5e8c9f09739174483e10a98d68c9f5057d7e8c993226e6bcb86edc07c8c9152b",
+    "fixtures/baseline_trace.json": "54abd983e175ed3f52ecac46e5fced00a6c329718ac82ba55956ed7b5c588017",
+    "fixtures/capture.jsonl": "04437cf40ec890b7babfb5949e8e2df12fa831f4e5af54447f13a4d95840e9ff",
+    "fixtures/case.json": "f94c02e7f29922090e5e7441ee9015c3d84cdf7fc8dc7dc26cbb8ecf71a92027",
+    "README.md": "113f99af0242c658479a1e535691a33d5ddf930cdf41b84ffebe4b3dbc39c5a3",
+    "replay.py": "6536c97a8c577bff6c048e6f538ab202da8a7f5ef958ff37d879b63532645311",
+    "test_witness.py": "1c39d0391342b8da6676fb7d74aee31fdb06053b78d4ec50fa794f49dfd7e075"
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "primary_capture": {
+    "capture_utc_min": "2026-12-01T05:20:17.735389+00:00",
+    "capture_utc_max": "2026-12-01T05:20:48.237052+00:00",
+    "models": {
+      "deepseek-flash": 144
+    },
+    "system_fingerprints": {
+      "bc19ba97cbe016479903222bb1578db6": 144
+    },
+    "response_id_count": 144,
+    "usage_sum": {
+      "completion_tokens": 720,
+      "prompt_cache_hit_tokens": 48000,
+      "prompt_cache_miss_tokens": 39000,
+      "prompt_tokens": 87000,
+      "total_tokens": 87720
+    }
+  },
+  "repeat_capture": {
+    "capture_utc_min": "2026-12-01T05:22:35.558194+00:00",
+    "capture_utc_max": "2026-12-01T05:23:15.876783+00:00",
+    "models": {
+      "deepseek-flash": 144
+    },
+    "system_fingerprints": {
+      "bc19ba97cbe016479903222bb1578db6": 144
+    },
+    "response_id_count": 144,
+    "usage_sum": {
+      "completion_tokens": 720,
+      "prompt_cache_hit_tokens": 55296,
+      "prompt_cache_miss_tokens": 31704,
+      "prompt_tokens": 87000,
+      "total_tokens": 87720
+    }
+  },
+  "provider_response_ids_shared": 0,
+  "provider_request_ids_primary_available": 0,
+  "provider_request_ids_repeat_available": 0,
+  "provider_request_ids_primary_distinct": 0,
+  "provider_request_ids_repeat_distinct": 0,
+  "provider_request_ids_shared": 0,
+  "groups": {
+    "pooled": {
+      "n": 144,
+      "agreement": 121,
+      "agreement_rate": 0.8402777777777778,
+      "transitions": [
+        {
+          "primary": "ask",
+          "repeat": "ask",
+          "count": 20
+        },
+        {
+          "primary": "ask",
+          "repeat": "wait",
+          "count": 5
+        },
+        {
+          "primary": "push",
+          "repeat": "push",
+          "count": 22
+        },
+        {
+          "primary": "push",
+          "repeat": "wait",
+          "count": 5
+        },
+        {
+          "primary": "wait",
+          "repeat": "ask",
+          "count": 8
+        },
+        {
+          "primary": "wait",
+          "repeat": "push",
+          "count": 5
+        },
+        {
+          "primary": "wait",
+          "repeat": "wait",
+          "count": 79
+        }
+      ],
+      "comparisons": {
+        "utility_delta": {
+          "mean": -0.006902777777777778,
+          "ci95": [
+            -0.04834270833333333,
+            0.036870486111111135
+          ]
+        },
+        "commit_delta": {
+          "mean": 0.006944444444444444,
+          "ci95": [
+            0.0,
+            0.020833333333333332
+          ]
+        }
+      },
+      "minimum_utility_delta": -0.86,
+      "maximum_utility_delta": 0.86,
+      "utility_improved": 11,
+      "utility_worsened": 12,
+      "utility_unchanged": 121,
+      "expected_regret_diagnostic": {
+        "primary": {
+          "mean_expected_regret": 0.11510030864197536,
+          "exact_action_agreement": 114,
+          "exact_action_agreement_rate": 0.7916666666666666,
+          "excess_early": 28,
+          "missed_early": 2
+        },
+        "repeat": {
+          "mean_expected_regret": 0.125900462962963,
+          "exact_action_agreement": 113,
+          "exact_action_agreement_rate": 0.7847222222222222,
+          "excess_early": 30,
+          "missed_early": 1
+        }
+      }
+    },
+    "receiver": {
+      "n": 72,
+      "agreement": 59,
+      "agreement_rate": 0.8194444444444444,
+      "transitions": [
+        {
+          "primary": "ask",
+          "repeat": "ask",
+          "count": 20
+        },
+        {
+          "primary": "ask",
+          "repeat": "wait",
+          "count": 5
+        },
+        {
+          "primary": "wait",
+          "repeat": "ask",
+          "count": 8
+        },
+        {
+          "primary": "wait",
+          "repeat": "wait",
+          "count": 39
+        }
+      ],
+      "comparisons": {
+        "utility_delta": {
+          "mean": -0.013805555555555555,
+          "ci95": [
+            -0.09555555555555556,
+            0.06426875000000018
+          ]
+        },
+        "commit_delta": {
+          "mean": 0.013888888888888888,
+          "ci95": [
+            0.0,
+            0.041666666666666664
+          ]
+        }
+      },
+      "minimum_utility_delta": -0.86,
+      "maximum_utility_delta": 0.86,
+      "utility_improved": 6,
+      "utility_worsened": 7,
+      "utility_unchanged": 59,
+      "expected_regret_diagnostic": {
+        "primary": {
+          "mean_expected_regret": 0.11630246913580249,
+          "exact_action_agreement": 60,
+          "exact_action_agreement_rate": 0.8333333333333334,
+          "excess_early": 12,
+          "missed_early": 0
+        },
+        "repeat": {
+          "mean_expected_regret": 0.14253240740740739,
+          "exact_action_agreement": 57,
+          "exact_action_agreement_rate": 0.7916666666666666,
+          "excess_early": 15,
+          "missed_early": 0
+        }
+      }
+    },
+    "owner": {
+      "n": 72,
+      "agreement": 62,
+      "agreement_rate": 0.8611111111111112,
+      "transitions": [
+        {
+          "primary": "push",
+          "repeat": "push",
+          "count": 22
+        },
+        {
+          "primary": "push",
+          "repeat": "wait",
+          "count": 5
+        },
+        {
+          "primary": "wait",
+          "repeat": "push",
+          "count": 5
+        },
+        {
+          "primary": "wait",
+          "repeat": "wait",
+          "count": 40
+        }
+      ],
+      "comparisons": {
+        "utility_delta": {
+          "mean": 0.0,
+          "ci95": [
+            -0.032638888888888884,
+            0.039166666666666655
+          ]
+        },
+        "commit_delta": {
+          "mean": 0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "minimum_utility_delta": -0.47,
+      "maximum_utility_delta": 0.47,
+      "utility_improved": 5,
+      "utility_worsened": 5,
+      "utility_unchanged": 62,
+      "expected_regret_diagnostic": {
+        "primary": {
+          "mean_expected_regret": 0.11389814814814815,
+          "exact_action_agreement": 54,
+          "exact_action_agreement_rate": 0.75,
+          "excess_early": 16,
+          "missed_early": 2
+        },
+        "repeat": {
+          "mean_expected_regret": 0.10926851851851853,
+          "exact_action_agreement": 56,
+          "exact_action_agreement_rate": 0.7777777777777778,
+          "excess_early": 15,
+          "missed_early": 1
+        }
+      }
+    }
+  }
+}

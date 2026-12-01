@@ -1,0 +1,33 @@
+{
+  "primary": {
+    "regime": "balanced_five",
+    "method": "adaptive16",
+    "baseline": "label_blind",
+    "differential_probe_cost": 10.644875,
+    "simple_payback_contracts": 3661,
+    "expected_gross": 0.002907752097800924,
+    "expected_gross_lo": 0.002362441905381941,
+    "expected_gross_hi": 0.0034933480342158566,
+    "expected_net": -0.007737122902199059,
+    "expected_net_lo": -0.008308673927589683,
+    "expected_net_hi": -0.007127809006076373,
+    "realized_net": -0.008670187499999992,
+    "realized_net_lo": -0.012131628124999995,
+    "realized_net_hi": -0.0053468755208333245
+  },
+  "primary_positive_lower_bound": false,
+  "heldout_contracts": 3840,
+  "unique_probes": 1280,
+  "regimes": [
+    "0",
+    "0.25",
+    "0.5",
+    "0.75",
+    "1",
+    "independent",
+    "site1_only"
+  ],
+  "horizon": 1000,
+  "frozen_fit_sha256": "4f048033f0250c32275358df374aa082cae0c22b67d046744ca5c59f51b280f0",
+  "protocol_sha256": "3ec8220155a6979a96c630c6cf953061022af9ed38b803b2258a1faf740d2769"
+}

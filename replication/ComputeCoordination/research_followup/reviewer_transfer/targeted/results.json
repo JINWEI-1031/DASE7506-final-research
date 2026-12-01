@@ -1,0 +1,1630 @@
+{
+  "assigned_provider_requests": 32,
+  "attempted_requests": 17,
+  "providers": {
+    "deepseek": {
+      "corners": [
+        {
+          "bin": "disagree",
+          "contract": "H55",
+          "corner": "00",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": 2.6835,
+            "wait": 2.4305
+          },
+          "expected_utility_observed": 2.6835,
+          "incremental_gain_early_minus_wait": 0.253,
+          "observed_action": "ask",
+          "packet_price": 0.803,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "wait",
+            "exact_joint": "ask",
+            "price_only": "ask"
+          },
+          "price_level": "original",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": 0.0,
+            "best_single_rescue": 0.2530000000000001,
+            "exact_joint": 0.0,
+            "price_only": 0.0
+          }
+        },
+        {
+          "bin": "agree",
+          "contract": "H55",
+          "corner": "01",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": 2.6835,
+            "wait": -0.598
+          },
+          "expected_utility_observed": 2.6835,
+          "incremental_gain_early_minus_wait": 3.2815,
+          "observed_action": "ask",
+          "packet_price": 0.803,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": true,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "ask",
+            "exact_joint": "ask",
+            "price_only": "ask"
+          },
+          "price_level": "original",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": 0.0,
+            "best_single_rescue": 0.0,
+            "exact_joint": 0.0,
+            "price_only": 0.0
+          }
+        },
+        {
+          "bin": "agree",
+          "contract": "H55",
+          "corner": "10",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": 2.6835,
+            "wait": -0.598
+          },
+          "expected_utility_observed": -0.598,
+          "incremental_gain_early_minus_wait": 3.2815,
+          "observed_action": "wait",
+          "packet_price": 0.803,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": true,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "ask",
+            "exact_joint": "ask",
+            "price_only": "ask"
+          },
+          "price_level": "original",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": -3.2815,
+            "best_single_rescue": -3.2815,
+            "exact_joint": -3.2815,
+            "price_only": -3.2815
+          }
+        },
+        {
+          "bin": "disagree",
+          "contract": "H55",
+          "corner": "11",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": 2.6835,
+            "wait": 2.4305
+          },
+          "expected_utility_observed": 2.4305,
+          "incremental_gain_early_minus_wait": 0.253,
+          "observed_action": "wait",
+          "packet_price": 0.803,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "wait",
+            "exact_joint": "ask",
+            "price_only": "ask"
+          },
+          "price_level": "original",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": -0.2530000000000001,
+            "best_single_rescue": 0.0,
+            "exact_joint": -0.2530000000000001,
+            "price_only": -0.2530000000000001
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H55",
+          "corner": "00",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": -9.4,
+            "wait": -4.945142857142857
+          },
+          "expected_utility_observed": -4.945142857142857,
+          "incremental_gain_early_minus_wait": -4.454857142857143,
+          "observed_action": "wait",
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": 4.4548571428571435,
+            "best_single_rescue": 0.0,
+            "exact_joint": 0.0,
+            "price_only": 0.0
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H55",
+          "corner": "01",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": -9.4,
+            "wait": -7.502857142857143
+          },
+          "expected_utility_observed": -9.4,
+          "incremental_gain_early_minus_wait": -1.8971428571428572,
+          "observed_action": "ask",
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": 0.0,
+            "best_single_rescue": -1.8971428571428577,
+            "exact_joint": -1.8971428571428577,
+            "price_only": -1.8971428571428577
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H55",
+          "corner": "10",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": -9.4,
+            "wait": -7.502857142857143
+          },
+          "expected_utility_observed": -7.502857142857143,
+          "incremental_gain_early_minus_wait": -1.8971428571428572,
+          "observed_action": "wait",
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": 1.8971428571428577,
+            "best_single_rescue": 0.0,
+            "exact_joint": 0.0,
+            "price_only": 0.0
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H55",
+          "corner": "11",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": -9.4,
+            "wait": -4.945142857142857
+          },
+          "expected_utility_observed": -4.945142857142857,
+          "incremental_gain_early_minus_wait": -4.454857142857143,
+          "observed_action": "wait",
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": 4.4548571428571435,
+            "best_single_rescue": 0.0,
+            "exact_joint": 0.0,
+            "price_only": 0.0
+          }
+        },
+        {
+          "bin": "agree",
+          "contract": "H56",
+          "corner": "00",
+          "early_action": "push",
+          "expected_utility": {
+            "push": 0.154,
+            "wait": -2.128
+          },
+          "expected_utility_observed": -2.128,
+          "incremental_gain_early_minus_wait": 2.282,
+          "observed_action": "wait",
+          "packet_price": 1.108,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": true,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "push",
+            "exact_joint": "push",
+            "price_only": "push"
+          },
+          "price_level": "original",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": -2.282,
+            "best_single_rescue": -2.282,
+            "exact_joint": -2.282,
+            "price_only": -2.282
+          }
+        },
+        {
+          "bin": "disagree",
+          "contract": "H56",
+          "corner": "01",
+          "early_action": "push",
+          "expected_utility": {
+            "push": 0.154,
+            "wait": -0.022
+          },
+          "expected_utility_observed": -0.022,
+          "incremental_gain_early_minus_wait": 0.176,
+          "observed_action": "wait",
+          "packet_price": 1.108,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "wait",
+            "exact_joint": "push",
+            "price_only": "push"
+          },
+          "price_level": "original",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": -0.176,
+            "best_single_rescue": 0.0,
+            "exact_joint": -0.176,
+            "price_only": -0.176
+          }
+        },
+        {
+          "bin": "disagree",
+          "contract": "H56",
+          "corner": "10",
+          "early_action": "push",
+          "expected_utility": {
+            "push": 0.154,
+            "wait": -0.022
+          },
+          "expected_utility_observed": -0.022,
+          "incremental_gain_early_minus_wait": 0.176,
+          "observed_action": "wait",
+          "packet_price": 1.108,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "wait",
+            "exact_joint": "push",
+            "price_only": "push"
+          },
+          "price_level": "original",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": -0.176,
+            "best_single_rescue": 0.0,
+            "exact_joint": -0.176,
+            "price_only": -0.176
+          }
+        },
+        {
+          "bin": "agree",
+          "contract": "H56",
+          "corner": "11",
+          "early_action": "push",
+          "expected_utility": {
+            "push": 0.154,
+            "wait": -2.128
+          },
+          "expected_utility_observed": -2.128,
+          "incremental_gain_early_minus_wait": 2.282,
+          "observed_action": "wait",
+          "packet_price": 1.108,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": true,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "push",
+            "exact_joint": "push",
+            "price_only": "push"
+          },
+          "price_level": "original",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": -2.282,
+            "best_single_rescue": -2.282,
+            "exact_joint": -2.282,
+            "price_only": -2.282
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H56",
+          "corner": "00",
+          "early_action": "push",
+          "expected_utility": {
+            "push": -8.36,
+            "wait": -8.074285714285715
+          },
+          "expected_utility_observed": -8.074285714285715,
+          "incremental_gain_early_minus_wait": -0.2857142857142857,
+          "observed_action": "wait",
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": 0.2857142857142847,
+            "best_single_rescue": 0.0,
+            "exact_joint": 0.0,
+            "price_only": 0.0
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H56",
+          "corner": "01",
+          "early_action": "push",
+          "expected_utility": {
+            "push": -8.36,
+            "wait": -6.373714285714286
+          },
+          "expected_utility_observed": -6.373714285714286,
+          "incremental_gain_early_minus_wait": -1.9862857142857142,
+          "observed_action": "wait",
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": 1.9862857142857138,
+            "best_single_rescue": 0.0,
+            "exact_joint": 0.0,
+            "price_only": 0.0
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H56",
+          "corner": "10",
+          "early_action": "push",
+          "expected_utility": {
+            "push": -8.36,
+            "wait": -6.373714285714286
+          },
+          "expected_utility_observed": -6.373714285714286,
+          "incremental_gain_early_minus_wait": -1.9862857142857142,
+          "observed_action": "wait",
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": 1.9862857142857138,
+            "best_single_rescue": 0.0,
+            "exact_joint": 0.0,
+            "price_only": 0.0
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H56",
+          "corner": "11",
+          "early_action": "push",
+          "expected_utility": {
+            "push": -8.36,
+            "wait": -8.074285714285715
+          },
+          "expected_utility_observed": -8.074285714285715,
+          "incremental_gain_early_minus_wait": -0.2857142857142857,
+          "observed_action": "wait",
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "scorable",
+          "utility_observed_minus_policy": {
+            "always_early": 0.2857142857142847,
+            "best_single_rescue": 0.0,
+            "exact_joint": 0.0,
+            "price_only": 0.0
+          }
+        }
+      ],
+      "groups": {
+        "agree": {
+          "assigned_corners": 4,
+          "observed_actions": {
+            "ask": 1,
+            "wait": 3
+          },
+          "policy_comparisons": {
+            "always_early": {
+              "mean_utility_observed_minus_policy_matched": -1.9613749999999999,
+              "observed_action_matches_policy": 1,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            },
+            "best_single_rescue": {
+              "mean_utility_observed_minus_policy_matched": -1.9613749999999999,
+              "observed_action_matches_policy": 1,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            },
+            "exact_joint": {
+              "mean_utility_observed_minus_policy_matched": -1.9613749999999999,
+              "observed_action_matches_policy": 1,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            },
+            "price_only": {
+              "mean_utility_observed_minus_policy_matched": -1.9613749999999999,
+              "observed_action_matches_policy": 1,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            }
+          },
+          "scorable_corners": 4,
+          "wrong_choices": [
+            {
+              "action": "wait",
+              "contract": "H55",
+              "corner": "10",
+              "oracle": "ask",
+              "price_level": "original",
+              "regret": 3.2815
+            },
+            {
+              "action": "wait",
+              "contract": "H56",
+              "corner": "00",
+              "oracle": "push",
+              "price_level": "original",
+              "regret": 2.282
+            },
+            {
+              "action": "wait",
+              "contract": "H56",
+              "corner": "11",
+              "oracle": "push",
+              "price_level": "original",
+              "regret": 2.282
+            }
+          ]
+        },
+        "all": {
+          "assigned_corners": 16,
+          "observed_actions": {
+            "ask": 3,
+            "wait": 13
+          },
+          "policy_comparisons": {
+            "always_early": {
+              "mean_utility_observed_minus_policy_matched": 0.43127232142857136,
+              "observed_action_matches_policy": 3,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            },
+            "best_single_rescue": {
+              "mean_utility_observed_minus_policy_matched": -0.5931026785714286,
+              "observed_action_matches_policy": 11,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 12
+            },
+            "exact_joint": {
+              "mean_utility_observed_minus_policy_matched": -0.6467276785714287,
+              "observed_action_matches_policy": 9,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 16
+            },
+            "price_only": {
+              "mean_utility_observed_minus_policy_matched": -0.6467276785714287,
+              "observed_action_matches_policy": 9,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 16
+            }
+          },
+          "scorable_corners": 16,
+          "wrong_choices": [
+            {
+              "action": "wait",
+              "contract": "H55",
+              "corner": "10",
+              "oracle": "ask",
+              "price_level": "original",
+              "regret": 3.2815
+            },
+            {
+              "action": "wait",
+              "contract": "H55",
+              "corner": "11",
+              "oracle": "ask",
+              "price_level": "original",
+              "regret": 0.2530000000000001
+            },
+            {
+              "action": "ask",
+              "contract": "H55",
+              "corner": "01",
+              "oracle": "wait",
+              "price_level": "high",
+              "regret": 1.8971428571428577
+            },
+            {
+              "action": "wait",
+              "contract": "H56",
+              "corner": "00",
+              "oracle": "push",
+              "price_level": "original",
+              "regret": 2.282
+            },
+            {
+              "action": "wait",
+              "contract": "H56",
+              "corner": "01",
+              "oracle": "push",
+              "price_level": "original",
+              "regret": 0.176
+            },
+            {
+              "action": "wait",
+              "contract": "H56",
+              "corner": "10",
+              "oracle": "push",
+              "price_level": "original",
+              "regret": 0.176
+            },
+            {
+              "action": "wait",
+              "contract": "H56",
+              "corner": "11",
+              "oracle": "push",
+              "price_level": "original",
+              "regret": 2.282
+            }
+          ]
+        },
+        "disagree": {
+          "assigned_corners": 4,
+          "observed_actions": {
+            "ask": 1,
+            "wait": 3
+          },
+          "policy_comparisons": {
+            "always_early": {
+              "mean_utility_observed_minus_policy_matched": -0.15125000000000002,
+              "observed_action_matches_policy": 1,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            },
+            "best_single_rescue": {
+              "mean_utility_observed_minus_policy_matched": 0.06325000000000003,
+              "observed_action_matches_policy": 3,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 0
+            },
+            "exact_joint": {
+              "mean_utility_observed_minus_policy_matched": -0.15125000000000002,
+              "observed_action_matches_policy": 1,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            },
+            "price_only": {
+              "mean_utility_observed_minus_policy_matched": -0.15125000000000002,
+              "observed_action_matches_policy": 1,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            }
+          },
+          "scorable_corners": 4,
+          "wrong_choices": [
+            {
+              "action": "wait",
+              "contract": "H55",
+              "corner": "11",
+              "oracle": "ask",
+              "price_level": "original",
+              "regret": 0.2530000000000001
+            },
+            {
+              "action": "wait",
+              "contract": "H56",
+              "corner": "01",
+              "oracle": "push",
+              "price_level": "original",
+              "regret": 0.176
+            },
+            {
+              "action": "wait",
+              "contract": "H56",
+              "corner": "10",
+              "oracle": "push",
+              "price_level": "original",
+              "regret": 0.176
+            }
+          ]
+        },
+        "high_price": {
+          "assigned_corners": 8,
+          "observed_actions": {
+            "ask": 1,
+            "wait": 7
+          },
+          "policy_comparisons": {
+            "always_early": {
+              "mean_utility_observed_minus_policy_matched": 1.9188571428571426,
+              "observed_action_matches_policy": 1,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 0
+            },
+            "best_single_rescue": {
+              "mean_utility_observed_minus_policy_matched": -0.2371428571428572,
+              "observed_action_matches_policy": 7,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            },
+            "exact_joint": {
+              "mean_utility_observed_minus_policy_matched": -0.2371428571428572,
+              "observed_action_matches_policy": 7,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            },
+            "price_only": {
+              "mean_utility_observed_minus_policy_matched": -0.2371428571428572,
+              "observed_action_matches_policy": 7,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            }
+          },
+          "scorable_corners": 8,
+          "wrong_choices": [
+            {
+              "action": "ask",
+              "contract": "H55",
+              "corner": "01",
+              "oracle": "wait",
+              "price_level": "high",
+              "regret": 1.8971428571428577
+            }
+          ]
+        },
+        "original": {
+          "assigned_corners": 8,
+          "observed_actions": {
+            "ask": 2,
+            "wait": 6
+          },
+          "policy_comparisons": {
+            "always_early": {
+              "mean_utility_observed_minus_policy_matched": -1.0563125,
+              "observed_action_matches_policy": 2,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            },
+            "best_single_rescue": {
+              "mean_utility_observed_minus_policy_matched": -0.9490624999999999,
+              "observed_action_matches_policy": 4,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            },
+            "exact_joint": {
+              "mean_utility_observed_minus_policy_matched": -1.0563125,
+              "observed_action_matches_policy": 2,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            },
+            "price_only": {
+              "mean_utility_observed_minus_policy_matched": -1.0563125,
+              "observed_action_matches_policy": 2,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            }
+          },
+          "scorable_corners": 8,
+          "wrong_choices": [
+            {
+              "action": "wait",
+              "contract": "H55",
+              "corner": "10",
+              "oracle": "ask",
+              "price_level": "original",
+              "regret": 3.2815
+            },
+            {
+              "action": "wait",
+              "contract": "H55",
+              "corner": "11",
+              "oracle": "ask",
+              "price_level": "original",
+              "regret": 0.2530000000000001
+            },
+            {
+              "action": "wait",
+              "contract": "H56",
+              "corner": "00",
+              "oracle": "push",
+              "price_level": "original",
+              "regret": 2.282
+            },
+            {
+              "action": "wait",
+              "contract": "H56",
+              "corner": "01",
+              "oracle": "push",
+              "price_level": "original",
+              "regret": 0.176
+            },
+            {
+              "action": "wait",
+              "contract": "H56",
+              "corner": "10",
+              "oracle": "push",
+              "price_level": "original",
+              "regret": 0.176
+            },
+            {
+              "action": "wait",
+              "contract": "H56",
+              "corner": "11",
+              "oracle": "push",
+              "price_level": "original",
+              "regret": 2.282
+            }
+          ]
+        }
+      },
+      "requested_model": "deepseek-flash",
+      "returned_model_counts": {
+        "deepseek-flash": 16
+      },
+      "terminal_statuses": {
+        "scorable": 16
+      }
+    },
+    "qwen": {
+      "corners": [
+        {
+          "bin": "disagree",
+          "contract": "H55",
+          "corner": "00",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": 2.6835,
+            "wait": 2.4305
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": 0.253,
+          "observed_action": null,
+          "packet_price": 0.803,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "wait",
+            "exact_joint": "ask",
+            "price_only": "ask"
+          },
+          "price_level": "original",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "agree",
+          "contract": "H55",
+          "corner": "01",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": 2.6835,
+            "wait": -0.598
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": 3.2815,
+          "observed_action": null,
+          "packet_price": 0.803,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": true,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "ask",
+            "exact_joint": "ask",
+            "price_only": "ask"
+          },
+          "price_level": "original",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "agree",
+          "contract": "H55",
+          "corner": "10",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": 2.6835,
+            "wait": -0.598
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": 3.2815,
+          "observed_action": null,
+          "packet_price": 0.803,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": true,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "ask",
+            "exact_joint": "ask",
+            "price_only": "ask"
+          },
+          "price_level": "original",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "disagree",
+          "contract": "H55",
+          "corner": "11",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": 2.6835,
+            "wait": 2.4305
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": 0.253,
+          "observed_action": null,
+          "packet_price": 0.803,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "wait",
+            "exact_joint": "ask",
+            "price_only": "ask"
+          },
+          "price_level": "original",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H55",
+          "corner": "00",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": -9.4,
+            "wait": -4.945142857142857
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": -4.454857142857143,
+          "observed_action": null,
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H55",
+          "corner": "01",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": -9.4,
+            "wait": -7.502857142857143
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": -1.8971428571428572,
+          "observed_action": null,
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H55",
+          "corner": "10",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": -9.4,
+            "wait": -7.502857142857143
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": -1.8971428571428572,
+          "observed_action": null,
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H55",
+          "corner": "11",
+          "early_action": "ask",
+          "expected_utility": {
+            "ask": -9.4,
+            "wait": -4.945142857142857
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": -4.454857142857143,
+          "observed_action": null,
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "ask",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "agree",
+          "contract": "H56",
+          "corner": "00",
+          "early_action": "push",
+          "expected_utility": {
+            "push": 0.154,
+            "wait": -2.128
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": 2.282,
+          "observed_action": null,
+          "packet_price": 1.108,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": true,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "push",
+            "exact_joint": "push",
+            "price_only": "push"
+          },
+          "price_level": "original",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "disagree",
+          "contract": "H56",
+          "corner": "01",
+          "early_action": "push",
+          "expected_utility": {
+            "push": 0.154,
+            "wait": -0.022
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": 0.176,
+          "observed_action": null,
+          "packet_price": 1.108,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "wait",
+            "exact_joint": "push",
+            "price_only": "push"
+          },
+          "price_level": "original",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "disagree",
+          "contract": "H56",
+          "corner": "10",
+          "early_action": "push",
+          "expected_utility": {
+            "push": 0.154,
+            "wait": -0.022
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": 0.176,
+          "observed_action": null,
+          "packet_price": 1.108,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "wait",
+            "exact_joint": "push",
+            "price_only": "push"
+          },
+          "price_level": "original",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "agree",
+          "contract": "H56",
+          "corner": "11",
+          "early_action": "push",
+          "expected_utility": {
+            "push": 0.154,
+            "wait": -2.128
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": 2.282,
+          "observed_action": null,
+          "packet_price": 1.108,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": true,
+            "exact_joint": true,
+            "price_only": true
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "push",
+            "exact_joint": "push",
+            "price_only": "push"
+          },
+          "price_level": "original",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H56",
+          "corner": "00",
+          "early_action": "push",
+          "expected_utility": {
+            "push": -8.36,
+            "wait": -8.074285714285715
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": -0.2857142857142857,
+          "observed_action": null,
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H56",
+          "corner": "01",
+          "early_action": "push",
+          "expected_utility": {
+            "push": -8.36,
+            "wait": -6.373714285714286
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": -1.9862857142857142,
+          "observed_action": null,
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "transport_error",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H56",
+          "corner": "10",
+          "early_action": "push",
+          "expected_utility": {
+            "push": -8.36,
+            "wait": -6.373714285714286
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": -1.9862857142857142,
+          "observed_action": null,
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        },
+        {
+          "bin": "high_price",
+          "contract": "H56",
+          "corner": "11",
+          "early_action": "push",
+          "expected_utility": {
+            "push": -8.36,
+            "wait": -8.074285714285715
+          },
+          "expected_utility_observed": null,
+          "incremental_gain_early_minus_wait": -0.2857142857142857,
+          "observed_action": null,
+          "packet_price": 3,
+          "policies": {
+            "always_early": true,
+            "best_single_rescue": false,
+            "exact_joint": false,
+            "price_only": false
+          },
+          "policy_actions": {
+            "always_early": "push",
+            "best_single_rescue": "wait",
+            "exact_joint": "wait",
+            "price_only": "wait"
+          },
+          "price_level": "high",
+          "provider_status": "missing",
+          "utility_observed_minus_policy": {
+            "always_early": null,
+            "best_single_rescue": null,
+            "exact_joint": null,
+            "price_only": null
+          }
+        }
+      ],
+      "groups": {
+        "agree": {
+          "assigned_corners": 4,
+          "observed_actions": {},
+          "policy_comparisons": {
+            "always_early": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            },
+            "best_single_rescue": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            },
+            "exact_joint": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            },
+            "price_only": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            }
+          },
+          "scorable_corners": 0,
+          "wrong_choices": []
+        },
+        "all": {
+          "assigned_corners": 16,
+          "observed_actions": {},
+          "policy_comparisons": {
+            "always_early": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            },
+            "best_single_rescue": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 12
+            },
+            "exact_joint": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 16
+            },
+            "price_only": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 16
+            }
+          },
+          "scorable_corners": 0,
+          "wrong_choices": []
+        },
+        "disagree": {
+          "assigned_corners": 4,
+          "observed_actions": {},
+          "policy_comparisons": {
+            "always_early": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            },
+            "best_single_rescue": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 0
+            },
+            "exact_joint": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            },
+            "price_only": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            }
+          },
+          "scorable_corners": 0,
+          "wrong_choices": []
+        },
+        "high_price": {
+          "assigned_corners": 8,
+          "observed_actions": {},
+          "policy_comparisons": {
+            "always_early": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 0
+            },
+            "best_single_rescue": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            },
+            "exact_joint": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            },
+            "price_only": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            }
+          },
+          "scorable_corners": 0,
+          "wrong_choices": []
+        },
+        "original": {
+          "assigned_corners": 8,
+          "observed_actions": {},
+          "policy_comparisons": {
+            "always_early": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            },
+            "best_single_rescue": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 4
+            },
+            "exact_joint": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            },
+            "price_only": {
+              "mean_utility_observed_minus_policy_matched": null,
+              "observed_action_matches_policy": 0,
+              "observed_matches_policy_on_every_assigned_corner": false,
+              "policy_correct_corners_all_assigned": 8
+            }
+          },
+          "scorable_corners": 0,
+          "wrong_choices": []
+        }
+      },
+      "requested_model": "qwen3.8-flash",
+      "returned_model_counts": {},
+      "terminal_statuses": {
+        "missing": 15,
+        "transport_error": 1
+      }
+    }
+  },
+  "selected_templates": [
+    "H55",
+    "H56"
+  ],
+  "sha256": {
+    "attempts.jsonl": "fad82f06f2ca8b0b14e7d31d3fcd588469ef36de977f9252d69f2dee75d59f3d",
+    "freeze.json": "1bc4f1c004d3cc49fe08f63c5a706f6b8b2dbbe9982ade08306bba58389d3d12",
+    "provider_records.jsonl": "3529422564d748e1598d599c74f3e8aeb79498eeb574f0e4879bd582d83de16a",
+    "requests.jsonl": "2f5570ce0cf6d30a93c87db4fec962a5970bd6bfa71d6fd51552dfc9e55fe82b"
+  },
+  "terminal_records": 17
+}

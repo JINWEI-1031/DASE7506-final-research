@@ -1,0 +1,58 @@
+{
+  "method": "Point estimates use archived aggregate counts. Block intervals use the separate raw-trace replay.",
+  "holdout_probes": 52989,
+  "primary_price_hundredths": 20,
+  "checked_contrasts": {
+    "real_order": {
+      "20": {
+        "versus": "rate",
+        "difference_per_probe": -0.002842099303629055,
+        "holdout_weeks": 27
+      },
+      "5": {
+        "versus": "recency",
+        "difference_per_probe": 0.0009709562361999644,
+        "holdout_weeks": 27
+      },
+      "10": {
+        "versus": "rate",
+        "difference_per_probe": -0.002496744607371343,
+        "holdout_weeks": 27
+      }
+    },
+    "calendar_stratified_shuffle_refit": {
+      "20": {
+        "versus": "calendar",
+        "difference_per_probe": -0.007280756383400329,
+        "holdout_weeks": 27
+      },
+      "5": {
+        "versus": "early",
+        "difference_per_probe": 2.8307761988366487e-06,
+        "holdout_weeks": 27
+      },
+      "10": {
+        "versus": "early",
+        "difference_per_probe": 0.001794712110060579,
+        "holdout_weeks": 27
+      }
+    },
+    "calendar_stratified_shuffle_fixed_actions": {
+      "20": {
+        "versus": "rate",
+        "difference_per_probe": -0.0030685613995357535,
+        "holdout_weeks": 27
+      },
+      "5": {
+        "versus": "recency",
+        "difference_per_probe": -0.002350487837098271,
+        "holdout_weeks": 27
+      },
+      "10": {
+        "versus": "rate",
+        "difference_per_probe": 0.0037309630300628414,
+        "holdout_weeks": 27
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "python": "3.11.4",
+  "server": {
+    "version": "llama.cpp b12864 (2924a0e26)",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12864/llama-b12864-bin-win-cpu-x64.zip",
+    "zip_sha256": "758fc7c4e1d1e80e5657367c4327673045972b1d92687c6293889577c01261f0",
+    "executable": "llama-b12864/llama-server.exe",
+    "executable_sha256": "b19e12d274271e9d9aa0a868dcb19167e9a9fffe1e7cdede76051ba82ecdbb13"
+  },
+  "model": {
+    "name": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+    "repository": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "filename": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "bytes": 491400032,
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+  }
+}

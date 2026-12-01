@@ -1,0 +1,613 @@
+{
+  "bounds_derivation": "The four masses must be x, .5-x, .5-x, x for 0 <= x <= .5.",
+  "masses_in_pair_order": {
+    "aligned": [
+      0.5,
+      0,
+      0,
+      0.5
+    ],
+    "anti_aligned": [
+      0,
+      0.5,
+      0.5,
+      0
+    ],
+    "independent": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ]
+  },
+  "net_delta": {
+    "aligned": 0.3229999999999998,
+    "anti_aligned": -0.47000000000000014,
+    "independent": -0.07350000000000018
+  },
+  "observation": {
+    "exercise_cost": 1,
+    "fallback_query_tick": 6,
+    "forecast": {
+      "authorization": [
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          10,
+          1
+        ]
+      ],
+      "fallback_quote_delay": [
+        2
+      ],
+      "immediate_quote_delay": [
+        2,
+        6
+      ],
+      "revision_tick": [
+        null
+      ]
+    },
+    "gross_value": 3,
+    "horizon": 10,
+    "receiver_has_current_quote": false,
+    "seat": "owner",
+    "work_ticks": 1
+  },
+  "pairs": [
+    {
+      "delta": 1.1159999999999997,
+      "early": {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 3,
+        "gain": 2,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "quote",
+            "path": "push",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 4,
+            "event": "auth",
+            "time": 1
+          },
+          {
+            "closes": 4,
+            "event": "authorization_received",
+            "time": 1
+          },
+          {
+            "event": "quote_received",
+            "path": "push",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 6
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 6,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          }
+        ],
+        "total_packets": 5,
+        "value": 3
+      },
+      "rescue": 1,
+      "task": {
+        "case": "P0",
+        "client": 0,
+        "closes": 4,
+        "cluster": 0,
+        "early_delay": 1,
+        "exercise": 1,
+        "fallback": 6,
+        "fallback_delay": 2,
+        "horizon": 10,
+        "notice": 1,
+        "opens": 1,
+        "origin": 0,
+        "primed": false,
+        "push_delay": 2,
+        "revision": -1,
+        "value": 3,
+        "work": 1
+      },
+      "wait": {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 4,
+            "event": "auth",
+            "time": 1
+          },
+          {
+            "closes": 4,
+            "event": "authorization_received",
+            "time": 1
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 6
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 6,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      }
+    },
+    {
+      "delta": -0.4700000000000001,
+      "early": {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 3,
+        "gain": 2,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "quote",
+            "path": "push",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 10,
+            "event": "auth",
+            "time": 1
+          },
+          {
+            "closes": 10,
+            "event": "authorization_received",
+            "time": 1
+          },
+          {
+            "event": "quote_received",
+            "path": "push",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 2,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 3,
+            "version": 0
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 6
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 6,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          }
+        ],
+        "total_packets": 5,
+        "value": 3
+      },
+      "rescue": 0,
+      "task": {
+        "case": "P0",
+        "client": 0,
+        "closes": 10,
+        "cluster": 0,
+        "early_delay": 1,
+        "exercise": 1,
+        "fallback": 6,
+        "fallback_delay": 2,
+        "horizon": 10,
+        "notice": 1,
+        "opens": 1,
+        "origin": 0,
+        "primed": false,
+        "push_delay": 2,
+        "revision": -1,
+        "value": 3,
+        "work": 1
+      },
+      "wait": {
+        "bytes": 272,
+        "exercise": 1,
+        "finished": 9,
+        "gain": 2,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 10,
+            "event": "auth",
+            "time": 1
+          },
+          {
+            "closes": 10,
+            "event": "authorization_received",
+            "time": 1
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 6
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 6,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 9,
+            "version": 0
+          }
+        ],
+        "total_packets": 4,
+        "value": 3
+      }
+    },
+    {
+      "delta": -0.4700000000000002,
+      "early": {
+        "bytes": 328,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "quote",
+            "path": "push",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 4,
+            "event": "auth",
+            "time": 1
+          },
+          {
+            "closes": 4,
+            "event": "authorization_received",
+            "time": 1
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 6
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 6,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "push",
+            "time": 6,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          }
+        ],
+        "total_packets": 4,
+        "value": 0
+      },
+      "rescue": 0,
+      "task": {
+        "case": "P0",
+        "client": 0,
+        "closes": 4,
+        "cluster": 0,
+        "early_delay": 1,
+        "exercise": 1,
+        "fallback": 6,
+        "fallback_delay": 2,
+        "horizon": 10,
+        "notice": 1,
+        "opens": 1,
+        "origin": 0,
+        "primed": false,
+        "push_delay": 6,
+        "revision": -1,
+        "value": 3,
+        "work": 1
+      },
+      "wait": {
+        "bytes": 208,
+        "exercise": 0,
+        "finished": null,
+        "gain": 0,
+        "packets": {
+          "auth": 1,
+          "commit": 0,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 4,
+            "event": "auth",
+            "time": 1
+          },
+          {
+            "closes": 4,
+            "event": "authorization_received",
+            "time": 1
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 6
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 6,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          }
+        ],
+        "total_packets": 3,
+        "value": 0
+      }
+    },
+    {
+      "delta": -0.4700000000000001,
+      "early": {
+        "bytes": 392,
+        "exercise": 1,
+        "finished": 7,
+        "gain": 2,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 2,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "event": "quote",
+            "path": "push",
+            "time": 0,
+            "version": 0
+          },
+          {
+            "closes": 10,
+            "event": "auth",
+            "time": 1
+          },
+          {
+            "closes": 10,
+            "event": "authorization_received",
+            "time": 1
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 6
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 6,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "push",
+            "time": 6,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 6,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 7,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          }
+        ],
+        "total_packets": 5,
+        "value": 3
+      },
+      "rescue": 0,
+      "task": {
+        "case": "P0",
+        "client": 0,
+        "closes": 10,
+        "cluster": 0,
+        "early_delay": 1,
+        "exercise": 1,
+        "fallback": 6,
+        "fallback_delay": 2,
+        "horizon": 10,
+        "notice": 1,
+        "opens": 1,
+        "origin": 0,
+        "primed": false,
+        "push_delay": 6,
+        "revision": -1,
+        "value": 3,
+        "work": 1
+      },
+      "wait": {
+        "bytes": 272,
+        "exercise": 1,
+        "finished": 9,
+        "gain": 2,
+        "packets": {
+          "auth": 1,
+          "commit": 1,
+          "query": 1,
+          "quote": 1,
+          "revise": 0
+        },
+        "timeline": [
+          {
+            "closes": 10,
+            "event": "auth",
+            "time": 1
+          },
+          {
+            "closes": 10,
+            "event": "authorization_received",
+            "time": 1
+          },
+          {
+            "event": "query",
+            "path": "fallback",
+            "time": 6
+          },
+          {
+            "event": "quote",
+            "path": "fallback",
+            "time": 6,
+            "version": 0
+          },
+          {
+            "event": "quote_received",
+            "path": "fallback",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "start",
+            "time": 8,
+            "version": 0
+          },
+          {
+            "event": "commit",
+            "time": 9,
+            "version": 0
+          }
+        ],
+        "total_packets": 4,
+        "value": 3
+      }
+    }
+  ],
+  "sharp_net_bounds": [
+    -0.47000000000000014,
+    0.3229999999999998
+  ],
+  "sharp_rescue_bounds": [
+    0.0,
+    0.5
+  ]
+}

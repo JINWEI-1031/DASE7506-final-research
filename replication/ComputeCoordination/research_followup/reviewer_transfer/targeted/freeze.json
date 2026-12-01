@@ -1,0 +1,13 @@
+{
+  "frozen_at_utc": "2026-12-01T11:22:32.243761+00:00",
+  "sha256_lf": {
+    "../freeze.json": "4ca786d76148a5085246e432e3a438be36cd6affdb38104b835ab5c153fe66cf",
+    "../margin_sensitivity.py": "56aea6750f4ba91619304b60754ac0b8e8da74d2db237da1546dd506b2b41b3e",
+    "../reproduce.py": "c5c3088514551b76970a5b68312788fd5de911b5df3aff7c95cff671fae9883d",
+    "../score_heldout.py": "efe6149677a9956558d665f74652aac9aae489e7a5bb0dd326a3245d5c42e991",
+    "../scoring_amendment.json": "10062df1fe807d67f37412882ca5442bd24ff79f1b16c4163219cf685b8b6350",
+    "PROTOCOL.md": "0ec290915ab8a6775c502d0da548c15a070f2eb205ec4acbfe5ff8a8d7e58ef3",
+    "requests.jsonl": "2f5570ce0cf6d30a93c87db4fec962a5970bd6bfa71d6fd51552dfc9e55fe82b",
+    "study.py": "b68252824102715d265bf962b0214c026361b9799e332771360738109eb1af12"
+  }
+}

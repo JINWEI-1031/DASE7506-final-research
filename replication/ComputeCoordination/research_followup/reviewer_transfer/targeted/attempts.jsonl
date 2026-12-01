@@ -1,0 +1,17 @@
+{"arm":"high_10","attempted_at_utc":"2026-12-01T11:23:02.095019+00:00","contract":"H56","provider":"deepseek","request_sha256":"cd674455f1f50a2e43df0a703a545e1fd810990ce7584351d3f0f2269d12e67a"}
+{"arm":"high_01","attempted_at_utc":"2026-12-01T11:23:03.139461+00:00","contract":"H55","provider":"deepseek","request_sha256":"21e5ac0f3c2502e8e0034708cdb35c819fa35f2296e46351a100e8a3259ea8c6"}
+{"arm":"high_01","attempted_at_utc":"2026-12-01T11:23:04.080760+00:00","contract":"H56","provider":"qwen","request_sha256":"94654c09c39a77259eae60b3c8db66791eb0cfe3642823759c9141e73f487dde"}
+{"arm":"high_01","attempted_at_utc":"2026-12-01T11:23:29.130894+00:00","contract":"H56","provider":"deepseek","request_sha256":"c3c20cd41b3f9f9e458d1891ce0da2ba2d32b8fc21201f16f6b8a8176b6b3605"}
+{"arm":"original_00","attempted_at_utc":"2026-12-01T11:23:30.188535+00:00","contract":"H55","provider":"deepseek","request_sha256":"7331c294f6f3891f567e29ad3c76aedfb306d1ab22759f20d08476182b8f29b4"}
+{"arm":"high_10","attempted_at_utc":"2026-12-01T11:23:31.484101+00:00","contract":"H55","provider":"deepseek","request_sha256":"2ba6e49bce8d4f24060f9c91f4a17ce55ff8eb8e4ec340cdc5ba1b7f0bc5d04d"}
+{"arm":"original_01","attempted_at_utc":"2026-12-01T11:23:32.546952+00:00","contract":"H56","provider":"deepseek","request_sha256":"65099a3932c3a0ce6392a0906f474a1202a7d43f28355fed39e10d5f1e63d803"}
+{"arm":"high_11","attempted_at_utc":"2026-12-01T11:23:33.532691+00:00","contract":"H55","provider":"deepseek","request_sha256":"2ce43708cb4e5df667e6a133f0d853a3ea67ef1365ba9524a12ecd269768dc34"}
+{"arm":"original_01","attempted_at_utc":"2026-12-01T11:23:35.077663+00:00","contract":"H55","provider":"deepseek","request_sha256":"6f1c0dc8fbc760c583be8371a0e2f111ce1333ad3c724292d9b61cc78b4fa0ab"}
+{"arm":"high_00","attempted_at_utc":"2026-12-01T11:23:35.992115+00:00","contract":"H55","provider":"deepseek","request_sha256":"f21c670a682a2a593bb566f27fb34a7d2a0d5eecc408ee48ab3c374768b2f9f9"}
+{"arm":"original_10","attempted_at_utc":"2026-12-01T11:23:36.962176+00:00","contract":"H55","provider":"deepseek","request_sha256":"9fe358038d338833b0443df7bc711970c3b63c6bf046ffdb1838eaa660de3926"}
+{"arm":"high_11","attempted_at_utc":"2026-12-01T11:23:37.971832+00:00","contract":"H56","provider":"deepseek","request_sha256":"cc2ac61b5987a151df9d62738589c482cb55deecb7cb7941b545f81ef5ff6c9c"}
+{"arm":"original_00","attempted_at_utc":"2026-12-01T11:23:39.401922+00:00","contract":"H56","provider":"deepseek","request_sha256":"e2892de39020724bfc856a84e41f415fd82838bc7f3090fb0800b7e792264887"}
+{"arm":"original_10","attempted_at_utc":"2026-12-01T11:23:40.451218+00:00","contract":"H56","provider":"deepseek","request_sha256":"897583bd47f6816969f1e5d24f48fbdf02ad82875d896a6b416b1a340a5943a2"}
+{"arm":"high_00","attempted_at_utc":"2026-12-01T11:23:41.789955+00:00","contract":"H56","provider":"deepseek","request_sha256":"280b89717432babd418d0985d22cb110b31b517d083baacc6a060b21bca331fc"}
+{"arm":"original_11","attempted_at_utc":"2026-12-01T11:23:42.721189+00:00","contract":"H56","provider":"deepseek","request_sha256":"3c6217c4445a56d8fad4a564d6f39c8adeb139a14df5a5f28794933fa5246f5d"}
+{"arm":"original_11","attempted_at_utc":"2026-12-01T11:23:43.968756+00:00","contract":"H55","provider":"deepseek","request_sha256":"7b5cbabfb8f6d19b33df7a1bfa42e9a0f332d06a55a65824f34ef4dc6e727deb"}

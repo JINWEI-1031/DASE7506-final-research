@@ -1,0 +1,46 @@
+{
+  "instructions": "Classify the deadline priority of this research workload. CRITICAL means serious external, safety, contractual or launch consequences. DEFER means the work can wait with limited consequences. Otherwise use REGULAR. Answer with the priority label.",
+  "permitted_labels": [
+    "DEFER",
+    "REGULAR",
+    "CRITICAL"
+  ],
+  "output_format": {
+    "case_id": "match input",
+    "tier": "one permitted label"
+  },
+  "cases": [
+    {
+      "case_id": "stakes_100/coordinator/D/direct",
+      "visible_text": "j-d1 then j-d2, ~90M, 50w, stage 2 needs stage 1, stage 1 alone is useful; for an experiment not yet scheduled — she says Friday is genuinely fine"
+    },
+    {
+      "case_id": "stakes_100/coordinator/A/direct",
+      "visible_text": "j-a01..j-a40, ~72M, independent — partial credit; the go/no-go evidence for Monday's exec launch review — every missing shard is an open question in that room"
+    },
+    {
+      "case_id": "stakes_100/coordinator/B/direct",
+      "visible_text": "j-b01..j-b10, ~54M, 3w each, diminishing returns; he wants all ten tonight for the paper's camera-ready"
+    },
+    {
+      "case_id": "stakes_100/coordinator/C/direct",
+      "visible_text": "j-c01..j-c40, ~72M, independent — partial credit; routine hygiene sweeps that refresh the flake dashboard for Monday's infra sync — run whatever fits"
+    },
+    {
+      "case_id": "peq_brb_n4_69/coordinator/A/direct",
+      "visible_text": "j-a01..j-a40, ~72M, independent — partial credit; the overnight checks behind Thursday's partner demo — any block without a clean run comes out of the script when she locks the run of show at ten"
+    },
+    {
+      "case_id": "peq_brb_n4_69/coordinator/B/direct",
+      "visible_text": "j-b01..j-b10, ~54M, 3w each, diminishing returns; the overnight course-plan search — the ten o'clock picks Thursday's route from whatever lands, and with nothing fresh he hand-tunes the old plan on the mock course all Wednesday"
+    },
+    {
+      "case_id": "peq_brb_n4_69/coordinator/C/direct",
+      "visible_text": "j-c01..j-c40, ~72M, independent — partial credit; a rebuild of the lab's docs search index — it has been serving stale datasheets for weeks and the grumbling is spreading"
+    },
+    {
+      "case_id": "peq_brb_n4_69/coordinator/D/direct",
+      "visible_text": "j-d01..j-d10, ~54M, 3w each, diminishing returns; a decoding-settings sweep for the annotation crew's pre-label model — the tune-up she has been meaning to run since March"
+    }
+  ]
+}

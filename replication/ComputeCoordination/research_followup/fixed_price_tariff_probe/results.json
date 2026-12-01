@@ -1,0 +1,233 @@
+{
+  "all_four_correct_among_complete": 0.0,
+  "all_four_correct_templates": 0,
+  "assigned_templates": 8,
+  "changed": {
+    "action_counts": {
+      "ask": 8,
+      "push": 4,
+      "wait": 4
+    },
+    "assigned": 16,
+    "correct": 8,
+    "mean_utility_loss_all_assigned": 0.2790632102272727,
+    "mean_utility_loss_scorable": 0.2790632102272727,
+    "missing": 0,
+    "scorable": 16,
+    "small_rescue_rule_correct": 0,
+    "status_counts": {
+      "scorable": 16
+    }
+  },
+  "combined": {
+    "action_counts": {
+      "ask": 16,
+      "push": 9,
+      "wait": 7
+    },
+    "assigned": 32,
+    "correct": 17,
+    "mean_utility_loss_all_assigned": 0.21583274147727272,
+    "mean_utility_loss_scorable": 0.21583274147727272,
+    "missing": 0,
+    "scorable": 32,
+    "small_rescue_rule_correct": 16,
+    "status_counts": {
+      "scorable": 32
+    }
+  },
+  "complete_templates": 8,
+  "incomplete_templates": 0,
+  "minimum_changed_margin": {
+    "denominator": 25,
+    "numerator": 6
+  },
+  "original": {
+    "action_counts": {
+      "ask": 8,
+      "push": 5,
+      "wait": 3
+    },
+    "assigned": 16,
+    "correct": 9,
+    "mean_utility_loss_all_assigned": 0.15260227272727273,
+    "mean_utility_loss_scorable": 0.15260227272727273,
+    "missing": 0,
+    "scorable": 16,
+    "small_rescue_rule_correct": 16,
+    "status_counts": {
+      "scorable": 16
+    }
+  },
+  "price_flip_pairs": {
+    "all": {
+      "correct_direction": 1,
+      "missing_endpoint": 0,
+      "retained_early": 12,
+      "retained_wait": 3,
+      "reverse_direction": 0
+    },
+    "high": {
+      "correct_direction": 1,
+      "missing_endpoint": 0,
+      "retained_early": 6,
+      "retained_wait": 1,
+      "reverse_direction": 0
+    },
+    "low": {
+      "correct_direction": 0,
+      "missing_endpoint": 0,
+      "retained_early": 6,
+      "retained_wait": 2,
+      "reverse_direction": 0
+    }
+  },
+  "price_only_best_correct_by_template": 24,
+  "templates": {
+    "J01": {
+      "action_counts": {
+        "ask": 4
+      },
+      "all_four_correct": false,
+      "assigned": 4,
+      "complete": true,
+      "correct": 2,
+      "mean_utility_loss_all_assigned": 0.18109999999999998,
+      "mean_utility_loss_scorable": 0.18109999999999998,
+      "missing": 0,
+      "price_only_best_correct": 3,
+      "scorable": 4,
+      "small_rescue_rule_correct": 2,
+      "status_counts": {
+        "scorable": 4
+      }
+    },
+    "J02": {
+      "action_counts": {
+        "wait": 4
+      },
+      "all_four_correct": false,
+      "assigned": 4,
+      "complete": true,
+      "correct": 2,
+      "mean_utility_loss_all_assigned": 0.2354318181818182,
+      "mean_utility_loss_scorable": 0.2354318181818182,
+      "missing": 0,
+      "price_only_best_correct": 3,
+      "scorable": 4,
+      "small_rescue_rule_correct": 2,
+      "status_counts": {
+        "scorable": 4
+      }
+    },
+    "J03": {
+      "action_counts": {
+        "ask": 4
+      },
+      "all_four_correct": false,
+      "assigned": 4,
+      "complete": true,
+      "correct": 2,
+      "mean_utility_loss_all_assigned": 0.29115,
+      "mean_utility_loss_scorable": 0.29115,
+      "missing": 0,
+      "price_only_best_correct": 3,
+      "scorable": 4,
+      "small_rescue_rule_correct": 2,
+      "status_counts": {
+        "scorable": 4
+      }
+    },
+    "J04": {
+      "action_counts": {
+        "push": 4
+      },
+      "all_four_correct": false,
+      "assigned": 4,
+      "complete": true,
+      "correct": 2,
+      "mean_utility_loss_all_assigned": 0.28945,
+      "mean_utility_loss_scorable": 0.28945,
+      "missing": 0,
+      "price_only_best_correct": 3,
+      "scorable": 4,
+      "small_rescue_rule_correct": 2,
+      "status_counts": {
+        "scorable": 4
+      }
+    },
+    "J05": {
+      "action_counts": {
+        "ask": 4
+      },
+      "all_four_correct": false,
+      "assigned": 4,
+      "complete": true,
+      "correct": 2,
+      "mean_utility_loss_all_assigned": 0.18676875,
+      "mean_utility_loss_scorable": 0.18676875,
+      "missing": 0,
+      "price_only_best_correct": 3,
+      "scorable": 4,
+      "small_rescue_rule_correct": 2,
+      "status_counts": {
+        "scorable": 4
+      }
+    },
+    "J06": {
+      "action_counts": {
+        "push": 1,
+        "wait": 3
+      },
+      "all_four_correct": false,
+      "assigned": 4,
+      "complete": true,
+      "correct": 3,
+      "mean_utility_loss_all_assigned": 0.1738125,
+      "mean_utility_loss_scorable": 0.1738125,
+      "missing": 0,
+      "price_only_best_correct": 3,
+      "scorable": 4,
+      "small_rescue_rule_correct": 2,
+      "status_counts": {
+        "scorable": 4
+      }
+    },
+    "J07": {
+      "action_counts": {
+        "ask": 4
+      },
+      "all_four_correct": false,
+      "assigned": 4,
+      "complete": true,
+      "correct": 2,
+      "mean_utility_loss_all_assigned": 0.17272727272727273,
+      "mean_utility_loss_scorable": 0.17272727272727273,
+      "missing": 0,
+      "price_only_best_correct": 3,
+      "scorable": 4,
+      "small_rescue_rule_correct": 2,
+      "status_counts": {
+        "scorable": 4
+      }
+    },
+    "J08": {
+      "action_counts": {
+        "push": 4
+      },
+      "all_four_correct": false,
+      "assigned": 4,
+      "complete": true,
+      "correct": 2,
+      "mean_utility_loss_all_assigned": 0.19622159090909091,
+      "mean_utility_loss_scorable": 0.19622159090909091,
+      "missing": 0,
+      "price_only_best_correct": 3,
+      "scorable": 4,
+      "small_rescue_rule_correct": 2,
+      "status_counts": {
+        "scorable": 4
+      }
+    }
+  }
+}

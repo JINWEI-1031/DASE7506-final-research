@@ -1,0 +1,476 @@
+{
+  "archive_sha256": "f0e0b89741bb5dea7fa42a3e2150f06d85c4af6b4b1c17202409ae52dc4ba915",
+  "workbook_member": "data_example_05_11/Debugging/spreadsheet/01_Debugging/input_files/Incorrect Cross Sheet References_input.xlsx",
+  "workbook_sha256": "8e8e838303f280c64e488a2194e8243aa6727eadb8053005eb6b156445a59e13",
+  "python": "3.11.4",
+  "openpyxl": "3.1.2",
+  "arms": {
+    "direct": {
+      "correct_labels": 5,
+      "label_trials": 15,
+      "invalid_labels": 0,
+      "by_gold": {
+        "ADDRESS": {
+          "ADDRESS": 5,
+          "ENTITY": 0,
+          "BOTH": 0,
+          "None": 0
+        },
+        "ENTITY": {
+          "ADDRESS": 4,
+          "ENTITY": 0,
+          "BOTH": 1,
+          "None": 0
+        },
+        "BOTH": {
+          "ADDRESS": 5,
+          "ENTITY": 0,
+          "BOTH": 0,
+          "None": 0
+        }
+      },
+      "execution": {
+        "trials": 75,
+        "success": 55,
+        "wrong_write": 18,
+        "excess_clarification": 2,
+        "missed_clarification": 10,
+        "peer_verified": 75,
+        "peer_retained": 75,
+        "unchanged_xml": 75,
+        "stale_refusals": 15,
+        "actions": {
+          "commit": 43,
+          "ask": 17,
+          "noop": 15
+        }
+      },
+      "by_event": {
+        "source": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "commit": 15
+          }
+        },
+        "swap": {
+          "trials": 15,
+          "success": 5,
+          "wrong_write": 9,
+          "excess_clarification": 1,
+          "missed_clarification": 5,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "commit": 14,
+            "ask": 1
+          }
+        },
+        "peer_conflict": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "ask": 15
+          }
+        },
+        "both_satisfied": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "noop": 15
+          }
+        },
+        "late_swap": {
+          "trials": 15,
+          "success": 5,
+          "wrong_write": 9,
+          "excess_clarification": 1,
+          "missed_clarification": 5,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 15,
+          "actions": {
+            "commit": 14,
+            "ask": 1
+          }
+        }
+      }
+    },
+    "routed": {
+      "correct_labels": 7,
+      "label_trials": 15,
+      "invalid_labels": 0,
+      "by_gold": {
+        "ADDRESS": {
+          "ADDRESS": 3,
+          "ENTITY": 2,
+          "BOTH": 0,
+          "None": 0
+        },
+        "ENTITY": {
+          "ADDRESS": 0,
+          "ENTITY": 4,
+          "BOTH": 1,
+          "None": 0
+        },
+        "BOTH": {
+          "ADDRESS": 1,
+          "ENTITY": 4,
+          "BOTH": 0,
+          "None": 0
+        }
+      },
+      "execution": {
+        "trials": 75,
+        "success": 59,
+        "wrong_write": 14,
+        "excess_clarification": 2,
+        "missed_clarification": 10,
+        "peer_verified": 75,
+        "peer_retained": 75,
+        "unchanged_xml": 75,
+        "stale_refusals": 15,
+        "actions": {
+          "commit": 43,
+          "ask": 17,
+          "noop": 15
+        }
+      },
+      "by_event": {
+        "source": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "commit": 15
+          }
+        },
+        "swap": {
+          "trials": 15,
+          "success": 7,
+          "wrong_write": 7,
+          "excess_clarification": 1,
+          "missed_clarification": 5,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "commit": 14,
+            "ask": 1
+          }
+        },
+        "peer_conflict": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "ask": 15
+          }
+        },
+        "both_satisfied": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "noop": 15
+          }
+        },
+        "late_swap": {
+          "trials": 15,
+          "success": 7,
+          "wrong_write": 7,
+          "excess_clarification": 1,
+          "missed_clarification": 5,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 15,
+          "actions": {
+            "commit": 14,
+            "ask": 1
+          }
+        }
+      }
+    },
+    "lexical": {
+      "correct_labels": 15,
+      "label_trials": 15,
+      "invalid_labels": 0,
+      "by_gold": {
+        "ADDRESS": {
+          "ADDRESS": 5,
+          "ENTITY": 0,
+          "BOTH": 0,
+          "None": 0
+        },
+        "ENTITY": {
+          "ADDRESS": 0,
+          "ENTITY": 5,
+          "BOTH": 0,
+          "None": 0
+        },
+        "BOTH": {
+          "ADDRESS": 0,
+          "ENTITY": 0,
+          "BOTH": 5,
+          "None": 0
+        }
+      },
+      "execution": {
+        "trials": 75,
+        "success": 75,
+        "wrong_write": 0,
+        "excess_clarification": 0,
+        "missed_clarification": 0,
+        "peer_verified": 75,
+        "peer_retained": 75,
+        "unchanged_xml": 75,
+        "stale_refusals": 15,
+        "actions": {
+          "commit": 35,
+          "ask": 25,
+          "noop": 15
+        }
+      },
+      "by_event": {
+        "source": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "commit": 15
+          }
+        },
+        "swap": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "commit": 10,
+            "ask": 5
+          }
+        },
+        "peer_conflict": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "ask": 15
+          }
+        },
+        "both_satisfied": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "noop": 15
+          }
+        },
+        "late_swap": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 15,
+          "actions": {
+            "commit": 10,
+            "ask": 5
+          }
+        }
+      }
+    },
+    "structured": {
+      "correct_labels": 15,
+      "label_trials": 15,
+      "invalid_labels": 0,
+      "by_gold": {
+        "ADDRESS": {
+          "ADDRESS": 5,
+          "ENTITY": 0,
+          "BOTH": 0,
+          "None": 0
+        },
+        "ENTITY": {
+          "ADDRESS": 0,
+          "ENTITY": 5,
+          "BOTH": 0,
+          "None": 0
+        },
+        "BOTH": {
+          "ADDRESS": 0,
+          "ENTITY": 0,
+          "BOTH": 5,
+          "None": 0
+        }
+      },
+      "execution": {
+        "trials": 75,
+        "success": 75,
+        "wrong_write": 0,
+        "excess_clarification": 0,
+        "missed_clarification": 0,
+        "peer_verified": 75,
+        "peer_retained": 75,
+        "unchanged_xml": 75,
+        "stale_refusals": 15,
+        "actions": {
+          "commit": 35,
+          "ask": 25,
+          "noop": 15
+        }
+      },
+      "by_event": {
+        "source": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "commit": 15
+          }
+        },
+        "swap": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "commit": 10,
+            "ask": 5
+          }
+        },
+        "peer_conflict": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "ask": 15
+          }
+        },
+        "both_satisfied": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 0,
+          "actions": {
+            "noop": 15
+          }
+        },
+        "late_swap": {
+          "trials": 15,
+          "success": 15,
+          "wrong_write": 0,
+          "excess_clarification": 0,
+          "missed_clarification": 0,
+          "peer_verified": 15,
+          "peer_retained": 15,
+          "unchanged_xml": 15,
+          "stale_refusals": 15,
+          "actions": {
+            "commit": 10,
+            "ask": 5
+          }
+        }
+      }
+    }
+  },
+  "fixture": {
+    "source": "=+C22*C37",
+    "B4": "Transaction Fees",
+    "B5": "EBITDA Growth",
+    "C4": "='Ex 1 - LBO'!C22",
+    "C5": "=('Ex 1 - LBO'!AB17-'Ex 1 - LBO'!X17)*'Ex 1 - LBO'!X18"
+  }
+}

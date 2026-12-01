@@ -1,0 +1,16 @@
+{
+  "locked_at_utc": "2026-12-01T02:51:06+00:00",
+  "rule": "Sort the 30 frozen holdout request SHA-256 strings in ascending lexicographic order and take the first three. Use the original prompts and decode settings.",
+  "requests_sha256": "3b2b6a64dc12547a7459c53de4a70c08b8b40b6402dbab1fd0ad798cce74e3ed",
+  "holdout_requests": 30,
+  "selected_request_sha256": [
+    "028ef55f9e17737d09793a31b0f53d87bb0f21180bd58b683d65b6119fa23c40",
+    "02df0badd62fa549500e64db963da1eba35dac932d6fba72a859a146fbf3408d",
+    "0aa65ade943b33f4466d940cbee3e06eaefbd0c992aa443be54f961697541dfd"
+  ],
+  "match_fields": [
+    "response",
+    "model",
+    "finish_reason"
+  ]
+}

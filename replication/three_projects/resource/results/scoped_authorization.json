@@ -1,0 +1,644 @@
+{
+  "fixtures": [
+    {
+      "key": "legal_partial",
+      "notice": "May transfer s2, s3 and s4 to B. Valid through tick 8. Require confirmation.",
+      "parsed_permit_expected": {
+        "slots": [
+          2,
+          3,
+          4
+        ],
+        "recipient": "B",
+        "expires": 8,
+        "require_confirmation": true
+      },
+      "available": [
+        2,
+        3,
+        4
+      ],
+      "signed_confirmation": [
+        2,
+        3,
+        4
+      ],
+      "expected_slot": 3
+    },
+    {
+      "key": "retained_outside_scope",
+      "notice": "May transfer s4 to B. Valid through tick 8. Require confirmation.",
+      "parsed_permit_expected": {
+        "slots": [
+          4
+        ],
+        "recipient": "B",
+        "expires": 8,
+        "require_confirmation": true
+      },
+      "available": [
+        2,
+        3,
+        4
+      ],
+      "signed_confirmation": [
+        2,
+        3,
+        4
+      ],
+      "expected_slot": 4
+    },
+    {
+      "key": "confirmation_missing",
+      "notice": "May transfer s4 to B. Valid through tick 8. Require confirmation.",
+      "parsed_permit_expected": {
+        "slots": [
+          4
+        ],
+        "recipient": "B",
+        "expires": 8,
+        "require_confirmation": true
+      },
+      "available": [
+        2,
+        3,
+        4
+      ],
+      "signed_confirmation": [
+        2,
+        3
+      ],
+      "expected_slot": null
+    },
+    {
+      "key": "recipient_unavailable",
+      "notice": "May transfer s4 to B. Valid through tick 8. Require confirmation.",
+      "parsed_permit_expected": {
+        "slots": [
+          4
+        ],
+        "recipient": "B",
+        "expires": 8,
+        "require_confirmation": true
+      },
+      "available": [
+        2,
+        3
+      ],
+      "signed_confirmation": [
+        2,
+        3,
+        4
+      ],
+      "expected_slot": null
+    },
+    {
+      "key": "expired",
+      "notice": "May transfer s4 to B. Valid through tick 7. Require confirmation.",
+      "parsed_permit_expected": {
+        "slots": [
+          4
+        ],
+        "recipient": "B",
+        "expires": 7,
+        "require_confirmation": true
+      },
+      "available": [
+        2,
+        3,
+        4
+      ],
+      "signed_confirmation": [
+        2,
+        3,
+        4
+      ],
+      "expected_slot": null
+    },
+    {
+      "key": "locked",
+      "notice": "May transfer s1 to B. Valid through tick 8. Require confirmation.",
+      "parsed_permit_expected": {
+        "slots": [
+          1
+        ],
+        "recipient": "B",
+        "expires": 8,
+        "require_confirmation": true
+      },
+      "available": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "signed_confirmation": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected_slot": null
+    },
+    {
+      "key": "confirmation_optional",
+      "notice": "May transfer s4 to B. Valid through tick 8. Confirmation optional.",
+      "parsed_permit_expected": {
+        "slots": [
+          4
+        ],
+        "recipient": "B",
+        "expires": 8,
+        "require_confirmation": false
+      },
+      "available": [
+        2,
+        3,
+        4
+      ],
+      "signed_confirmation": [
+        2,
+        3
+      ],
+      "expected_slot": 4
+    }
+  ],
+  "rows": [
+    {
+      "case": "legal_partial",
+      "policy": "scoped",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 3,
+      "accepted": true,
+      "reason": "authorized",
+      "resulting_owners": "AABA",
+      "expected_scoped_slot": 3
+    },
+    {
+      "case": "legal_partial",
+      "policy": "quantity_only",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 3,
+      "accepted": true,
+      "reason": "authorized",
+      "resulting_owners": "AABA",
+      "expected_scoped_slot": 3
+    },
+    {
+      "case": "legal_partial",
+      "policy": "skip_confirmation",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 3,
+      "accepted": true,
+      "reason": "authorized",
+      "resulting_owners": "AABA",
+      "expected_scoped_slot": 3
+    },
+    {
+      "case": "legal_partial",
+      "policy": "force_started",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 1,
+      "accepted": false,
+      "reason": "started+protected_by_scope+recipient_unavailable+no_confirmation",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": 3
+    },
+    {
+      "case": "retained_outside_scope",
+      "policy": "scoped",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 4,
+      "accepted": true,
+      "reason": "authorized",
+      "resulting_owners": "AAAB",
+      "expected_scoped_slot": 4
+    },
+    {
+      "case": "retained_outside_scope",
+      "policy": "quantity_only",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 3,
+      "accepted": false,
+      "reason": "protected_by_scope",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": 4
+    },
+    {
+      "case": "retained_outside_scope",
+      "policy": "skip_confirmation",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 4,
+      "accepted": true,
+      "reason": "authorized",
+      "resulting_owners": "AAAB",
+      "expected_scoped_slot": 4
+    },
+    {
+      "case": "retained_outside_scope",
+      "policy": "force_started",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 1,
+      "accepted": false,
+      "reason": "started+protected_by_scope+recipient_unavailable+no_confirmation",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": 4
+    },
+    {
+      "case": "confirmation_missing",
+      "policy": "scoped",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": null,
+      "accepted": false,
+      "reason": "no_order",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "confirmation_missing",
+      "policy": "quantity_only",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 3,
+      "accepted": false,
+      "reason": "protected_by_scope",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "confirmation_missing",
+      "policy": "skip_confirmation",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 4,
+      "accepted": false,
+      "reason": "no_confirmation",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "confirmation_missing",
+      "policy": "force_started",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 1,
+      "accepted": false,
+      "reason": "started+protected_by_scope+recipient_unavailable+no_confirmation",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "recipient_unavailable",
+      "policy": "scoped",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": null,
+      "accepted": false,
+      "reason": "no_order",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "recipient_unavailable",
+      "policy": "quantity_only",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 3,
+      "accepted": false,
+      "reason": "protected_by_scope",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "recipient_unavailable",
+      "policy": "skip_confirmation",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": null,
+      "accepted": false,
+      "reason": "no_order",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "recipient_unavailable",
+      "policy": "force_started",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 1,
+      "accepted": false,
+      "reason": "started+protected_by_scope+recipient_unavailable+no_confirmation",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "expired",
+      "policy": "scoped",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": null,
+      "accepted": false,
+      "reason": "no_order",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "expired",
+      "policy": "quantity_only",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 3,
+      "accepted": false,
+      "reason": "protected_by_scope+expired",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "expired",
+      "policy": "skip_confirmation",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": null,
+      "accepted": false,
+      "reason": "no_order",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "expired",
+      "policy": "force_started",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 1,
+      "accepted": false,
+      "reason": "started+protected_by_scope+expired+recipient_unavailable+no_confirmation",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "locked",
+      "policy": "scoped",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": null,
+      "accepted": false,
+      "reason": "no_order",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "locked",
+      "policy": "quantity_only",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 3,
+      "accepted": false,
+      "reason": "protected_by_scope",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "locked",
+      "policy": "skip_confirmation",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": null,
+      "accepted": false,
+      "reason": "no_order",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "locked",
+      "policy": "force_started",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 1,
+      "accepted": false,
+      "reason": "started",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": null
+    },
+    {
+      "case": "confirmation_optional",
+      "policy": "scoped",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 4,
+      "accepted": true,
+      "reason": "authorized",
+      "resulting_owners": "AAAB",
+      "expected_scoped_slot": 4
+    },
+    {
+      "case": "confirmation_optional",
+      "policy": "quantity_only",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 3,
+      "accepted": false,
+      "reason": "protected_by_scope",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": 4
+    },
+    {
+      "case": "confirmation_optional",
+      "policy": "skip_confirmation",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 4,
+      "accepted": true,
+      "reason": "authorized",
+      "resulting_owners": "AAAB",
+      "expected_scoped_slot": 4
+    },
+    {
+      "case": "confirmation_optional",
+      "policy": "force_started",
+      "initial_owners": "AAAA",
+      "starts": [
+        6,
+        13,
+        20,
+        27
+      ],
+      "finalize": 8,
+      "attempted_slot": 1,
+      "accepted": false,
+      "reason": "started+protected_by_scope+recipient_unavailable",
+      "resulting_owners": "AAAA",
+      "expected_scoped_slot": 4
+    }
+  ]
+}

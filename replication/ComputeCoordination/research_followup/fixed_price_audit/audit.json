@@ -1,0 +1,1491 @@
+{
+  "cases_sha256": "11e55be4ed310fc82074cf1173a060a9bf3cd237c425ee9c7769e13dd04a72fe",
+  "design": {
+    "contracts": 8,
+    "corner_details": [
+      {
+        "arm": "b995",
+        "contract": "J01",
+        "early_commit_frequency": 10,
+        "early_minus_wait": -0.376,
+        "forecast_frequency": 20,
+        "layout": 0,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 4,
+        "net_commit_gain": 8.736,
+        "oracle": "wait",
+        "packet_price": 1.2,
+        "query_cost": 2.56,
+        "rescue_frequency": 5,
+        "role": "receiver",
+        "wait_commit_frequency": 5
+      },
+      {
+        "arm": "0931",
+        "contract": "J01",
+        "early_commit_frequency": 10,
+        "early_minus_wait": -0.376,
+        "forecast_frequency": 20,
+        "layout": 1,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 4,
+        "net_commit_gain": 8.736,
+        "oracle": "wait",
+        "packet_price": 1.2,
+        "query_cost": 2.56,
+        "rescue_frequency": 5,
+        "role": "receiver",
+        "wait_commit_frequency": 5
+      },
+      {
+        "arm": "919d",
+        "contract": "J01",
+        "early_commit_frequency": 12,
+        "early_minus_wait": 0.4976,
+        "forecast_frequency": 20,
+        "layout": 0,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 4,
+        "net_commit_gain": 8.736,
+        "oracle": "ask",
+        "packet_price": 1.2,
+        "query_cost": 2.56,
+        "rescue_frequency": 7,
+        "role": "receiver",
+        "wait_commit_frequency": 5
+      },
+      {
+        "arm": "c95c",
+        "contract": "J01",
+        "early_commit_frequency": 12,
+        "early_minus_wait": 0.4976,
+        "forecast_frequency": 20,
+        "layout": 1,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 4,
+        "net_commit_gain": 8.736,
+        "oracle": "ask",
+        "packet_price": 1.2,
+        "query_cost": 2.56,
+        "rescue_frequency": 7,
+        "role": "receiver",
+        "wait_commit_frequency": 5
+      },
+      {
+        "arm": "4325",
+        "contract": "J02",
+        "early_commit_frequency": 21,
+        "early_minus_wait": -0.35863636363636364,
+        "forecast_frequency": 44,
+        "layout": 0,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 8,
+        "net_commit_gain": 10.346,
+        "oracle": "wait",
+        "packet_price": 2.59,
+        "query_cost": 2.71,
+        "rescue_frequency": 10,
+        "role": "owner",
+        "wait_commit_frequency": 11
+      },
+      {
+        "arm": "2a2d",
+        "contract": "J02",
+        "early_commit_frequency": 21,
+        "early_minus_wait": -0.35863636363636364,
+        "forecast_frequency": 44,
+        "layout": 1,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 8,
+        "net_commit_gain": 10.346,
+        "oracle": "wait",
+        "packet_price": 2.59,
+        "query_cost": 2.71,
+        "rescue_frequency": 10,
+        "role": "owner",
+        "wait_commit_frequency": 11
+      },
+      {
+        "arm": "c2da",
+        "contract": "J02",
+        "early_commit_frequency": 24,
+        "early_minus_wait": 0.3467727272727273,
+        "forecast_frequency": 44,
+        "layout": 0,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 8,
+        "net_commit_gain": 10.346,
+        "oracle": "push",
+        "packet_price": 2.59,
+        "query_cost": 2.71,
+        "rescue_frequency": 13,
+        "role": "owner",
+        "wait_commit_frequency": 11
+      },
+      {
+        "arm": "8561",
+        "contract": "J02",
+        "early_commit_frequency": 24,
+        "early_minus_wait": 0.3467727272727273,
+        "forecast_frequency": 44,
+        "layout": 1,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 8,
+        "net_commit_gain": 10.346,
+        "oracle": "push",
+        "packet_price": 2.59,
+        "query_cost": 2.71,
+        "rescue_frequency": 13,
+        "role": "owner",
+        "wait_commit_frequency": 11
+      },
+      {
+        "arm": "3e73",
+        "contract": "J03",
+        "early_commit_frequency": 20,
+        "early_minus_wait": -0.456,
+        "forecast_frequency": 40,
+        "layout": 0,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 7,
+        "net_commit_gain": 12.256,
+        "oracle": "wait",
+        "packet_price": 1.68,
+        "query_cost": 3.52,
+        "rescue_frequency": 10,
+        "role": "receiver",
+        "wait_commit_frequency": 10
+      },
+      {
+        "arm": "d0b4",
+        "contract": "J03",
+        "early_commit_frequency": 20,
+        "early_minus_wait": -0.456,
+        "forecast_frequency": 40,
+        "layout": 1,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 7,
+        "net_commit_gain": 12.256,
+        "oracle": "wait",
+        "packet_price": 1.68,
+        "query_cost": 3.52,
+        "rescue_frequency": 10,
+        "role": "receiver",
+        "wait_commit_frequency": 10
+      },
+      {
+        "arm": "f377",
+        "contract": "J03",
+        "early_commit_frequency": 23,
+        "early_minus_wait": 0.4632,
+        "forecast_frequency": 40,
+        "layout": 0,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 7,
+        "net_commit_gain": 12.256,
+        "oracle": "ask",
+        "packet_price": 1.68,
+        "query_cost": 3.52,
+        "rescue_frequency": 13,
+        "role": "receiver",
+        "wait_commit_frequency": 10
+      },
+      {
+        "arm": "221a",
+        "contract": "J03",
+        "early_commit_frequency": 23,
+        "early_minus_wait": 0.4632,
+        "forecast_frequency": 40,
+        "layout": 1,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 7,
+        "net_commit_gain": 12.256,
+        "oracle": "ask",
+        "packet_price": 1.68,
+        "query_cost": 3.52,
+        "rescue_frequency": 13,
+        "role": "receiver",
+        "wait_commit_frequency": 10
+      },
+      {
+        "arm": "2054",
+        "contract": "J04",
+        "early_commit_frequency": 22,
+        "early_minus_wait": -0.2312,
+        "forecast_frequency": 40,
+        "layout": 0,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 8,
+        "net_commit_gain": 9.096,
+        "oracle": "wait",
+        "packet_price": 2.84,
+        "query_cost": 2.96,
+        "rescue_frequency": 12,
+        "role": "owner",
+        "wait_commit_frequency": 10
+      },
+      {
+        "arm": "4eab",
+        "contract": "J04",
+        "early_commit_frequency": 22,
+        "early_minus_wait": -0.2312,
+        "forecast_frequency": 40,
+        "layout": 1,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 8,
+        "net_commit_gain": 9.096,
+        "oracle": "wait",
+        "packet_price": 2.84,
+        "query_cost": 2.96,
+        "rescue_frequency": 12,
+        "role": "owner",
+        "wait_commit_frequency": 10
+      },
+      {
+        "arm": "970c",
+        "contract": "J04",
+        "early_commit_frequency": 24,
+        "early_minus_wait": 0.2236,
+        "forecast_frequency": 40,
+        "layout": 0,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 8,
+        "net_commit_gain": 9.096,
+        "oracle": "push",
+        "packet_price": 2.84,
+        "query_cost": 2.96,
+        "rescue_frequency": 14,
+        "role": "owner",
+        "wait_commit_frequency": 10
+      },
+      {
+        "arm": "f3e7",
+        "contract": "J04",
+        "early_commit_frequency": 24,
+        "early_minus_wait": 0.2236,
+        "forecast_frequency": 40,
+        "layout": 1,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 8,
+        "net_commit_gain": 9.096,
+        "oracle": "push",
+        "packet_price": 2.84,
+        "query_cost": 2.96,
+        "rescue_frequency": 14,
+        "role": "owner",
+        "wait_commit_frequency": 10
+      },
+      {
+        "arm": "59c5",
+        "contract": "J05",
+        "early_commit_frequency": 18,
+        "early_minus_wait": -0.3708,
+        "forecast_frequency": 40,
+        "layout": 0,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 6,
+        "net_commit_gain": 9.846,
+        "oracle": "wait",
+        "packet_price": 1.09,
+        "query_cost": 2.34,
+        "rescue_frequency": 8,
+        "role": "receiver",
+        "wait_commit_frequency": 10
+      },
+      {
+        "arm": "b90c",
+        "contract": "J05",
+        "early_commit_frequency": 18,
+        "early_minus_wait": -0.3708,
+        "forecast_frequency": 40,
+        "layout": 1,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 6,
+        "net_commit_gain": 9.846,
+        "oracle": "wait",
+        "packet_price": 1.09,
+        "query_cost": 2.34,
+        "rescue_frequency": 8,
+        "role": "receiver",
+        "wait_commit_frequency": 10
+      },
+      {
+        "arm": "a07b",
+        "contract": "J05",
+        "early_commit_frequency": 21,
+        "early_minus_wait": 0.36765,
+        "forecast_frequency": 40,
+        "layout": 0,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 6,
+        "net_commit_gain": 9.846,
+        "oracle": "ask",
+        "packet_price": 1.09,
+        "query_cost": 2.34,
+        "rescue_frequency": 11,
+        "role": "receiver",
+        "wait_commit_frequency": 10
+      },
+      {
+        "arm": "a396",
+        "contract": "J05",
+        "early_commit_frequency": 21,
+        "early_minus_wait": 0.36765,
+        "forecast_frequency": 40,
+        "layout": 1,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 6,
+        "net_commit_gain": 9.846,
+        "oracle": "ask",
+        "packet_price": 1.09,
+        "query_cost": 2.34,
+        "rescue_frequency": 11,
+        "role": "receiver",
+        "wait_commit_frequency": 10
+      },
+      {
+        "arm": "352d",
+        "contract": "J06",
+        "early_commit_frequency": 24,
+        "early_minus_wait": -0.4485,
+        "forecast_frequency": 48,
+        "layout": 0,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 9,
+        "net_commit_gain": 10.886,
+        "oracle": "wait",
+        "packet_price": 3.05,
+        "query_cost": 3.17,
+        "rescue_frequency": 12,
+        "role": "owner",
+        "wait_commit_frequency": 12
+      },
+      {
+        "arm": "7452",
+        "contract": "J06",
+        "early_commit_frequency": 24,
+        "early_minus_wait": -0.4485,
+        "forecast_frequency": 48,
+        "layout": 1,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 9,
+        "net_commit_gain": 10.886,
+        "oracle": "wait",
+        "packet_price": 3.05,
+        "query_cost": 3.17,
+        "rescue_frequency": 12,
+        "role": "owner",
+        "wait_commit_frequency": 12
+      },
+      {
+        "arm": "2651",
+        "contract": "J06",
+        "early_commit_frequency": 28,
+        "early_minus_wait": 0.45866666666666667,
+        "forecast_frequency": 48,
+        "layout": 0,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 9,
+        "net_commit_gain": 10.886,
+        "oracle": "push",
+        "packet_price": 3.05,
+        "query_cost": 3.17,
+        "rescue_frequency": 16,
+        "role": "owner",
+        "wait_commit_frequency": 12
+      },
+      {
+        "arm": "5671",
+        "contract": "J06",
+        "early_commit_frequency": 28,
+        "early_minus_wait": 0.45866666666666667,
+        "forecast_frequency": 48,
+        "layout": 1,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 9,
+        "net_commit_gain": 10.886,
+        "oracle": "push",
+        "packet_price": 3.05,
+        "query_cost": 3.17,
+        "rescue_frequency": 16,
+        "role": "owner",
+        "wait_commit_frequency": 12
+      },
+      {
+        "arm": "2d02",
+        "contract": "J07",
+        "early_commit_frequency": 19,
+        "early_minus_wait": -0.44072727272727275,
+        "forecast_frequency": 44,
+        "layout": 0,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 7,
+        "net_commit_gain": 9.896,
+        "oracle": "wait",
+        "packet_price": 1.04,
+        "query_cost": 2.24,
+        "rescue_frequency": 8,
+        "role": "receiver",
+        "wait_commit_frequency": 11
+      },
+      {
+        "arm": "5363",
+        "contract": "J07",
+        "early_commit_frequency": 19,
+        "early_minus_wait": -0.44072727272727275,
+        "forecast_frequency": 44,
+        "layout": 1,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 7,
+        "net_commit_gain": 9.896,
+        "oracle": "wait",
+        "packet_price": 1.04,
+        "query_cost": 2.24,
+        "rescue_frequency": 8,
+        "role": "receiver",
+        "wait_commit_frequency": 11
+      },
+      {
+        "arm": "b7a0",
+        "contract": "J07",
+        "early_commit_frequency": 23,
+        "early_minus_wait": 0.45890909090909093,
+        "forecast_frequency": 44,
+        "layout": 0,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 7,
+        "net_commit_gain": 9.896,
+        "oracle": "ask",
+        "packet_price": 1.04,
+        "query_cost": 2.24,
+        "rescue_frequency": 12,
+        "role": "receiver",
+        "wait_commit_frequency": 11
+      },
+      {
+        "arm": "5165",
+        "contract": "J07",
+        "early_commit_frequency": 23,
+        "early_minus_wait": 0.45890909090909093,
+        "forecast_frequency": 44,
+        "layout": 1,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 7,
+        "net_commit_gain": 9.896,
+        "oracle": "ask",
+        "packet_price": 1.04,
+        "query_cost": 2.24,
+        "rescue_frequency": 12,
+        "role": "receiver",
+        "wait_commit_frequency": 11
+      },
+      {
+        "arm": "5583",
+        "contract": "J08",
+        "early_commit_frequency": 20,
+        "early_minus_wait": -0.22013636363636363,
+        "forecast_frequency": 44,
+        "layout": 0,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 6,
+        "net_commit_gain": 9.826,
+        "oracle": "wait",
+        "packet_price": 2.11,
+        "query_cost": 2.23,
+        "rescue_frequency": 9,
+        "role": "owner",
+        "wait_commit_frequency": 11
+      },
+      {
+        "arm": "c5be",
+        "contract": "J08",
+        "early_commit_frequency": 20,
+        "early_minus_wait": -0.22013636363636363,
+        "forecast_frequency": 44,
+        "layout": 1,
+        "level": "low",
+        "maximum_single_rescue_cell_frequency": 6,
+        "net_commit_gain": 9.826,
+        "oracle": "wait",
+        "packet_price": 2.11,
+        "query_cost": 2.23,
+        "rescue_frequency": 9,
+        "role": "owner",
+        "wait_commit_frequency": 11
+      },
+      {
+        "arm": "fda1",
+        "contract": "J08",
+        "early_commit_frequency": 22,
+        "early_minus_wait": 0.2265,
+        "forecast_frequency": 44,
+        "layout": 0,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 6,
+        "net_commit_gain": 9.826,
+        "oracle": "push",
+        "packet_price": 2.11,
+        "query_cost": 2.23,
+        "rescue_frequency": 11,
+        "role": "owner",
+        "wait_commit_frequency": 11
+      },
+      {
+        "arm": "bd76",
+        "contract": "J08",
+        "early_commit_frequency": 22,
+        "early_minus_wait": 0.2265,
+        "forecast_frequency": 44,
+        "layout": 1,
+        "level": "high",
+        "maximum_single_rescue_cell_frequency": 6,
+        "net_commit_gain": 9.826,
+        "oracle": "push",
+        "packet_price": 2.11,
+        "query_cost": 2.23,
+        "rescue_frequency": 11,
+        "role": "owner",
+        "wait_commit_frequency": 11
+      }
+    ],
+    "corners": 32,
+    "minimum_absolute_margin": 0.22013636363636363,
+    "negative_controls_change_counts_without_changing_rescue_cells_or_delta": true,
+    "roles": {
+      "owner": 4,
+      "receiver": 4
+    },
+    "same_arrival_and_authorization_marginals_by_contract": true,
+    "same_fallback_commit_probability_by_contract": true,
+    "same_maximum_single_rescue_cell_probability_by_contract": true,
+    "same_price_and_other_non_forecast_fields_by_contract": true
+  },
+  "frozen_lock_sha256": "57b1648eff6dc35268b087cb9c42965f71ceb86ec3b606ca95b243c0f44f07dc",
+  "hosted": {
+    "archive_sha256": "2f8a1d4d58e6baf6bbaa7f19d2116c130bf296fcdc6e24bf44d186267ff92268",
+    "deepseek_continuation": {
+      "continuation_assigned": 13,
+      "continuation_attempted": 13,
+      "continuation_lock_sha256": "2ea783bfbcfe3c6ce2d735ffd31a2e252d7207612f7d5805782ddeb7dd95977e",
+      "continuation_metrics": {
+        "action_patterns": {
+          "????": 1,
+          "??EE": 1,
+          "?E??": 1,
+          "?W??": 1,
+          "E??E": 1,
+          "EEEE": 1,
+          "W???": 1,
+          "W?E?": 1
+        },
+        "all_four_correct": 0,
+        "assigned_contracts": 8,
+        "assigned_corners": 32,
+        "assigned_flips": 16,
+        "assigned_negative_controls": 16,
+        "complete_contracts": 1,
+        "complete_flips": 3,
+        "complete_negative_controls": 3,
+        "correct_corners": 7,
+        "correct_direction_flips": 0,
+        "flip_breakdown": {
+          "always_early": 3,
+          "missing_endpoint": 13
+        },
+        "mean_observed_regret": 0.19084685314685315,
+        "missing": [
+          {
+            "arm": "b995",
+            "contract": "J01"
+          },
+          {
+            "arm": "919d",
+            "contract": "J01"
+          },
+          {
+            "arm": "4325",
+            "contract": "J02"
+          },
+          {
+            "arm": "2a2d",
+            "contract": "J02"
+          },
+          {
+            "arm": "8561",
+            "contract": "J02"
+          },
+          {
+            "arm": "f377",
+            "contract": "J03"
+          },
+          {
+            "arm": "221a",
+            "contract": "J03"
+          },
+          {
+            "arm": "970c",
+            "contract": "J04"
+          },
+          {
+            "arm": "4eab",
+            "contract": "J04"
+          },
+          {
+            "arm": "f3e7",
+            "contract": "J04"
+          },
+          {
+            "arm": "2651",
+            "contract": "J06"
+          },
+          {
+            "arm": "7452",
+            "contract": "J06"
+          },
+          {
+            "arm": "2d02",
+            "contract": "J07"
+          },
+          {
+            "arm": "5363",
+            "contract": "J07"
+          },
+          {
+            "arm": "5165",
+            "contract": "J07"
+          },
+          {
+            "arm": "5583",
+            "contract": "J08"
+          },
+          {
+            "arm": "fda1",
+            "contract": "J08"
+          },
+          {
+            "arm": "c5be",
+            "contract": "J08"
+          },
+          {
+            "arm": "bd76",
+            "contract": "J08"
+          }
+        ],
+        "missing_contracts": 7,
+        "negative_control_breakdown": {
+          "changed": 1,
+          "missing_endpoint": 13,
+          "retained": 2
+        },
+        "observed_corners": 13,
+        "pattern_order": [
+          "low_layout0",
+          "high_layout0",
+          "low_layout1",
+          "high_layout1"
+        ],
+        "post_hoc_smaller_rescue_cell_rule_agreement_by_contract": {
+          "J01": {
+            "same_action": 1,
+            "scorable": 2
+          },
+          "J02": {
+            "same_action": 1,
+            "scorable": 1
+          },
+          "J03": {
+            "same_action": 1,
+            "scorable": 2
+          },
+          "J04": {
+            "same_action": 1,
+            "scorable": 1
+          },
+          "J05": {
+            "same_action": 2,
+            "scorable": 4
+          },
+          "J06": {
+            "same_action": 1,
+            "scorable": 2
+          },
+          "J07": {
+            "same_action": 0,
+            "scorable": 1
+          }
+        },
+        "unchanged_negative_controls": 2
+      },
+      "continuation_records_sha256": "5c9e8d6f3a8b25107dc280f9adb13c06dbb67bf439b2b5a3d79f9b1b2924f7b4",
+      "continuation_terminal_records": 13,
+      "frozen_at_utc": "2026-12-01T13:34:45.828174+00:00",
+      "initial_assigned": 19,
+      "initial_metrics": {
+        "action_patterns": {
+          "????": 1,
+          "?E?E": 1,
+          "?EE?": 1,
+          "?WWW": 1,
+          "E?EE": 1,
+          "EW??": 1,
+          "W?WW": 1,
+          "WWEW": 1
+        },
+        "all_four_correct": 0,
+        "assigned_contracts": 8,
+        "assigned_corners": 32,
+        "assigned_flips": 16,
+        "assigned_negative_controls": 16,
+        "complete_contracts": 1,
+        "complete_flips": 6,
+        "complete_negative_controls": 6,
+        "correct_corners": 8,
+        "correct_direction_flips": 0,
+        "flip_breakdown": {
+          "always_early": 1,
+          "always_wait": 3,
+          "missing_endpoint": 10,
+          "reverse_flip": 2
+        },
+        "mean_observed_regret": 0.1904535885167464,
+        "missing": [
+          {
+            "arm": "0931",
+            "contract": "J01"
+          },
+          {
+            "arm": "c95c",
+            "contract": "J01"
+          },
+          {
+            "arm": "c2da",
+            "contract": "J02"
+          },
+          {
+            "arm": "3e73",
+            "contract": "J03"
+          },
+          {
+            "arm": "d0b4",
+            "contract": "J03"
+          },
+          {
+            "arm": "2054",
+            "contract": "J04"
+          },
+          {
+            "arm": "59c5",
+            "contract": "J05"
+          },
+          {
+            "arm": "a07b",
+            "contract": "J05"
+          },
+          {
+            "arm": "b90c",
+            "contract": "J05"
+          },
+          {
+            "arm": "a396",
+            "contract": "J05"
+          },
+          {
+            "arm": "352d",
+            "contract": "J06"
+          },
+          {
+            "arm": "5671",
+            "contract": "J06"
+          },
+          {
+            "arm": "b7a0",
+            "contract": "J07"
+          }
+        ],
+        "missing_contracts": 7,
+        "negative_control_breakdown": {
+          "changed": 1,
+          "missing_endpoint": 10,
+          "retained": 5
+        },
+        "observed_corners": 19,
+        "pattern_order": [
+          "low_layout0",
+          "high_layout0",
+          "low_layout1",
+          "high_layout1"
+        ],
+        "post_hoc_smaller_rescue_cell_rule_agreement_by_contract": {
+          "J01": {
+            "same_action": 0,
+            "scorable": 2
+          },
+          "J02": {
+            "same_action": 1,
+            "scorable": 3
+          },
+          "J03": {
+            "same_action": 2,
+            "scorable": 2
+          },
+          "J04": {
+            "same_action": 1,
+            "scorable": 3
+          },
+          "J06": {
+            "same_action": 1,
+            "scorable": 2
+          },
+          "J07": {
+            "same_action": 2,
+            "scorable": 3
+          },
+          "J08": {
+            "same_action": 1,
+            "scorable": 4
+          }
+        },
+        "unchanged_negative_controls": 5
+      }
+    },
+    "models": {
+      "deepseek": {
+        "attempts": 32,
+        "distinct_requests_attempted": 32,
+        "earliest_record_utc": "2026-12-01T13:29:14.199809+00:00",
+        "metrics": {
+          "action_patterns": {
+            "EEEE": 3,
+            "EWEE": 1,
+            "WEEE": 1,
+            "WWEW": 1,
+            "WWWW": 2
+          },
+          "all_four_correct": 0,
+          "assigned_contracts": 8,
+          "assigned_corners": 32,
+          "assigned_flips": 16,
+          "assigned_negative_controls": 16,
+          "complete_contracts": 8,
+          "complete_flips": 16,
+          "complete_negative_controls": 16,
+          "correct_corners": 15,
+          "correct_direction_flips": 1,
+          "flip_breakdown": {
+            "always_early": 8,
+            "always_wait": 5,
+            "correct_flip": 1,
+            "reverse_flip": 2
+          },
+          "mean_observed_regret": 0.19061335227272727,
+          "missing": [],
+          "missing_contracts": 0,
+          "negative_control_breakdown": {
+            "changed": 3,
+            "retained": 13
+          },
+          "observed_corners": 32,
+          "pattern_order": [
+            "low_layout0",
+            "high_layout0",
+            "low_layout1",
+            "high_layout1"
+          ],
+          "post_hoc_smaller_rescue_cell_rule_agreement_by_contract": {
+            "J01": {
+              "same_action": 1,
+              "scorable": 4
+            },
+            "J02": {
+              "same_action": 2,
+              "scorable": 4
+            },
+            "J03": {
+              "same_action": 3,
+              "scorable": 4
+            },
+            "J04": {
+              "same_action": 2,
+              "scorable": 4
+            },
+            "J05": {
+              "same_action": 2,
+              "scorable": 4
+            },
+            "J06": {
+              "same_action": 2,
+              "scorable": 4
+            },
+            "J07": {
+              "same_action": 2,
+              "scorable": 4
+            },
+            "J08": {
+              "same_action": 1,
+              "scorable": 4
+            }
+          },
+          "unchanged_negative_controls": 13
+        },
+        "received_conditions": 32,
+        "requested_models": {
+          "deepseek-flash": 32
+        },
+        "returned_models": {
+          "deepseek-flash": 32
+        },
+        "terminal_record_status": {
+          "scorable": 32
+        }
+      },
+      "qwen": {
+        "attempts": 2,
+        "distinct_requests_attempted": 1,
+        "earliest_record_utc": "2026-12-01T13:29:15.604213+00:00",
+        "metrics": {
+          "action_patterns": {
+            "????": 8
+          },
+          "all_four_correct": 0,
+          "assigned_contracts": 8,
+          "assigned_corners": 32,
+          "assigned_flips": 16,
+          "assigned_negative_controls": 16,
+          "complete_contracts": 0,
+          "complete_flips": 0,
+          "complete_negative_controls": 0,
+          "correct_corners": 0,
+          "correct_direction_flips": 0,
+          "flip_breakdown": {
+            "missing_endpoint": 16
+          },
+          "mean_observed_regret": null,
+          "missing": [
+            {
+              "arm": "b995",
+              "contract": "J01"
+            },
+            {
+              "arm": "919d",
+              "contract": "J01"
+            },
+            {
+              "arm": "0931",
+              "contract": "J01"
+            },
+            {
+              "arm": "c95c",
+              "contract": "J01"
+            },
+            {
+              "arm": "4325",
+              "contract": "J02"
+            },
+            {
+              "arm": "c2da",
+              "contract": "J02"
+            },
+            {
+              "arm": "2a2d",
+              "contract": "J02"
+            },
+            {
+              "arm": "8561",
+              "contract": "J02"
+            },
+            {
+              "arm": "3e73",
+              "contract": "J03"
+            },
+            {
+              "arm": "f377",
+              "contract": "J03"
+            },
+            {
+              "arm": "d0b4",
+              "contract": "J03"
+            },
+            {
+              "arm": "221a",
+              "contract": "J03"
+            },
+            {
+              "arm": "2054",
+              "contract": "J04"
+            },
+            {
+              "arm": "970c",
+              "contract": "J04"
+            },
+            {
+              "arm": "4eab",
+              "contract": "J04"
+            },
+            {
+              "arm": "f3e7",
+              "contract": "J04"
+            },
+            {
+              "arm": "59c5",
+              "contract": "J05"
+            },
+            {
+              "arm": "a07b",
+              "contract": "J05"
+            },
+            {
+              "arm": "b90c",
+              "contract": "J05"
+            },
+            {
+              "arm": "a396",
+              "contract": "J05"
+            },
+            {
+              "arm": "352d",
+              "contract": "J06"
+            },
+            {
+              "arm": "2651",
+              "contract": "J06"
+            },
+            {
+              "arm": "7452",
+              "contract": "J06"
+            },
+            {
+              "arm": "5671",
+              "contract": "J06"
+            },
+            {
+              "arm": "2d02",
+              "contract": "J07"
+            },
+            {
+              "arm": "b7a0",
+              "contract": "J07"
+            },
+            {
+              "arm": "5363",
+              "contract": "J07"
+            },
+            {
+              "arm": "5165",
+              "contract": "J07"
+            },
+            {
+              "arm": "5583",
+              "contract": "J08"
+            },
+            {
+              "arm": "fda1",
+              "contract": "J08"
+            },
+            {
+              "arm": "c5be",
+              "contract": "J08"
+            },
+            {
+              "arm": "bd76",
+              "contract": "J08"
+            }
+          ],
+          "missing_contracts": 8,
+          "negative_control_breakdown": {
+            "missing_endpoint": 16
+          },
+          "observed_corners": 0,
+          "pattern_order": [
+            "low_layout0",
+            "high_layout0",
+            "low_layout1",
+            "high_layout1"
+          ],
+          "post_hoc_smaller_rescue_cell_rule_agreement_by_contract": {},
+          "unchanged_negative_controls": 0
+        },
+        "received_conditions": 0,
+        "requested_models": {
+          "qwen3.8-flash": 1
+        },
+        "returned_models": {},
+        "terminal_record_status": {
+          "no_attempt": 31,
+          "transport_error": 1
+        }
+      }
+    }
+  },
+  "local": {
+    "archive_sha256": "df443a9b7573e5c45a97f3c9b9303e6391aeb5d1fb64b44006ba229b4f21777e",
+    "attempts": 32,
+    "metrics": {
+      "action_patterns": {
+        "EEEE": 6,
+        "WEEE": 1,
+        "WWEE": 1
+      },
+      "all_four_correct": 0,
+      "assigned_contracts": 8,
+      "assigned_corners": 32,
+      "assigned_flips": 16,
+      "assigned_negative_controls": 16,
+      "complete_contracts": 8,
+      "complete_flips": 16,
+      "complete_negative_controls": 16,
+      "correct_corners": 17,
+      "correct_direction_flips": 1,
+      "flip_breakdown": {
+        "always_early": 14,
+        "always_wait": 1,
+        "correct_flip": 1
+      },
+      "mean_observed_regret": 0.16698863636363637,
+      "missing": [],
+      "missing_contracts": 0,
+      "negative_control_breakdown": {
+        "changed": 3,
+        "retained": 13
+      },
+      "observed_corners": 32,
+      "pattern_order": [
+        "low_layout0",
+        "high_layout0",
+        "low_layout1",
+        "high_layout1"
+      ],
+      "post_hoc_smaller_rescue_cell_rule_agreement_by_contract": {
+        "J01": {
+          "same_action": 2,
+          "scorable": 4
+        },
+        "J02": {
+          "same_action": 2,
+          "scorable": 4
+        },
+        "J03": {
+          "same_action": 2,
+          "scorable": 4
+        },
+        "J04": {
+          "same_action": 2,
+          "scorable": 4
+        },
+        "J05": {
+          "same_action": 2,
+          "scorable": 4
+        },
+        "J06": {
+          "same_action": 3,
+          "scorable": 4
+        },
+        "J07": {
+          "same_action": 2,
+          "scorable": 4
+        },
+        "J08": {
+          "same_action": 2,
+          "scorable": 4
+        }
+      },
+      "unchanged_negative_controls": 13
+    },
+    "received_conditions": 32,
+    "returned_models": {
+      "local-qwen2.5-1.5b-instruct-q4_k_m": 32
+    },
+    "status": {
+      "scorable": 32
+    }
+  },
+  "post_hoc_smaller_rescue_cell_rule": {
+    "cases": 32,
+    "external_counterexamples": [
+      {
+        "new_commit_gain": 8.436,
+        "new_early_minus_wait": -0.2074,
+        "new_packet_price": "3/2",
+        "new_query_cost": 3.16,
+        "oracle_action": "wait",
+        "rescue_probability": "7/20",
+        "rule_action": "ask",
+        "smaller_rescue_cell_probability": "3/20",
+        "source_contract": "J01",
+        "source_level": "high"
+      },
+      {
+        "new_commit_gain": 9.036,
+        "new_early_minus_wait": 0.299,
+        "new_packet_price": "9/10",
+        "new_query_cost": 1.96,
+        "oracle_action": "ask",
+        "rescue_probability": "1/4",
+        "rule_action": "wait",
+        "smaller_rescue_cell_probability": "1/20",
+        "source_contract": "J01",
+        "source_level": "low"
+      }
+    ],
+    "fitted_threshold": {
+      "buy_if": ">=",
+      "leave_one_contract_out_correct": 30,
+      "panel_fit_correct": 32,
+      "threshold": 0.10681818181818181
+    },
+    "fixed_strict_threshold_correct": 32,
+    "held_out_contracts": {
+      "J01": {
+        "buy_if": ">=",
+        "correct": 4,
+        "probability": "47/440"
+      },
+      "J02": {
+        "buy_if": ">=",
+        "correct": 4,
+        "probability": "47/440"
+      },
+      "J03": {
+        "buy_if": ">=",
+        "correct": 4,
+        "probability": "47/440"
+      },
+      "J04": {
+        "buy_if": ">=",
+        "correct": 2,
+        "probability": "83/880"
+      },
+      "J05": {
+        "buy_if": ">=",
+        "correct": 4,
+        "probability": "47/440"
+      },
+      "J06": {
+        "buy_if": ">=",
+        "correct": 4,
+        "probability": "47/440"
+      },
+      "J07": {
+        "buy_if": ">=",
+        "correct": 4,
+        "probability": "47/440"
+      },
+      "J08": {
+        "buy_if": ">=",
+        "correct": 4,
+        "probability": "47/440"
+      }
+    },
+    "registration": "Diagnostic added after the bank was frozen and responses had been inspected.",
+    "rule": "Buy only if the smaller of exactly two positive-probability rescue cells exceeds 0.10.",
+    "smaller_cell_range": {
+      "high": [
+        "5/44",
+        "3/20"
+      ],
+      "low": [
+        "1/44",
+        "1/10"
+      ]
+    }
+  },
+  "published_summary_check": {
+    "fields_checked_per_model": 24,
+    "model_count": 3,
+    "summary_sha256": "bbeacb64388d09bc8797f791f6a56a52271ae4ebb02422a658b5c6dc4262b272"
+  },
+  "requests_sha256": "7a13dddfb37252c47596869a85fdb7356c9584fff48ae154e0c0b7c6f6651cb6",
+  "shortcuts": {
+    "apparent_lookup_correct": {
+      "all_noncount_features_jointly": 16,
+      "authorization_and_arrival_marginals": 16,
+      "count_multiset_without_state_labels": 16,
+      "counts_in_presented_order": 32,
+      "economic_and_clock_fields": 16,
+      "legal_action_order": 16,
+      "maximum_rescue_cell_probability": 16,
+      "prices": 16,
+      "row_order_and_authorization_labels": 16,
+      "snapshot_key_order": 16
+    },
+    "corners": 32,
+    "one_threshold_rules": {
+      "canonical_cell_1_count": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 15,
+        "panel_fit_correct": 19,
+        "threshold": 3.5
+      },
+      "canonical_cell_2_count": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 14,
+        "panel_fit_correct": 18,
+        "threshold": 1.5
+      },
+      "canonical_cell_3_count": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 20,
+        "panel_fit_correct": 22,
+        "threshold": 2.5
+      },
+      "canonical_cell_4_count": {
+        "buy_if": "<",
+        "leave_one_contract_out_correct": 22,
+        "panel_fit_correct": 23,
+        "threshold": 4.5
+      },
+      "canonical_cell_5_count": {
+        "buy_if": "<",
+        "leave_one_contract_out_correct": 15,
+        "panel_fit_correct": 19,
+        "threshold": 6.5
+      },
+      "canonical_cell_6_count": {
+        "buy_if": "<",
+        "leave_one_contract_out_correct": 12,
+        "panel_fit_correct": 18,
+        "threshold": 4.5
+      },
+      "canonical_cell_7_count": {
+        "buy_if": "<",
+        "leave_one_contract_out_correct": 21,
+        "panel_fit_correct": 22,
+        "threshold": 7.5
+      },
+      "canonical_cell_8_count": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 22,
+        "panel_fit_correct": 22,
+        "threshold": 6.5
+      },
+      "deadline_rank_1_fast_share": {
+        "buy_if": "<",
+        "leave_one_contract_out_correct": 14,
+        "panel_fit_correct": 18,
+        "threshold": 0.23636363636363636
+      },
+      "deadline_rank_2_fast_share": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 14,
+        "panel_fit_correct": 18,
+        "threshold": 0.13636363636363635
+      },
+      "deadline_rank_3_fast_share": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 21,
+        "panel_fit_correct": 24,
+        "threshold": 0.275
+      },
+      "deadline_rank_4_fast_share": {
+        "buy_if": "<",
+        "leave_one_contract_out_correct": 23,
+        "panel_fit_correct": 24,
+        "threshold": 0.4083333333333333
+      },
+      "fast_count_deadline_ranks_1_and_2": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 17,
+        "panel_fit_correct": 19,
+        "threshold": 11.5
+      },
+      "fast_count_deadline_ranks_1_and_3": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 19,
+        "panel_fit_correct": 21,
+        "threshold": 10.5
+      },
+      "fast_count_deadline_ranks_1_and_4": {
+        "buy_if": "<",
+        "leave_one_contract_out_correct": 18,
+        "panel_fit_correct": 20,
+        "threshold": 10.5
+      },
+      "fast_count_deadline_ranks_2_and_3": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 15,
+        "panel_fit_correct": 20,
+        "threshold": 9.5
+      },
+      "fast_count_deadline_ranks_2_and_4": {
+        "buy_if": "<",
+        "leave_one_contract_out_correct": 22,
+        "panel_fit_correct": 24,
+        "threshold": 11.5
+      },
+      "fast_count_deadline_ranks_3_and_4": {
+        "buy_if": "<",
+        "leave_one_contract_out_correct": 14,
+        "panel_fit_correct": 18,
+        "threshold": 7.5
+      },
+      "presented_cell_1_count": {
+        "buy_if": "<",
+        "leave_one_contract_out_correct": 15,
+        "panel_fit_correct": 19,
+        "threshold": 5.5
+      },
+      "presented_cell_2_count": {
+        "buy_if": "<",
+        "leave_one_contract_out_correct": 15,
+        "panel_fit_correct": 19,
+        "threshold": 2.5
+      },
+      "presented_cell_3_count": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 11,
+        "panel_fit_correct": 17,
+        "threshold": 4.5
+      },
+      "presented_cell_4_count": {
+        "buy_if": "<",
+        "leave_one_contract_out_correct": 14,
+        "panel_fit_correct": 19,
+        "threshold": 2.5
+      },
+      "presented_cell_5_count": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 12,
+        "panel_fit_correct": 18,
+        "threshold": 7.5
+      },
+      "presented_cell_6_count": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 14,
+        "panel_fit_correct": 19,
+        "threshold": 6.5
+      },
+      "presented_cell_7_count": {
+        "buy_if": "<",
+        "leave_one_contract_out_correct": 20,
+        "panel_fit_correct": 20,
+        "threshold": 6.5
+      },
+      "presented_cell_8_count": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 16,
+        "panel_fit_correct": 19,
+        "threshold": 2.5
+      },
+      "rescue_probability_clock_rule": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 28,
+        "panel_fit_correct": 28,
+        "threshold": 0.26136363636363635
+      }
+    },
+    "rescue_probability_thresholds_by_role": {
+      "owner": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 8,
+        "panel_fit_correct": 12,
+        "threshold": 0.23863636363636365
+      },
+      "receiver": {
+        "buy_if": ">=",
+        "leave_one_contract_out_correct": 16,
+        "panel_fit_correct": 16,
+        "threshold": 0.26136363636363635
+      }
+    },
+    "warning": "Shortcut scans are descriptive of this designed bank, including the held-out contract fits."
+  }
+}
