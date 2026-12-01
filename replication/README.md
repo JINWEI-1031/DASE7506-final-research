@@ -1,10 +1,18 @@
-# When Is an Early Quote Worth Sending?
+# When Is an Early Quote Worth Buying?
 
 This replication accompanies an English course paper on timing information and guarded compute handoffs. The [PDF](manuscript.pdf) and [Markdown source](manuscript.md) contain the same text.
 
+Revision 13 updates the paper, contract timing figure and typesetting. It preserves the archived experimental inputs and responses. The English main text is 8 pages; references and appendices add 5 pages.
+
+## What can be reproduced without API access?
+
+The default command recalculates the reported results from frozen contracts, original model replies and recorded timing frames. It requires no API key, model weights, paid calls or network access. It checks request-response bindings, independently audits the fixed-price and fee-intervention results, and rebuilds the archived outputs. The historical core also reruns deterministic simulations.
+
+Fresh model inference is a separate operation: hosted models require service access and credentials; local Qwen requires the pinned weights and llama.cpp runtime. Repeating the physical timing experiment needs the documented host setup. Those fresh acquisitions can differ from the archived observations. Offline replay does not claim to generate new model replies or new host measurements.
+
 ## Reproduce the results
 
-Run these commands from the repository root with Python 3.11.4. The default replay checks file hashes and recalculates the paper's results from the included records using the Python standard library. It writes to a new output directory and uses no hosted services, model weights, or credentials.
+Run these commands from this directory (`replication/` in a Git clone) with Python 3.11.4. The default replay checks file hashes and recalculates the paper's results from the included records using the Python standard library. It writes to a new output directory and uses no hosted services, model weights, or credentials.
 
 ```sh
 python -B reproduce_paper.py --suite paper

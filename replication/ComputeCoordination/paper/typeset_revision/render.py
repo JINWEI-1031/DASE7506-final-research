@@ -36,11 +36,14 @@ def chromium_path(explicit):
 
 def render_blocks(tokens):
     html = MARKDOWN.renderer.render(tokens, MARKDOWN.options, {})
+    html = re.sub(r'(<p><img\b.*?</p>)\s*(<p><strong>Figure 1\.</strong>.*?</p>)',
+                  r'<div class="figure-block">\1\2</div>', html, flags=re.DOTALL)
 
     def wrap_table(match):
         table = match.group()
         headers = len(re.findall(r'<th[ >]', table.split('</tr>', 1)[0]))
-        variant = ' wide' if headers >= 6 else ''
+        variant = ' wide' if headers >= 6 or any(label in table.split('</tr>', 1)[0] for label in
+                    ('Decision study', 'Fully correct / assigned', 'Local configuration')) else ''
         return f'<div class="table-block{variant}">{table}</div>'
 
     return re.sub(r'<table>.*?</table>', wrap_table, html, flags=re.DOTALL)

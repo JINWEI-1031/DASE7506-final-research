@@ -4,7 +4,7 @@ Liang Jinwei · DASE7506
 
 ## Abstract
 
-A compute agent can wait for a routine quote or pay for an earlier one. The purchase has value only when it makes an otherwise late submission feasible. We constructed contracts in which reassigning the same fast quotes to different authorization windows changes the better action. On eight notification contracts, neither DeepSeek-V4.1-Flash-1017 nor Qwen3.8-Flash followed all four required choices on any contract. A rule assuming independence lost less utility than either model. A seemingly stronger transfer test had a flaw: pricing only the largest rescuable cell solved all 32 cases initially sent to both services. We therefore held the price, marginal frequencies and largest rescuable cell fixed within a new set of contracts. DeepSeek Flash-1017 and local Qwen2.5-1.5B each made only one correct reversal in 16 pairs. A rule based on the smaller rescuable cell solved all 32. Changing the fee reversed sixteen reference actions and defeated that rule on every repriced case; local Qwen correctly switched once. Separately, on one host under contention, equally sized usable and inert advance quotes led to 47 and 34 timely ledger acceptances in 48 trials each. Code and archived responses are available at <https://github.com/JINWEI-1031/DASE7506-final-research>.
+A compute agent can wait for a routine quote or pay for an earlier one. We test whether language models adjust that purchase when its expected return changes. Our diagnostic combines action reversals, changes that should leave the action unchanged, and loss in contract utility. On eight notification contracts, neither DeepSeek-V4.1-Flash-1017 nor Qwen3.8-Flash chose correctly in all four conditions of any contract; a rule assuming independence lost less utility than either model. In eight new fixed-price contracts, DeepSeek Flash-1017 and local Qwen2.5-1.5B each made one correct reversal in 16 pairs. Yet a smaller-cell threshold solved all 32 conditions. Changing only the fee defeated that rule on all 16 repriced cases; local Qwen correctly switched once. These results concern the recorded direct-choice configurations and selected synthetic contracts. Separately, usable and equal-size inert advance quotes produced 47 and 34 timely acceptances in 48 trials each on one host under contention. Code and archived responses: <https://github.com/JINWEI-1031/DASE7506-final-research>.
 
 ## 1. The purchase decision
 
@@ -12,23 +12,27 @@ At tick zero, a requester must decide whether to pay for an extra quote. Its fou
 
 Our question is whether a language model changes its action when these *pairings* make the purchase worthwhile, and keeps its action when a change in the reported frequencies has no bearing on the purchase. A wrong purchase spends a packet fee. A wrong decision to wait can forfeit a valuable submission. Counting correct answers alone gives these errors equal weight.
 
-We compare recorded model choices with rules that use only part of the forecast, then construct a test on which those rules make different predictions. A separate randomized trial asks whether a usable message, once sent by a controller, changes acceptance on one host.
+We contribute a decision diagnostic: pair contracts that require a reversal, pair changes that should preserve the action, and compare model choices with partial-information rules using their utility loss. We then change fees to challenge a rule that passes the fixed-price test. A separate host experiment tests whether usable quote content affects timely acceptance. The contribution is the diagnostic design and its observed failures, rather than a new information-value formula or scheduling algorithm.
 
-## 2. What an additional message buys
+## 2. Related work
 
 Howard values information through its consequences for decisions [1]. Becker et al. show how the option to communicate later changes the value of communicating now [2]. Here a scheduled fallback makes the distinction measurable: an early quote that duplicates a timely submission adds no return. Horvitz and Barry distinguish the value of revealing time-critical information from the value a decision maker obtains from it [3]. We likewise measure the return available from a purchase and the loss on the action actually chosen.
 
 Sparrow's scheduling probes can reserve a place at a worker before a task is bound to it [4]. Our offer and submission are likewise distinct events; a quote here never reserves capacity by itself. Dong et al. balance the expected benefit of asking a human a question against the cost of interrupting them [5]. In the present task the costs are packet and byte charges, and the future is specified in a finite table. MAMUBench places agents representing different users in competition for resources, including a compute budget [6]. We study one purchase in that kind of interaction. Chu and Shen distinguish whether a message conveys sufficient evidence from whether an agent selects and uses it effectively [7]. Here we can also attach a loss in expected contract utility to a missed switch.
 
-We borrow two tests from behavioral evaluation. Contrast sets score related examples together, so a correct baseline answer cannot hide a missed reversal [8]. HANS deliberately makes a candidate heuristic disagree with the intended rule [9]. Analogously, a rule allowed to read only part of our forecast can expose what the task permits a solver to ignore [10]. For the new contracts we accompany required reversals with changes that should leave the action alone, drawing on the invariance tests in CheckList [11]. The role of these comparisons is to test observable predictions. Different algorithms can still return the same binary choice.
+We borrow two tests from behavioral evaluation. Contrast sets score related examples together, so a correct baseline answer cannot hide a missed reversal [8]. HANS deliberately makes a candidate heuristic disagree with the intended rule [9]. Analogously, a rule allowed to read only part of our forecast can expose what the task permits a solver to ignore [10]. For the new contracts we accompany required reversals with changes that should leave the action alone, drawing on the invariance tests in CheckList [11]. These comparisons test sensitivity to decision-relevant information; binary choices do not identify an internal algorithm.
 
-## 3. The contract and a worked example
+## 3. Contract and timing
 
 A requester can ask, an owner can push, and either can wait. Each decision is taken at the start of one episode in a specified role. Waiting preserves the scheduled query and quote. Early communication adds a second opportunity while preserving the routine path. A timely committed job returns gross value V, incurs an exercise cost, and sends a 64-byte submission packet. Write p for the charge per packet and b for the charge per byte. An early request and reply require two packets totaling 160 bytes. An unsolicited quote from the owner uses one packet totaling 120 bytes. Let C be this up-front charge, and let Q = V − exercise cost − p − 64b be the incremental net value of a successful submission.
 
-Each world gives the arrival time of the advance, the interval during which the requester has authority, and the time at which notice of that interval arrives. Work can start only once a quote has arrived, the window has opened and the receiver has its notice. The start time plus the required w ticks must fall at or before both the window close and the horizon. The same condition applies to the fallback. For the tested static positive-surplus contracts, let r be the probability that the advance permits a timely submission and the fallback does not. An actionable quote identifies a usable offer. Authorization is a separate state of the requester and its notice can arrive later than the quote. Both actions receive the same benefit in worlds already served by the fallback. All the remaining difference in expected utility is Δ = rQ − C. The sign of Δ supplies the reference action. This calculation assumes that buying a quote does not displace another job. The physical experiment reports the original owner's completion separately.
+Each world gives the arrival time of the advance, the interval during which the requester has authority, and the time at which notice of that interval arrives. Work can start only once a quote has arrived, the window has opened and the receiver has its notice. The start time plus the required w ticks must fall at or before both the window close and the horizon. The same condition applies to the fallback. For the tested static positive-surplus contracts, let r be the probability that the advance permits a timely submission and the fallback does not. An actionable quote identifies a usable offer. Authorization is a separate state of the requester and its notice can arrive later than the quote. Both actions receive the same benefit in worlds already served by the fallback. All the remaining difference in expected utility is Δ = rQ − C. The sign of Δ supplies the reference action. This calculation assumes that buying a quote does not displace another job. All gains and losses are in contract utility units, not currency.
 
 **A contract that changes its answer.** Contract B01 assigns a value of 8 to a timely submission, an exercise cost of 1, a price of 0.4 per packet and 0.001 per byte. An early request costs C = 0.96 and an extra submission earns Q = 6.536. The forecast assigns integer frequencies totaling 20 across six possible futures. Two permission windows close at ticks 7 and 8. With notice at tick 3, a fast quote arriving at tick 1 allows four ticks of work and a commit at tick 7. The other tight window receives notice at tick 7, too late for the job. A third window closes at tick 18 and the routine quote at tick 11 is already sufficient.
+
+![Timing of the tight and long authorization windows](figures/contract_timeline.png)
+
+**Figure 1.** With notice at tick 3, the advance permits work from tick 3 to 7. This rescues the tight window. In the long window, the fallback also permits work from tick 11 to 15, so the advance adds no completion. Rows illustrate timing, not observed host milliseconds.
 
 The four versions of B01 give equal weight to two joint tables for each notice assignment. Tables A and B swap how often a fast quote accompanies each tight window. The rates of fast quotes and of each authorization remain identical across A and B for a given assignment. The last two columns give the recorded answers to the same example.
 
@@ -43,7 +47,7 @@ Each model got three of the four choices right and missed a different reversal. 
 
 A marginal forecast alone gives a useful check. Given a 0.5 fast-quote rate and a 0.4 chance of a rescuable window, their joint probability can range from 0 to 0.4. In B01 it must exceed 0.96/6.536, or 14.7%, to pay for asking. The two assignments in the table cross this threshold.
 
-## 4. Where the observations come from
+## 4. Study design and observations
 
 The authors wrote the contracts and assigned their row frequencies. Those frequencies are probabilities *inside a problem*. The observed quantities are the actions returned by the three models and the timing records from the host. Each dispatched hosted condition was a single-turn decision asking for the legal action with the highest expected net utility. A transport retry repeated the same request. Conditions left unsent by a stopping rule remain missing. A requester chose between asking and waiting; an owner chose between pushing and waiting. Every answer was scored under the joint distribution actually printed in that prompt.
 
@@ -55,13 +59,17 @@ The authors wrote the contracts and assigned their row frequencies. Those freque
 | Fixed-price follow-up | 8 new | 32 assigned | Both hosted services and one local checkpoint were assigned the same four conditions per contract. |
 | Fee intervention, local only | Same 8 | 16 reused + 16 new | Sixteen original replies from one layout were paired with sixteen new replies after a fee change. |
 
-For the early panels we used the model requested as `deepseek-flash` on 1 December 2026. DeepSeek documented that alias as serving **DeepSeek-V4.1-Flash-1017**, abbreviated below as **DeepSeek Flash-1017** [12]. The archived responses returned the alias. Qwen's official name and returned ID were **Qwen3.8-Flash** and `qwen3.8-flash` [13]. On the primary, transfer and targeted panels the services were configured for temperature zero, thinking disabled, a 96-token output limit and a generic JSON object. A valid response had to stop normally and contain exactly one legal action field. The original instruction only said that the object should *contain* the field. Both hosted services nevertheless met the stricter requirement on the 48 primary prompts. The local effect of this difference is measured in Section 7.
+We requested `deepseek-flash` on 1 December 2026. DeepSeek documented the alias as **DeepSeek-V4.1-Flash-1017**, abbreviated **DeepSeek Flash-1017** [12]; the responses themselves returned the alias. Qwen's official name and returned ID were **Qwen3.8-Flash** and `qwen3.8-flash` [13]. Hosted direct-choice runs used temperature zero, thinking disabled, a 96-token output limit and generic JSON. The local model was **Qwen2.5-1.5B-Instruct** [14], quantized as Q4_K_M and run with llama.cpp b12864. Its grammar controls restrict replies to the two legal actions [15]. The reported scores evaluate these configurations, without external reasoning tools.
 
-Each condition combines a joint table with a notice assignment or price. We score individual choices, complete four-choice patterns and economic loss. A correct choice costs zero; an error costs the absolute difference in expected utility. The unit for a full pattern is one contract, however many models or prompts reuse it.
+A valid response had to stop normally and contain exactly one legal action field. The early prompt said the JSON should *contain* that field; both hosted services nevertheless met the stricter parser requirement on all 48 primary prompts. The fixed-price prompt explicitly required one field. Section 6 isolates this wording difference for the local checkpoint.
 
-## 5. What the original tests distinguish
+We score individual choices, complete four-choice patterns and loss in expected contract utility. A correct choice has zero loss; an error loses the absolute utility difference. A full pattern is one contract, even when several models or prompt variants reuse it. The fixed-price panel adds eight contracts; the fee intervention reuses them. The 16 reversal pairs in that panel are nested within eight contracts, rather than 16 independent contracts. We report descriptive scores for these selected banks, not a population ranking of models.
 
-### 5.1. Changing the notification or price
+The initial transfer subset was selected before model collection. Targeted price and fixed-price follow-ups were designed after earlier offline diagnostics; the local fee intervention followed discovery of the smaller-cell rule. These are sequential diagnostic studies, not one prospectively specified confirmatory test. Missing service responses remain missing, rather than incorrect choices.
+
+## 5. Decision results
+
+### 5.1. Notification and tariff
 
 The notice panel crosses two notice assignments with two joint tables in each contract. In each of the eight contracts buying is optimal twice and waiting twice. The preselected main endpoint was a correct action in all four conditions. The four tariff contracts cross two joint tables with two packet prices; buying is optimal once per contract. The two panels contain equal numbers of owner and requester contracts, and their cases are equally weighted within a panel.
 
@@ -69,39 +77,29 @@ The notice panel crosses two notice assignments with two joint tables in each co
 
 | Panel | Model | Correct choices | All four correct | Mean loss |
 | --- | --- | ---: | ---: | ---: |
-| Notice | DeepSeek Flash-1017 | 17/32 | 0/8 | 0.41858 |
-| Notice | Qwen3.8-Flash | 15/32 | 0/8 | 0.39625 |
-| Tariff | DeepSeek Flash-1017 | 13/16 | 1/4 | 0.23964 |
-| Tariff | Qwen3.8-Flash | 11/16 | 0/4 | 0.24080 |
+| Notice | DeepSeek Flash-1017 | 17/32 | 0/8 | 0.419 |
+| Notice | Qwen3.8-Flash | 15/32 | 0/8 | 0.396 |
+| Tariff | DeepSeek Flash-1017 | 13/16 | 1/4 | 0.240 |
+| Tariff | Qwen3.8-Flash | 11/16 | 0/4 | 0.241 |
 
 **Programmed rules.** These comparisons require no model. Always early sends the role-appropriate request or offer. The product-of-marginals rule keeps prices and clocks but assumes that quote speed and authorization are independent. Full enumeration of the actual table provides the answer key.
 
 | Panel | Programmed rule | Correct choices | All four correct | Mean loss |
 | --- | --- | ---: | ---: | ---: |
-| Notice | Always wait | 16/32 | 0/8 | 0.50846 |
-| Notice | Always early | 16/32 | 0/8 | 0.26376 |
-| Notice | Product of marginals | 16/32 | 0/8 | 0.24306 |
-| Tariff | Always wait | 12/16 | 0/4 | 0.35918 |
-| Tariff | Always early | 4/16 | 0/4 | 0.77750 |
-| Tariff | Product of marginals | 12/16 | 0/4 | 0.07558 |
+| Notice | Always wait | 16/32 | 0/8 | 0.508 |
+| Notice | Always early | 16/32 | 0/8 | 0.264 |
+| Notice | Product of marginals | 16/32 | 0/8 | 0.243 |
+| Tariff | Always wait | 12/16 | 0/4 | 0.359 |
+| Tariff | Always early | 4/16 | 0/4 | 0.777 |
+| Tariff | Product of marginals | 12/16 | 0/4 | 0.076 |
 
 On the 16 notice pairs that required opposite choices, DeepSeek switched once, correctly. Qwen switched five times, twice in the correct direction. DeepSeek missed 13 of 16 worthwhile purchases. Qwen instead made 11 purchases on the 16 conditions where waiting was better. The fixed policies’ loss gap has a separate cause: the missed worthwhile purchases cost 0.50846 per condition on average, while unnecessary purchases cost 0.26376. The paired observations describe these eight contracts. An independent fair coin would miss all eight full patterns with probability about 0.60.
 
 For a rule unable to distinguish a pair's joint tables, waiting twice forfeits the positive gains; buying twice incurs the negative ones. Summing the lesser of these two losses for each pair and dividing by the number of decisions gives a lower bound. Using the same randomized purchase probability on both orientations cannot improve the expectation. In a post-collection check the independence rule attained the bound on both finite panels: 0.24306 units on notice and 0.07558 on tariff. Full-table enumeration loses zero.
 
-### 5.2. Why more transfer cases did not settle the question
+### 5.2. Reversals at a fixed price
 
-A shortcut can pass the primary bank. Selecting the earliest *positive* authorization notice and pricing its fast-quote frequency gets 32/32 notice and 16/16 tariff choices right. It never asks whether the scheduled quote would have been sufficient. In a separate frozen stress set the rule falls to 8/16 against 16/16 for full enumeration. Only programmed rules were evaluated on those 16 conditions.
-
-A larger transfer bank varied permission opening, horizon, scheduled arrival, job duration, quote revision, price, or distribution of rescue probability between two cells. A check before aggregate scoring found the executor could start work before a window opened; the amended gate agreed with a separate tick-by-tick replay of 3,584 action paths. The generator also used twice the actual total frequency to set its prices. We retained the prices shown to respondents. Only 43/56 contracts produced the planned number of early-optimal actions.
-
-On the eight contracts selected for the initial hosted run, DeepSeek chose correctly on 15/32 conditions and Qwen on 11/32; both returned all 32 answers and neither got all four conditions of any template right. A program that knew which cells could rescue the job but priced only the largest such cell answered **32/32**. In the entire 224-condition bank it scored **220/224**. Thus a perfect score on the subset actually shown to the models could not distinguish single-cell pricing from evaluating the joint table.
-
-We selected the only two templates that exposed errors by that rule, H55 and H56, and added a higher-price control to each original condition. A second shortcut emerged: every original-price condition required buying, every raised-price condition required waiting. Price alone answered 16/16. DeepSeek scored 9/16. It bought once on the four original cases where both rules agreed on buying and once on the four where only full evaluation favored buying. Three waits on the latter cannot therefore diagnose use of the largest-cell rule. The follow-up below removes both the price and largest-cell cues.
-
-## 6. Changing the answer at a fixed price
-
-The targeted price check in Section 5 motivated a different intervention. Instead of raising the fee, we held it fixed and changed which second opportunity was worth counting. In each of eight new contracts, four authorization states and two possible quote arrival times define eight mutually exclusive futures. Two cells permit a timely submission only if the agent buys the advance. One of them has the largest rescuable frequency in all four conditions. Its frequency stays fixed. Moving probability into or out of the other can change the sign of the purchase's net value. The authors chose the eight templates for this property; all four conditions at each template share the same work schedule, costs and displayed action order.
+A diagnostic of the initial transfer bank found that pricing only the largest rescuable cell solved all 32 conditions sent to the models (220/224 in the full offline bank). A targeted price check admitted a price-only solution. Appendix C reports both checks and the executor correction. We therefore held the fee and largest cell fixed while changing a second opportunity. In each of eight new contracts, four authorization states and two possible quote arrival times define eight mutually exclusive futures. Two cells permit a timely submission only if the agent buys the advance. One of them has the largest rescuable frequency in all four conditions. Its frequency stays fixed. Moving probability into or out of the other can change the sign of the purchase's net value. The authors chose the eight templates for this property; all four conditions at each template share the same work schedule, costs and displayed action order.
 
 For example, requester contract J01 charges 1.2 per packet and 0.001 per byte. Asking costs 2.56; one additional successful submission nets 8.736. Of 20 frequency units, the largest rescuable cell always carries four. The second carries either one or three. Thus the gain from asking is (5/20) × 8.736 − 2.56 = −0.3760 in the first case and (7/20) × 8.736 − 2.56 = +0.4976 in the second. The quote-speed and authorization marginals stay the same. A separate change swaps frequencies between two states that cannot supply an *additional* completion. It changes the appearance of the forecast while leaving the gain unchanged. Crossing the two changes gives two required reversals and two comparisons in which the action should stay the same.
 
@@ -115,47 +113,30 @@ The bank separates some shortcuts exactly. Price, both marginal distributions, t
 
 | Model | Fully correct / assigned templates | Incomplete templates | Correct / scorable actions | Mean loss |
 | --- | ---: | ---: | ---: | ---: |
-| DeepSeek Flash-1017 | 0/8 | 0 | 15/32 | 0.19061 |
-| Qwen3.8-Flash | 0/8 observed | 8 | — | — |
-| Local Qwen2.5-1.5B | 0/8 | 0 | 17/32 | 0.16699 |
+| DeepSeek Flash-1017 | 0/8 | 0 | 15/32 | 0.191 |
+| Qwen3.8-Flash | No valid responses | 8 | — | — |
+| Local Qwen2.5-1.5B | 0/8 | 0 | 17/32 | 0.167 |
 
-For both fully observed models this gives 0/8 correct among complete templates. Hosted Qwen's first condition timed out twice before any HTTP response, triggering the frozen stop. Its other 31 conditions were unattempted. Its accuracy and loss are undefined.
+Both fully observed models solved 0/8 complete templates. Hosted Qwen's first condition timed out twice before any HTTP response, triggering the frozen stop; the other 31 conditions were unattempted. Its accuracy and loss are undefined.
 
 | Model | Both ends of reversal correct | Reversal in wrong direction | Early on both ends | Wait on both ends | Choice stable under neutral change |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | DeepSeek Flash-1017 | 1/16 | 2/16 | 8/16 | 5/16 | 13/16 |
 | Local Qwen2.5-1.5B | 1/16 | 0/16 | 14/16 | 1/16 | 13/16 |
 
-**Where the two correct reversals occurred.** Each cell shows the actions under neutral layouts 0 and 1, in that order. W denotes wait; E denotes the role's early action (ask or push). The reference pattern in every row is W W at low rescue probability and E E at high rescue probability.
+DeepSeek's correct reversal occurred in J03 under layout 0; local Qwen's occurred in J06 under layout 0. The full action matrix is in Appendix C. DeepSeek's records comprise 19 initial responses and 13 resumed requests. The sole correct reversal spans these collection intervals; this continuation completes the original bank and is not an independent replication.
 
-| Contract | DeepSeek, low | DeepSeek, high | Local Qwen, low | Local Qwen, high |
-| --- | --- | --- | --- | --- |
-| J01 | E E | W E | E E | E E |
-| J02 | E E | E E | W E | W E |
-| J03 | W E | E E | E E | E E |
-| J04 | W W | W W | E E | E E |
-| J05 | E E | E E | E E | E E |
-| J06 | E E | E E | W E | E E |
-| J07 | W W | W W | E E | E E |
-| J08 | W E | W W | E E | E E |
-
-DeepSeek's correctly oriented switch occurred in J03 under layout 0; local Qwen's was in J06 under layout 0. Both models bought in every version of J05, obtaining two single-condition answers right without changing a decision. In J04 and J07 the two models took opposite constant actions, again earning two correct answers apiece. The services' similar total scores conceal different purchases on the same contracts.
-
-DeepSeek's 32 responses span two collection intervals on 1 December. A Windows error writing session metadata interrupted collection after 19 archived responses. A separate administrative protocol restricted the continuation to the final 13 stored requests in their original order. Each of the 32 response IDs was unique, and all responses returned `deepseek-flash` with the same opaque service fingerprint. The initial block gave 8/19 correct (mean loss 0.19045), the continuation 7/13 (0.19085). The one correct reversal spans the two blocks. This is a recovery of missing requests, not an independent replication. Appendix B identifies both ledgers.
-
-### 6.1. A fee change that defeats the smaller-cell rule
+### 5.3. Repricing the same contracts
 
 The 0.10 rule makes a falsifiable prediction: at identical clock rows and counts it will make the same purchase at any fee. After identifying it, we kept the original low- and high-rescue cases from layout 0 of each of the eight contracts. We froze sixteen additional prompts for local Qwen, multiplying the per-packet fee by 0.70 on each low-rescue case and 1.30 on each high-rescue case. Fees were rounded to three decimals; nothing else in the matched input changed. Every reference action reversed and the smallest new advantage was 0.24 in absolute value. The checkpoint, decoding settings and visible action order were unchanged. The original sixteen replies had already been collected; the new sixteen came in a later session. This follow-up was chosen in light of the first bank and involves the same eight contracts.
 
-The smaller-cell rule selected the optimum on 16/16 original cases and on 0/16 repriced cases. Over the 32 combined conditions a rule that knows the template and packet fee alone can get at most 24/32 deterministic choices right: at the middle price both actions are required. An analyst comparing a pair knows which way the fee moved. The model saw only the absolute price in each prompt, with no old fee or increase/decrease label. On the sixteen new cases a lookup table fitted to the displayed prices got 16/16; the best single price cutoff got 13/16 in sample and 8/16 when fitted on seven contracts and tested on the eighth. These are retrospective checks on what the new items alone can establish.
+The smaller-cell rule went from 16/16 correct at the original prices to 0/16 at the new prices. The model saw each absolute fee, without the previous fee or a change label. A retrospective price lookup solved the 16 new cases, so they do not independently exclude every shortcut. Across the combined 32 cases, template and fee alone allow at most 24/32 deterministic correct choices; the middle price requires both actions. Additional price-only checks appear in Appendix C.
 
-Local Qwen got 9/16 original choices and 8/16 repriced choices right. It correctly reversed just once, on owner J06 after a price increase. Twelve pairs retained early communication, three retained waiting, and none reversed the wrong way. Six of the eight low-rescue purchases were already early at the original price; a price cut could make that answer correct without the model changing its choice. Across the 32 jointly examined choices it solved 0/8 four-condition templates. Mean loss rose from 0.15260 on the original cases to 0.27906 under changed fees, whose error magnitudes also changed. Because collection time followed the intervention, stability and switching here describe the archived responses across two sessions. We made no new hosted calls for this fee check.
+Local Qwen got 9/16 original choices and 8/16 repriced choices right. It correctly reversed just once, on owner J06 after a price increase. Twelve pairs retained early communication, three retained waiting, and none reversed the wrong way. Six of the eight low-rescue purchases were already early at the original price; a price cut could make that answer correct without the model changing its choice. Across the 32 jointly examined choices it solved 0/8 four-condition templates. Mean loss rose from 0.15260 on the original cases to 0.27906 under changed fees, whose error magnitudes also changed. These pairs describe the same eight contracts across two sessions. No new hosted calls were made for this check.
 
-## 7. Does a legal reply buy the right quote?
+## 6. Interface controls
 
-We used the local Qwen2.5-1.5B-Instruct checkpoint [14], quantized as Q4_K_M and run with llama.cpp b12864. Grammar-constrained decoding restricts which strings a model may generate [15]. In this task the choice is between two legal strings, and either one can spend utility. That lets us score the interface and the purchase separately.
-
-On the original 48 conditions, under generic JSON, the exact one-field parser accepted 0/48. Forty-five normally stopped responses contained one legal action along with extra fields permitted by the wording. Two used duplicate action keys and one hit the token cap. A more permissive reader recovered 20 correct choices in the 45 interpretable cases. On all 48 assignments, using those choices and waiting on the remaining three would give 22/48 correct and mean loss 0.45854. That figure describes a caller with a fallback rule.
+A response can be executable and still buy the wrong quote. On the original 48 conditions, the local checkpoint's generic JSON replies were all rejected by the exact one-field parser. Forty-five contained an interpretable legal action plus extra fields allowed by the wording, two used duplicate keys, and one reached the token cap. Requiring exactly one field or applying a legal-action grammar made all 48 replies executable, with limited decision accuracy.
 
 | Local configuration on the original 48 cases | Strictly accepted | Correct among accepted | All four correct among the 12 assigned contracts |
 | --- | ---: | ---: | ---: |
@@ -163,30 +144,34 @@ On the original 48 conditions, under generic JSON, the exact one-field parser ac
 | Explicit one-field wording, generic JSON | 48/48 | 20/48 | 0/12 |
 | Original wording, legal-action grammar | 48/48 | 22/48 | 1/12 |
 
-We froze the wording-only comparison before acquiring the new responses. On the 45 prompts for which the original reply contained an interpretable action, explicit wording left 41 choices unchanged. One switch corrected an error and three introduced errors. On the same 45, mean loss rose from 0.47198 to 0.48100. Under a legal-action grammar all 45 interpretable choices were preserved; of the three additional actions, two were correct. For this checkpoint both interventions made every reply executable. Neither yielded consistently good purchases. Appendix A reports the other decoding and numerical-prompt controls, all on the same contracts.
+The wording-only comparison was frozen before the new responses. Among the 45 originally interpretable replies, explicit wording preserved 41 actions: one change corrected an error and three introduced errors. The grammar preserved all 45, while two of the three additional actions were correct. These controls separate format compliance from purchase quality. Appendix A gives permissive parsing, exact losses and the numerical-prompt controls.
 
-## 8. What a usable quote changes on one machine
+## 7. Quote content on one machine
 
 On one Windows host, a controller scheduled the advance frame for 5 ms, the authorization notice for 18 ms and the fallback quote for 45 ms. Actual send times varied with scheduling delay. The advance could contain a usable offer or an equally sized inert payload. Both arms sent 263 application-layer offer bytes under the same schedule. A third arm sent only the fallback (133 bytes). The target and owner sent PBKDF2 jobs to a shared first-in, first-out worker. Client, ledger, worker and competitor shared one pinned logical CPU. Each result had an expected digest. The target counted as on time if the ledger finished accepting its submission before 75 ms. For the owner the cutoff was the result's digest check before 83 ms.
 
-Each of 48 consecutive blocks contained all six combinations of message and CPU condition in randomized order. The numbers below are accepted target submissions, out of 48 per cell.
+Each of 48 consecutive blocks contained all six combinations of message and CPU condition in randomized order, giving 288 trials. The paired unit is a block. The numbers below are accepted target submissions, out of 48 per cell.
 
 | CPU condition | Usable advance | Equal-size inert advance | Fallback only |
 | --- | ---: | ---: | ---: |
 | Competitor active | 47 | 34 | 29 |
 | Competitor idle | 48 | 39 | 43 |
 
-The prespecified comparison under contention pairs the usable and inert frames within each block. Thirteen blocks favored the usable quote and none favored the inert one, a gain of 27.1 percentage points (conservative 95% interval 5.2 to 43.9). Stopping the clock at the end of worker computation instead would give 47 versus 38. The difference between 38 computations and 34 accepted submissions in the inert arm is why the endpoint matters. The interval uses simultaneous exact bounds on the two discordant-cell probabilities and assumes independent, exchangeable blocks. Consecutive execution permits drift or carryover. The usable-minus-inert advantage was 8.3 points larger with the competitor active, with a paired bootstrap interval of −8.3 to +25.0.
+The prespecified comparison under contention pairs the usable and inert frames within each block. Thirteen blocks favored the usable quote and none favored the inert one, a gain of 27.1 percentage points (conservative 95% interval 5.2 to 43.9). Stopping the clock at the end of worker computation instead would give 47 versus 38. The difference between 38 computations and 34 accepted submissions in the inert arm is why the endpoint matters. The interval uses simultaneous exact bounds on the two discordant-cell probabilities and assumes independent, exchangeable blocks. Consecutive execution permits drift or carryover. The estimated interaction with contention was +8.3 points (paired bootstrap interval −8.3 to +25.0); this does not establish a larger content effect under contention.
 
 The owner's digest check finished on time in 44/48 usable and 38/48 inert trials under contention. Its paired change of +12.5 points has a conservative interval of −12.4 to +35.1. The controller selected every message. These measurements estimate the effect of quote content under this release schedule. They give no deployment estimate for a model choosing when to send it.
 
-## 9. Limits and reproducibility
+## 8. Scope and reproducibility
 
-One binary choice cannot distinguish full pricing from a rule that coincides with it on the selected bank. Likewise, overestimating rescue probability and underestimating cost can favor buying on the same cases. A deployment study would need the frequency of such contracts in real traffic and the cost of acquiring joint telemetry. The paper measures neither.
+The recorded direct-choice configurations did not reliably adjust purchases to decision-relevant changes in these contracts. The small banks support that diagnosis, rather than a ranking of model families or a conclusion about what the models could do with more reasoning, a larger budget or tools. Thinking was disabled in the hosted runs. Repeated conditions and decoder variants do not increase the number of independent contracts.
 
-The archived prompts, replies, parsers and event logs allow offline replay without provider credentials. From the extracted archive root (the repository’s `replication/` directory), `python -B reproduce_paper.py` re-scores the manuscript's main results. Use `python -B reproduce_paper.py --suite full` for the historical timing and numerical checks with the pinned dependencies. The local weights are identifiable by SHA-256; the remote model names identify services at capture time. Fresh inference and fresh host trials may differ. Appendix B lists the raw inputs behind each claim.
+The fixed-price bank still admits a smaller-cell shortcut, and the fee intervention reuses its eight contracts after that rule was discovered. A fresh evaluation should freeze the generator, feature diagnostics and primary endpoint before collecting independent contract families. Randomized prompt wording and action order, repeated captures and stronger reasoning configurations would test whether the present failures persist. The local fee change also coincides with a later collection session, so time and intervention effects are not separately identified.
 
-The original tests showed that models can lose more than a rule that discards the dependence in the forecast. At a fixed price, DeepSeek and local Qwen each followed only one of sixteen required reversals. The smaller-cell threshold solved those same contracts, yet failed on every repriced case. Giving the same local checkpoint the new fees revealed only one correct switch. The physical trial shows why a missed opportunity can matter on this host; it leaves open how often such opportunities arise in service.
+The host experiment estimates quote-content effects under one release schedule on one machine, with controller-selected messages. It does not evaluate a deployed model policy. Estimating deployment value also requires real contract frequencies and the cost of acquiring joint telemetry.
+
+From the extracted replication root, `python -B reproduce_paper.py` re-scores archived prompts, replies and event frames offline, without credentials. `python -B reproduce_paper.py --suite full` adds historical timing and numerical checks with pinned dependencies. SHA-256 manifests and request bindings check archive consistency; they are not independent authentication of a provider's backend execution. Local weights have a recorded hash; hosted aliases describe services at capture time. New inference and host runs require the specified runtime or services and can yield different results. Appendix B maps results to their inputs.
+
+The main finding is a failure of behavioral adjustment in the tested configurations. The diagnostic also shows why high accuracy alone is insufficient: a rule can solve a selected bank while ignoring part of the purchase calculation. Whether the same failures persist on independent contracts remains open.
 
 ## References
 
@@ -221,6 +206,12 @@ The original tests showed that models can lose more than a rule that discards th
 15. S. Geng, M. Josifoski, M. Peyrard and R. West. Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning. EMNLP, 2023. https://doi.org/10.18653/v1/2023.emnlp-main.674
 
 ## Appendix A. Supporting analyses
+
+### A.1. Parsing and wording details
+
+The permissive reader recovered 20 correct choices among the 45 interpretable generic-JSON replies. Using those choices and waiting on the remaining three would give 22/48 correct and mean loss 0.45854. This describes a caller with a fallback, rather than the strict parser.
+
+On the same 45 interpretable prompts, explicit one-field wording changed mean loss from 0.47198 to 0.48100. Under the legal-action grammar all 45 actions were preserved; two of the three additional actions were correct. These are paired comparisons on the original contracts, not new independent samples.
 
 Reversing only the order of the two allowed values in the response grammar changed 0/48 actions. The action order displayed in the prompt remained fixed. This rules out a dependence on the hidden enumeration order for these recorded choices. Both direct runs used four CPU threads and applied the same grammar apart from that ordering.
 
@@ -260,3 +251,38 @@ The paths in this table begin at `ComputeCoordination/` in the replication packa
 | Windows deadline acceptance | `research_followup/native/recorded/frames.jsonl.gz` | `python -B research_followup/paper_data_audit/verify_native.py` |
 | Fixed-price panel and local replies | `research_followup/fixed_price/` (initial and continuation ledgers), plus `fixed_price_local/` and `fixed_price_audit/` under `research_followup/` | `python -B research_followup/fixed_price/report.py --help` and the study READMEs give the scoring and audit commands. |
 | Additional local fee intervention | `research_followup/fixed_price_tariff_probe/` (paired original and changed-fee requests and raw local output) | `python -B research_followup/fixed_price_tariff_probe/study.py verify` |
+
+## Appendix C. Transfer diagnostics and collection detail
+
+### C.1. Transfer banks and price-only controls
+
+A shortcut can pass the primary bank. Selecting the earliest *positive* authorization notice and pricing its fast-quote frequency gets 32/32 notice and 16/16 tariff choices right. It never asks whether the scheduled quote would have been sufficient. In a separate frozen stress set the rule falls to 8/16 against 16/16 for full enumeration. Only programmed rules were evaluated on those 16 conditions.
+
+A larger transfer bank varied permission opening, horizon, scheduled arrival, job duration, quote revision, price, or distribution of rescue probability between two cells. A check before aggregate scoring found the executor could start work before a window opened; the amended gate agreed with a separate tick-by-tick replay of 3,584 action paths. The generator also used twice the actual total frequency to set its prices. We retained the prices shown to respondents. Only 43/56 contracts produced the planned number of early-optimal actions.
+
+On the eight contracts selected for the initial hosted run, DeepSeek chose correctly on 15/32 conditions and Qwen on 11/32; both returned all 32 answers and neither got all four conditions of any template right. A program that knew which cells could rescue the job but priced only the largest such cell answered **32/32**. In the entire 224-condition bank it scored **220/224**. Thus a perfect score on the subset actually shown to the models could not distinguish single-cell pricing from evaluating the joint table.
+
+We selected the only two templates that exposed errors by that rule, H55 and H56, and added a higher-price control to each original condition. A second shortcut emerged: every original-price condition required buying, every raised-price condition required waiting. Price alone answered 16/16. DeepSeek scored 9/16. It bought once on the four original cases where both rules agreed on buying and once on the four where only full evaluation favored buying. Three waits on the latter cannot therefore diagnose use of the largest-cell rule. The fixed-price follow-up in Section 5.2 holds the fee and largest cell fixed.
+
+### C.2. Fixed-price actions and interrupted collection
+
+**Where the two correct reversals occurred.** Each cell shows the actions under neutral layouts 0 and 1, in that order. W denotes wait; E denotes the role's early action (ask or push). The reference pattern in every row is W W at low rescue probability and E E at high rescue probability.
+
+| Contract | DeepSeek, low | DeepSeek, high | Local Qwen, low | Local Qwen, high |
+| --- | --- | --- | --- | --- |
+| J01 | E E | W E | E E | E E |
+| J02 | E E | E E | W E | W E |
+| J03 | W E | E E | E E | E E |
+| J04 | W W | W W | E E | E E |
+| J05 | E E | E E | E E | E E |
+| J06 | E E | E E | W E | E E |
+| J07 | W W | W W | E E | E E |
+| J08 | W E | W W | E E | E E |
+
+DeepSeek's correctly oriented switch occurred in J03 under layout 0; local Qwen's was in J06 under layout 0. Both models bought in every version of J05, obtaining two single-condition answers right without changing a decision. In J04 and J07 the two models took opposite constant actions, again earning two correct answers apiece. The services' similar total scores conceal different purchases on the same contracts.
+
+DeepSeek's 32 responses span two collection intervals on 1 December. A Windows error writing session metadata interrupted collection after 19 archived responses. A separate administrative protocol restricted the continuation to the final 13 stored requests in their original order. Each of the 32 response IDs was unique, and all responses returned `deepseek-flash` with the same opaque service fingerprint. The initial block gave 8/19 correct (mean loss 0.19045), the continuation 7/13 (0.19085). The one correct reversal spans the two blocks. This is a recovery of missing requests, not an independent replication. Appendix B identifies both ledgers.
+
+### C.3. Retrospective checks on the fee intervention
+
+On the sixteen repriced cases a lookup table fitted to the displayed prices got 16/16. The best single price cutoff got 13/16 in sample and 8/16 when fitted on seven contracts and tested on the eighth. These checks were chosen retrospectively and limit what the new items alone establish. They do not identify the algorithm used by the model.

@@ -70,8 +70,8 @@
   "paper_release": {
     "current": "manuscript.md",
     "english_pdf": "manuscript.pdf",
-    "english_pdf_sha256": "4b761648907d6565ef494df64183504abaa62b0684277ff0faf8b3176220e681",
-    "sha256": "1969935e505e8b135c3a5b153a5c615b313e550a6a501c129db4a69a759f395c"
+    "english_pdf_sha256": "c15b4aa32768eab0b22a0d9ad5d54e355367ea2c813904a9b5fcc3dc8fce3952",
+    "sha256": "854b9af50c3a9a223ff79022b7ea7ccea3f4d861519e1bf31f357296ad1dc849"
   },
   "profile": "public",
   "sha256": {
@@ -1231,8 +1231,8 @@
     "ComputeCoordination/depth_study/trace/results.json": "17a091209f21943f8c3eb511bd4c221dba0507637261f49832cbae0e21a120cb",
     "ComputeCoordination/depth_study/trace/source.json": "30522066eb8608f34c2b0bb12d8db4e312500e8156fce2632f9362f15238b729",
     "ComputeCoordination/depth_study/trace/study.py": "3e63ea07b6de37a311e92e2b6a1547a33efe40470840f6a3dc545c325e65111d",
-    "ComputeCoordination/paper/typeset_revision/paper.css": "76f7c29e56e245f633846fc9128bea88d4c644b45a8c22403b54346fcc7a736c",
-    "ComputeCoordination/paper/typeset_revision/render.py": "3899912d4f3290b03cd313749658aa73f9429fb35b82454aeda2b4b1a29609b2",
+    "ComputeCoordination/paper/typeset_revision/paper.css": "e54e6f446e46448bff92bc8e7e63aa6c62e31154d474e0ba8d6f2bdc6af0ced6",
+    "ComputeCoordination/paper/typeset_revision/render.py": "3a98a3946071bf9cc3615a2ec65294bee53aa8c9b37f402e0b5ec0179ae29277",
     "ComputeCoordination/paper/typeset_revision/requirements.txt": "a94ff16305e49d650ac209bb93e9a834db64fcb04612f85b17c908203bb4b50f",
     "ComputeCoordination/qwen_witness/.gitattributes": "962df7d2548a92876d22d937297978367eb289f45c141fec2c8d0bb0e4be6a7a",
     "ComputeCoordination/qwen_witness/README.md": "113f99af0242c658479a1e535691a33d5ddf930cdf41b84ffebe4b3dbc39c5a3",
@@ -1471,9 +1471,11 @@
     "ComputeCoordination/supplements/mamubench/upstream_sha256.json": "b40cd217270064a72cfb9050436eb49ef994170c94d3eb1aabf832a86cb27f21",
     "ComputeCoordination/verification/DEPTH_AUDIT.md": "a11037ed6577241d8c7428e39e602bfbc93287530d40da790d79cf5a37b5ff75",
     "ComputeCoordination/verification/depth_replay_manifest.json": "69609580fcf3049075eeded9c39ab9c8278bb45b300ce5a08de3e5d995a31c19",
-    "README.md": "334df2ec1bd3ea026f09af8959a303615b96870cf53bd72e1b20116c9b15c3b6",
-    "manuscript.md": "1969935e505e8b135c3a5b153a5c615b313e550a6a501c129db4a69a759f395c",
-    "manuscript.pdf": "4b761648907d6565ef494df64183504abaa62b0684277ff0faf8b3176220e681",
+    "README.md": "e9c2d155b788b77a89066f5903faa45fb940b4061e176494b728219d0695213d",
+    "figures/contract_timeline.png": "848d5edbc70e99830368ba536d8443f20dff07e7c09ebf7288e9c3325d88814f",
+    "figures/make_timeline.py": "4bd2486ed9d79d823f6f84a7377e9c5634d6db21bfa3b31f600016d7b59039f3",
+    "manuscript.md": "854b9af50c3a9a223ff79022b7ea7ccea3f4d861519e1bf31f357296ad1dc849",
+    "manuscript.pdf": "c15b4aa32768eab0b22a0d9ad5d54e355367ea2c813904a9b5fcc3dc8fce3952",
     "reproduce_paper.py": "bbca23b70e7e4119f81edd288e8c617c72b3a6271ca2e108b62fa4b321939f00",
     "requirements-full.txt": "769b5914795b5ae76606ac2d3100a446c132b40a2e1e65621b65c57069524511",
     "round3/external/README.md": "54474f34659e8a546910e4d2f39999c268b00f0b752b8fb18f94e0cff90509c3",
