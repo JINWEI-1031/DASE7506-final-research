@@ -1,5 +1,0 @@
-requests==2.34.2
-urllib3==1.26.16
-certifi==2026.7.22
-idna==3.4
-charset-normalizer==3.2.0

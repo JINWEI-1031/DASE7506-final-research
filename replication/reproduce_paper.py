@@ -138,30 +138,23 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=Path("paper_replay_logs"), help="new output directory")
     parser.add_argument("--suite", choices=("paper", "full", "verify"), default="paper",
-                        help="paper results, full historical suite, or hashes only")
-    parser.add_argument("--check-pdf", action="store_true",
-                        help="Compare PDF text against the manuscript and verify the page limit")
-    parser.add_argument("--sdsc", type=Path)
-    parser.add_argument("--hpc2n", type=Path)
-    parser.add_argument("--azure", type=Path)
+                        help="main paper, paper plus retained Appendix A evidence, or hashes only")
+    parser.add_argument("--check-pdf", action="store_true", help="Verify PDF text and page layout")
     args = parser.parse_args()
-    root = Path(__file__).resolve().parent
-    output = args.out.resolve()
     if sys.version_info < (3, 11):
         parser.error("Python 3.11 or later is required")
+    root = Path(__file__).resolve().parent
+    output = args.out.resolve()
     if output.exists():
         parser.error("Choose a new output directory")
     inventory = verify_inventory(root)
-    release = inventory.get("paper_release", {})
-    if args.check_pdf and (args.suite == "verify" or "english_pdf" not in release):
-        parser.error("--check-pdf requires a revised release and the paper or full suite")
+    release = inventory["paper_release"]
     if args.suite == "verify":
+        if args.check_pdf:
+            parser.error("Use --check-pdf with paper or full")
         print(f"Verified {len(inventory['sha256'])} evidence files.")
         return
-    if (args.sdsc is None) != (args.hpc2n is None):
-        parser.error("Supply both --sdsc and --hpc2n")
     output.mkdir(parents=True)
-    fixed_verification = None
     with TemporaryDirectory(prefix="7506-paper-") as temporary:
         staging = Path(temporary)
         for name in inventory["sha256"]:
@@ -172,40 +165,33 @@ def main():
         if args.check_pdf:
             run(output, staging, "english_pdf", RENDER_SCRIPT, release["current"],
                 "--out", release["english_pdf"], "--check")
-        run(output, study, "same_label_archive", "research_followup/blinded_models/archive_audit.py",
-            expected=("research_followup/blinded_models/archive_results.json",
-                      "research_followup/blinded_models/archive_actions.jsonl"))
         run(output, study, "blinded_models", "research_followup/paper_data_audit/analyze.py",
             expected=("research_followup/paper_data_audit/results.json",))
-        run(output, study, "tariff_ablation", "research_followup/model/analyze.py",
-            "--out", output / "tariff_ablation")
         run(output, study, "native_outcomes", "research_followup/paper_data_audit/verify_native.py")
         run(output, study, "review_evidence", "research_followup/paper_data_audit/verify_review_evidence.py")
-        if inventory.get("fixed_price_replay"):
-            fixed_verification = replay_fixed(study, output)
-        run(output, study, "mamubench", "supplements/mamubench/summarize.py")
-        run(output, study, "mamubench_model_probes", "research_followup/paper_data_audit/verify_mamubench_probes.py")
-        ignored = []
+        fixed_verification = replay_fixed(study, output)
         for stage in inventory["optional_stages"]:
-            if stage["included"]:
-                run(output, study, stage["name"], *stage["command"], expected=stage["recreates"])
-            else:
-                ignored.append(stage["name"])
-        run(output, study, "historical_core", "reproduce.py", "--out", output / "historical_core")
+            if not stage["included"]:
+                raise ValueError(f"Required paper stage is absent: {stage['name']}")
+            run(output, study, stage["name"], *stage["command"], expected=stage["recreates"])
         if args.suite == "full":
-            traces = {kind: path.resolve(strict=True) for kind in ("sdsc", "hpc2n", "azure")
-                      if (path := getattr(args, kind)) is not None}
-            trace_args = [item for kind, path in traces.items() for item in (f"--{kind}", path)]
-            run(output, study, "historical_full", "research_followup/verification/reproduce_followup.py",
-                "--out", output / "historical_full", *trace_args)
+            run(output, study, "appendix_priority", "research_followup/paper_data_audit/verify_mamubench_probes.py")
+            run(output, staging, "appendix_quote_extraction", "three_projects/resource_scale/replay.py",
+                "--split", "holdout", "--extra-replay",
+                "qwen_7b=three_projects/resource_seven/results/predictions.jsonl",
+                "--out", output / "appendix_quote_extraction")
+            extraction = json.loads((output / "appendix_quote_extraction" / "summary.json").read_bytes())
+            for model, expected in (("qwen_05b", 4), ("qwen_15b", 18), ("qwen_7b", 5)):
+                cell = extraction["extraction"]["holdout"][model]["unique"]
+                if (cell["n"], cell["exact"]) != (30, expected):
+                    raise ValueError(f"Appendix A extraction differs for {model}")
     verification = {"verified_files": len(inventory["sha256"]), "profile": inventory["profile"],
-                    "suite": args.suite, "optional_stages_not_in_snapshot": ignored}
-    if fixed_verification is not None:
-        verification["fixed_price_replay"] = fixed_verification
+                    "suite": args.suite, "fixed_price_replay": fixed_verification,
+                    "historical_archive_commit": inventory["historical_archive_commit"]}
     if args.check_pdf:
         verification["english_pdf"] = {"source_and_layout": "verified", "sha256": release["english_pdf_sha256"]}
     (output / "verification.json").write_text(json.dumps(verification, indent=2) + "\n", encoding="utf-8")
-    print(f"Verified {verification['verified_files']} initial evidence files. Logs: {output}")
+    print(f"Verified {verification['verified_files']} evidence files. Logs: {output}")
 
 
 if __name__ == "__main__":

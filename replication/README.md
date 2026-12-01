@@ -1,46 +1,47 @@
-# When Is an Early Quote Worth Buying?
+# Paper-focused replication
 
-This replication accompanies an English course paper on timing information and guarded compute handoffs. The [PDF](manuscript.pdf) and [Markdown source](manuscript.md) contain the same text.
+The manuscript is revision 13: 8 main-text pages plus references and appendices. This snapshot retains the code, frozen inputs, raw replies, logs and reference results needed for the current paper. Older policy studies, duplicate readable datasets and hundreds of unrelated provider-cache files are outside this branch's latest tree.
 
-Revision 13 updates the paper, contract timing figure and typesetting. It preserves the archived experimental inputs and responses. The English main text is 8 pages; references and appendices add 5 pages.
+## Run offline
 
-## What can be reproduced without API access?
-
-The default command recalculates the reported results from frozen contracts, original model replies and recorded timing frames. It requires no API key, model weights, paid calls or network access. It checks request-response bindings, independently audits the fixed-price and fee-intervention results, and rebuilds the archived outputs. The historical core also reruns deterministic simulations.
-
-Fresh model inference is a separate operation: hosted models require service access and credentials; local Qwen requires the pinned weights and llama.cpp runtime. Repeating the physical timing experiment needs the documented host setup. Those fresh acquisitions can differ from the archived observations. Offline replay does not claim to generate new model replies or new host measurements.
-
-## Reproduce the results
-
-Run these commands from this directory (`replication/` in a Git clone) with Python 3.11.4. The default replay checks file hashes and recalculates the paper's results from the included records using the Python standard library. It writes to a new output directory and uses no hosted services, model weights, or credentials.
+From this directory (`replication/` in a clone), use Python 3.11 or later:
 
 ```sh
-python -B reproduce_paper.py --suite paper
+python -B reproduce_paper.py
 ```
 
-The full replay adds the historical evidence with pinned NumPy and SciPy. PDF verification also needs the pinned rendering libraries. Install the dependencies before replay. The checks themselves run locally.
+No credentials, hosted services, model weights or network access are needed. The command checks every retained evidence hash, reconstructs main scoring outputs, verifies fixed-price request-response bindings, audits the fee intervention, replays the transfer timing checks and recalculates host outcomes. It writes to a new `paper_replay_logs/` directory; use `--out PATH` for another new location.
 
 ```sh
-python -m pip install -r requirements-full.txt -r ComputeCoordination/paper/typeset_revision/requirements.txt
-python -B reproduce_paper.py --suite full --check-pdf --out full_replay_logs
+python -B reproduce_paper.py --suite full --out appendix_replay_logs
 ```
 
-Use `--suite verify` for inventory hashes alone. The [manifest](evidence_manifest.json) records the frozen source and PDF hashes. The two scoring suites replay the fixed-price panel, its local tariff probe, the native timing outcome, and the historical selection and model results. The fixed-price scorer also checks that the primary JSON and CSV outputs and the independent audits match the recorded artifacts byte for byte.
+`full` adds the Appendix A Qwen priority/episode checks and held-out 0.5B/1.5B/7B quote extraction. It does not run unrelated early policy experiments. `--suite verify` checks file hashes alone.
 
-## Evidence
+## Evidence map
 
-| Topic | Location |
+| Paper result | Retained directory |
 | --- | --- |
-| Fixed-price joint-forecast study | [Design, requests, hosted responses and scoring](ComputeCoordination/research_followup/fixed_price), [local responses](ComputeCoordination/research_followup/fixed_price_local) and [independent checks](ComputeCoordination/research_followup/fixed_price_audit) |
-| Follow-up tariff intervention | [Paired local decisions, ledger and scoring](ComputeCoordination/research_followup/fixed_price_tariff_probe) |
-| One-host timing experiment | [Capture protocol and recorded timing frames](ComputeCoordination/research_followup/native) |
-| Historical causal simulation and model evaluations | [Core benchmark](ComputeCoordination/core), [expanded experiments](ComputeCoordination/depth_study), [DeepSeek responses](ComputeCoordination/deepseek_experiment), [follow-up evidence](ComputeCoordination/research_followup) and [historical local inference](three_projects) |
-| MAMUBench scripted supplement | [Replay guide and archived readouts](ComputeCoordination/supplements/mamubench), [MIT license](ComputeCoordination/supplements/mamubench/LICENSE) and [third-party notices](ComputeCoordination/supplements/mamubench/THIRD_PARTY_NOTICES.md) |
+| Notification and tariff decisions | `ComputeCoordination/research_followup/blinded_models/` |
+| Fixed-price decisions, resumed hosted records and local outputs | `ComputeCoordination/research_followup/fixed_price/`, `fixed_price_local/`, `fixed_price_audit/` |
+| Local fee intervention | `ComputeCoordination/research_followup/fixed_price_tariff_probe/` |
+| Transfer bank, corrections and targeted price probe | `ComputeCoordination/research_followup/reviewer_transfer/` |
+| Parser, wording and numerical controls | `ComputeCoordination/research_followup/local_qwen_paper/`, `prompt_clarity/`, `decision_support/` |
+| One-host trial and raw timing frames | `ComputeCoordination/research_followup/native/` |
+| Appendix A priority records | `round3/external/model_results/`, `ComputeCoordination/supplements/mamubench/recorded/qwen/` |
+| Appendix A model-size extraction controls | `three_projects/resource_scale/`, `three_projects/resource_seven/`, required `three_projects/resource/` sources and frozen inputs |
+| Source dependencies locked by the primary design | Three modules in `ComputeCoordination/deepseek_experiment/` and source-only `depth_study/model_information/` |
 
-Raw external workload logs are optional. [SDSC and HPC2N](ComputeCoordination/research_followup/trace_transfer/README.md) and [Azure](ComputeCoordination/research_followup/azure_queue/README.md) document the exact releases and SHA-256 hashes. For raw reconstruction, supply downloaded files with `--sdsc PATH --hpc2n PATH --azure PATH` to the full suite. The [Qwen runtime lock](three_projects/resource_scale/runtime-lock.json) identifies the llama.cpp CPU build and GGUF weights for optional fresh inference.
+Some original capture metadata lists historical sources. Those records are retained unchanged as provenance. The full historical workspace and the former broader `--suite full` workflow remain available at the [pre-cleanup commit](https://github.com/JINWEI-1031/DASE7506-final-research/tree/b996aef7e7040189b275cf0a6e6b17f349bc4973). To run that workflow, use a separate checkout of that commit. The current commands above cover the current manuscript.
 
-To render a new copy locally, install the pinned rendering libraries above and use an installed Microsoft Edge or Chromium. The build uses Times New Roman and Arial or the Liberation equivalents. PDF bytes can differ across browser releases and font installations.
+## Optional PDF check and rendering
 
 ```sh
+python -m pip install -r ComputeCoordination/paper/typeset_revision/requirements.txt
+python -B reproduce_paper.py --check-pdf --out pdf_checked_replay
 python -B ComputeCoordination/paper/typeset_revision/render.py manuscript.md --out rendered.pdf
 ```
+
+PDF checking uses the pinned rendering libraries. Creating a new PDF also needs Edge or Chromium and the documented fonts. The checked-in PNG is sufficient for rendering; rebuilding the figure from `figures/make_timeline.py` additionally needs Matplotlib.
+
+Fresh hosted inference requires the provider credentials. Fresh local inference needs the pinned Qwen weights and llama.cpp runtime. Fresh host trials need the documented Windows setup. New acquisitions can differ from the archived results. The default replay does not launch them.

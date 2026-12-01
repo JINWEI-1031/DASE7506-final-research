@@ -31,7 +31,7 @@ def validate_cells(episodes, cells):
 
 def main():
     probes = {}
-    for model in ("qwen", "sol"):
+    for model in ("qwen",):
         choices = load(model, "model_decisions.json")
         episodes = load(model, "episodes.json")
         cells = load(model, "cells.json")
